@@ -1,0 +1,318 @@
+{
+ "grupos": [
+  {
+   "id": "com1",
+   "categoria": "ninos",
+   "logo": "imagenes/min/logo_comunion1.webp",
+   "nombre": {
+    "es": "Catequesis de 1º de Comunión",
+    "va": "Catequesi de 1r de Comunió",
+    "en": "1st Communion catechesis"
+   },
+   "subtitulo": {
+    "es": "Iniciación sacramental",
+    "va": "Iniciació sacramental",
+    "en": "Sacramental initiation"
+   },
+   "descripcion": {
+    "es": "Primer curso de preparación para recibir por primera vez el sacramento de la Eucaristía.",
+    "va": "Primer curs de preparació per a rebre per primera vegada el sagrament de l'Eucaristia.",
+    "en": "First year of preparation to receive the Sacrament of the Eucharist for the first time."
+   },
+   "horario": {
+    "es": "Martes, de 17:30 a 18:30 h",
+    "va": "Dimarts, de 17:30 a 18:30 h",
+    "en": "Tuesdays, 17:30 to 18:30"
+   },
+   "dias": [
+    "mar"
+   ],
+   "desde": "17:30",
+   "hasta": "18:30",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "com23",
+   "categoria": "ninos",
+   "logo": "imagenes/min/logo_comunion23.webp",
+   "nombre": {
+    "es": "Catequesis de 2º y 3º de Comunión",
+    "va": "Catequesi de 2n i 3r de Comunió",
+    "en": "2nd and 3rd Communion catechesis"
+   },
+   "subtitulo": {
+    "es": "Formación sacramental",
+    "va": "Formació sacramental",
+    "en": "Sacramental formation"
+   },
+   "descripcion": {
+    "es": "Continuación del camino catequético y profundización sacramental para 2º y 3º curso.",
+    "va": "Continuació del camí catequètic i aprofundiment sacramental per a 2n i 3r curs.",
+    "en": "Continuation of the catechetical path and sacramental deepening for 2nd and 3rd year."
+   },
+   "horario": {
+    "es": "Miércoles, de 17:30 a 18:30 h",
+    "va": "Dimecres, de 17:30 a 18:30 h",
+    "en": "Wednesdays, 17:30 to 18:30"
+   },
+   "dias": [
+    "mie"
+   ],
+   "desde": "17:30",
+   "hasta": "18:30",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "itio",
+   "categoria": "ninos",
+   "logo": "imagenes/min/Logo-ITIO.webp",
+   "nombre": {
+    "es": "Grupos ITIO",
+    "va": "Grups ITIO",
+    "en": "ITIO groups"
+   },
+   "subtitulo": {
+    "es": "Formación poscomunión",
+    "va": "Formació poscomunió",
+    "en": "Post-Communion formation"
+   },
+   "descripcion": {
+    "es": "Formación y acompañamiento continuo en la fe tras recibir la Primera Comunión, para niños y adolescentes.",
+    "va": "Formació i acompanyament continu en la fe després de rebre la Primera Comunió, per a xiquets i adolescents.",
+    "en": "Continuous formation and accompaniment in faith after First Communion, for children and teenagers."
+   },
+   "horario": {
+    "es": "Viernes, 18:30 h",
+    "va": "Divendres, 18:30 h",
+    "en": "Fridays, 18:30"
+   },
+   "dias": [
+    "vie"
+   ],
+   "desde": "18:30",
+   "hasta": "",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "conf",
+   "categoria": "jovenes",
+   "logo": "imagenes/min/logo_confirmacion.webp",
+   "nombre": {
+    "es": "Catequesis de Confirmación",
+    "va": "Catequesi de Confirmació",
+    "en": "Confirmation catechesis"
+   },
+   "subtitulo": {
+    "es": "Jóvenes",
+    "va": "Joves",
+    "en": "Young people"
+   },
+   "descripcion": {
+    "es": "Formación de jóvenes para la reafirmación de la fe y la recepción del don del Espíritu Santo.",
+    "va": "Formació de joves per a la reafirmació de la fe i la recepció del do de l'Esperit Sant.",
+    "en": "Formation of young people for the reaffirmation of faith and the gift of the Holy Spirit."
+   },
+   "horario": {
+    "es": "Viernes, 20:00 h",
+    "va": "Divendres, 20:00 h",
+    "en": "Fridays, 20:00"
+   },
+   "dias": [
+    "vie"
+   ],
+   "desde": "20:00",
+   "hasta": "",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "alpha",
+   "categoria": "adultos",
+   "logo": "imagenes/min/alpha_logo.webp",
+   "nombre": {
+    "es": "Curso Alpha",
+    "va": "Curs Alpha",
+    "en": "Alpha course"
+   },
+   "subtitulo": {
+    "es": "Explorando la fe y la vida",
+    "va": "Explorant la fe i la vida",
+    "en": "Exploring faith and life"
+   },
+   "descripcion": {
+    "es": "Una oportunidad para explorar la fe cristiana en un ambiente relajado, cercano y abierto. Cada sesión incluye una merienda, una charla y un tiempo de conversación donde compartir libremente.",
+    "va": "Una oportunitat per a explorar la fe cristiana en un ambient relaxat, proper i obert. Cada sessió inclou un berenar, una xarrada i un temps de conversa on compartir lliurement.",
+    "en": "An opportunity to explore the Christian faith in a relaxed, friendly and open atmosphere. Each session includes a snack, a talk and time for open conversation."
+   },
+   "horario": {
+    "es": "Consulta las fechas en el despacho",
+    "va": "Consulta les dates en el despatx",
+    "en": "Ask at the parish office for dates"
+   },
+   "dias": [],
+   "desde": "",
+   "hasta": "",
+   "enlace": "https://spain.alpha.org/",
+   "enlace_texto": {
+    "es": "Web oficial de Alpha España",
+    "va": "Web oficial d'Alpha Espanya",
+    "en": "Alpha Spain official website"
+   }
+  },
+  {
+   "id": "adultos",
+   "categoria": "adultos",
+   "logo": "imagenes/min/logo_adultos.webp",
+   "nombre": {
+    "es": "Pastoral de adultos",
+    "va": "Pastoral d'adults",
+    "en": "Adult pastoral"
+   },
+   "subtitulo": {
+    "es": "Confirmación de adultos",
+    "va": "Confirmació d'adults",
+    "en": "Adult Confirmation"
+   },
+   "descripcion": {
+    "es": "Con los adultos que quieran confirmarse se realizará un curso de formación para recibir el sacramento de la Confirmación.",
+    "va": "Amb els adults que es vulguen confirmar es realitzarà un curs de formació per a rebre el sagrament de la Confirmació.",
+    "en": "A formation course will be offered to adults who wish to receive the sacrament of Confirmation."
+   },
+   "horario": {
+    "es": "Horario a convenir",
+    "va": "Horari a convenir",
+    "en": "Schedule to be agreed"
+   },
+   "dias": [],
+   "desde": "",
+   "hasta": "",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "vida",
+   "categoria": "adultos",
+   "logo": "imagenes/min/logo_equipos_vida.webp",
+   "nombre": {
+    "es": "Equipos de vida",
+    "va": "Equips de vida",
+    "en": "Life teams"
+   },
+   "subtitulo": {
+    "es": "Formarse, vivir y compartir la fe",
+    "va": "Formar-se, viure i compartir la fe",
+    "en": "Learn, live and share the faith"
+   },
+   "descripcion": {
+    "es": "Para adultos que quieren formarse, vivir y compartir la fe. Se forman equipos donde compartir la fe y crear un espacio de amistad y fraternidad.",
+    "va": "Per a adults que volen formar-se, viure i compartir la fe. Es formen equips on compartir la fe i crear un espai d'amistat i fraternitat.",
+    "en": "For adults who want to learn, live and share the faith. Teams are formed to share faith and build friendship and fellowship."
+   },
+   "horario": {
+    "es": "Horario a convenir",
+    "va": "Horari a convenir",
+    "en": "Schedule to be agreed"
+   },
+   "dias": [],
+   "desde": "",
+   "hasta": "",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "caritas",
+   "categoria": "servicio",
+   "logo": "imagenes/min/caritas_logo.webp",
+   "nombre": {
+    "es": "Cáritas parroquial",
+    "va": "Càritas parroquial",
+    "en": "Parish Caritas"
+   },
+   "subtitulo": {
+    "es": "Acción social y caridad",
+    "va": "Acció social i caritat",
+    "en": "Social action and charity"
+   },
+   "descripcion": {
+    "es": "Servicio de acogida, atención social, ayuda a las familias necesitadas y promoción de la caridad y la solidaridad en Callosa d'en Sarrià.",
+    "va": "Servei d'acollida, atenció social, ajuda a les famílies necessitades i promoció de la caritat i la solidaritat a Callosa d'en Sarrià.",
+    "en": "Welcome service, social care, help for families in need and promotion of charity and solidarity in Callosa d'en Sarrià."
+   },
+   "horario": {
+    "es": "Martes, 18:30 h · Salones de la Patrona",
+    "va": "Dimarts, 18:30 h · Salons de la Patrona",
+    "en": "Tuesdays, 18:30 · Patroness Halls"
+   },
+   "dias": [],
+   "desde": "",
+   "hasta": "",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "enfermos",
+   "categoria": "servicio",
+   "logo": "imagenes/min/logo_enfermos.svg",
+   "nombre": {
+    "es": "Visitadores de enfermos",
+    "va": "Visitadors de malalts",
+    "en": "Visitors to the sick"
+   },
+   "subtitulo": {
+    "es": "Pastoral de la salud",
+    "va": "Pastoral de la salut",
+    "en": "Healthcare pastoral"
+   },
+   "descripcion": {
+    "es": "Cada semana un equipo lleva la comunión a quienes no pueden salir de casa. Si quiere recibirla, comuníquelo en la parroquia y con mucho gusto nos acercaremos.",
+    "va": "Cada setmana un equip porta la comunió a qui no pot eixir de casa. Si vol rebre-la, comuniqueu-ho a la parròquia i amb molt de gust ens acostarem.",
+    "en": "Every week a team brings Communion to those who cannot leave home. If you would like to receive it, let the parish know and we will gladly visit."
+   },
+   "horario": {
+    "es": "Atención semanal",
+    "va": "Atenció setmanal",
+    "en": "Weekly visits"
+   },
+   "dias": [],
+   "desde": "",
+   "hasta": "",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  }
+ ]
+}

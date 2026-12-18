@@ -1,0 +1,130 @@
+{
+ "lugares": [
+  {
+   "id": "iglesia",
+   "nombre": {
+    "es": "Iglesia de San Juan Bautista",
+    "va": "Església de Sant Joan Baptista",
+    "en": "Church of Saint John the Baptist"
+   },
+   "tipo": {
+    "es": "Sede parroquial",
+    "va": "Seu parroquial",
+    "en": "Parish church"
+   },
+   "direccion": "Plaça d'Espanya, 10 · 03510 Callosa d'en Sarrià",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia+San+Juan+Bautista,+Pla%C3%A7a+d%27Espanya,+10,+03510+Callosa+d%27en+Sarri%C3%A0",
+   "imagen": "imagenes/fachada.webp"
+  },
+  {
+   "id": "injurias",
+   "nombre": {
+    "es": "Capilla de la Virgen de las Injurias",
+    "va": "Capella de la Mare de Déu de les Injúries",
+    "en": "Chapel of Our Lady of the Injuries"
+   },
+   "tipo": {
+    "es": "Capilla",
+    "va": "Capella",
+    "en": "Chapel"
+   },
+   "direccion": "Carrer Verge de les Injúries, s/n · 03510 Callosa d'en Sarrià",
+   "mapa": "https://www.google.com/maps?q=38%C2%B039%2703.4%22N+0%C2%B007%2717.8%22W",
+   "imagen": "imagenes/capilla_virgeninjurias.webp"
+  },
+  {
+   "id": "asilo",
+   "nombre": {
+    "es": "Capilla del Asilo",
+    "va": "Capella de l'Asil",
+    "en": "Care Home Chapel"
+   },
+   "tipo": {
+    "es": "Capilla",
+    "va": "Capella",
+    "en": "Chapel"
+   },
+   "direccion": "Fundación Asilo Hospital · Carrer Ausiàs March, 5 · 03510 Callosa d'en Sarrià",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Fundaci%C3%B3n+Asilo+Hospital,+Carrer+Ausi%C3%A0s+March,+5,+03510+Callosa+d%27en+Sarri%C3%A0",
+   "imagen": "imagenes/capilla_asilo.webp"
+  }
+ ],
+ "celebraciones": [
+  {
+   "lugar": "iglesia",
+   "tipo": "misa",
+   "dias": [
+    "sab"
+   ],
+   "hora": "19:30"
+  },
+  {
+   "lugar": "iglesia",
+   "tipo": "misa",
+   "dias": [
+    "dom"
+   ],
+   "hora": "09:30"
+  },
+  {
+   "lugar": "iglesia",
+   "tipo": "misa",
+   "dias": [
+    "dom"
+   ],
+   "hora": "11:30"
+  },
+  {
+   "lugar": "injurias",
+   "tipo": "misa",
+   "dias": [
+    "lun",
+    "mie",
+    "jue"
+   ],
+   "hora": "19:30"
+  },
+  {
+   "lugar": "injurias",
+   "tipo": "misa",
+   "dias": [
+    "mar",
+    "vie"
+   ],
+   "hora": "09:30"
+  },
+  {
+   "lugar": "asilo",
+   "tipo": "misa",
+   "dias": [
+    "mar"
+   ],
+   "hora": "08:30"
+  },
+  {
+   "lugar": "injurias",
+   "tipo": "santisimo",
+   "dias": [
+    "jue"
+   ],
+   "hora": "18:30"
+  },
+  {
+   "lugar": "despacho",
+   "tipo": "despacho",
+   "dias": [
+    "lun"
+   ],
+   "hora": "20:00"
+  },
+  {
+   "lugar": "injurias",
+   "tipo": "caritas",
+   "dias": [
+    "mar"
+   ],
+   "hora": "18:30"
+  }
+ ],
+ "cambios": []
+}

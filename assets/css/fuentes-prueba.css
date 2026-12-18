@@ -1,0 +1,113 @@
+/* Tipografías alternativas (prueba). Se activan con ?fuente=b|c|d */
+@font-face{font-family:"EB Garamond";src:url("../fonts/eb-garamond-latin-wght-normal.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url("../fonts/eb-garamond-latin-wght-italic.woff2") format("woff2");font-weight:400 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Cormorant SC";src:url("../fonts/cormorant-sc-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-300-normal.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-300-italic.woff2") format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral SC";src:url("../fonts/spectral-sc-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("../fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("../fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("../fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+html[data-fuente="b"]{--serif:"EB Garamond",Georgia,serif;--rotulo:"Cormorant SC",Georgia,serif}
+html[data-fuente="b"] body{font-size:1.08rem}
+html[data-fuente="b"] .rotulo,html[data-fuente="b"] .navbar a{font-size:.9rem;letter-spacing:.12em}
+html[data-fuente="c"]{--serif:"Spectral",Georgia,serif;--rotulo:"Spectral SC",Georgia,serif}
+html[data-fuente="c"] body{font-size:1rem}
+html[data-fuente="d"]{--serif:"Source Serif 4",Georgia,serif;--rotulo:"Source Sans 3",system-ui,sans-serif}
+html[data-fuente="d"] .rotulo,html[data-fuente="d"] .navbar a,html[data-fuente="d"] .btn{font-weight:600;letter-spacing:.1em}
+.selector-fuente{position:fixed;right:.8rem;bottom:.8rem;z-index:300;background:#1D1712;color:#F4EFE6;padding:.5rem .6rem;display:flex;gap:.3rem;align-items:center;font:600 .8rem system-ui,sans-serif;box-shadow:0 2px 12px rgba(0,0,0,.3)}
+.selector-fuente button{background:none;border:1px solid #8b8070;color:inherit;padding:.35rem .6rem;font:inherit;cursor:pointer}
+.selector-fuente button[aria-pressed="true"]{background:#F4EFE6;color:#1D1712}
+
+/* Texto de lectura más firme en la opción B */
+html[data-fuente="b"] body{font-size:1.14rem;font-weight:480}
+html[data-fuente="b"] .lead,html[data-fuente="b"] p{font-weight:480}
+html[data-fuente="b"] .rotulo,html[data-fuente="b"] .navbar a{font-weight:500}
+
+/* Cabecera más compacta */
+.cabecera{padding:.8rem 0 .75rem}
+.cabecera svg{width:1.9rem;margin:0 auto .25rem}
+.cabecera .nombre{font-size:clamp(1.55rem,3.4vw,2.3rem)}
+.cabecera .cab-lugar{margin-top:.3rem}
+
+/* Fondos alternativos (prueba): ?fondo=a|b|c|d */
+html[data-fondo="b"]{--cal:#F6F5F2;--cal-2:#ECEAE5;--papel:#FFFFFF;--linea:#DAD7D0;--piedra:#B4AFA3;--tinta:#1A1917;--tinta-2:#42403B}
+html[data-fondo="c"]{--cal:#F1F3F6;--cal-2:#E3E7EE;--papel:#FAFBFD;--linea:#D0D6E0;--piedra:#A7B0C0;--tinta:#14171F;--tinta-2:#3E4554}
+html[data-fondo="d"]{--cal:#FFFFFF;--cal-2:#F2F2F0;--papel:#FAFAF8;--linea:#DEDDD8;--piedra:#B8B7AE;--tinta:#1A1917;--tinta-2:#3F3E3A}
+.selector-fuente{flex-wrap:wrap;max-width:22rem;justify-content:flex-end}
+.selector-fuente .sep{flex-basis:100%;height:0}
+
+/* === Legibilidad B: texto firme, jerarquía conservada === */
+html[data-fuente="b"] body{font-size:1.2rem;font-weight:560;line-height:1.6}
+html[data-fuente="b"] .lead,html[data-fuente="b"] p,html[data-fuente="b"] li,html[data-fuente="b"] address{font-weight:560}
+html[data-fuente="b"] strong,html[data-fuente="b"] b{font-weight:720}
+html[data-fuente="b"] h1,html[data-fuente="b"] h2{font-weight:500}
+html[data-fuente="b"] h3,html[data-fuente="b"] h4{font-weight:660}
+html[data-fuente="b"] .titular-pagina,html[data-fuente="b"] .portada h1,html[data-fuente="b"] .portada h1 em,html[data-fuente="b"] .cabecera .nombre,html[data-fuente="b"] .prox-hora,html[data-fuente="b"] .aviso-fecha .d,html[data-fuente="b"] .indice .t,html[data-fuente="b"] .atencion .cuando,html[data-fuente="b"] .eventos .f b{font-weight:500}
+html[data-fuente="b"] .puntos .hr,html[data-fuente="b"] .dia .h,html[data-fuente="b"] .dia-cab .nom,html[data-fuente="b"] .sacerdote b,html[data-fuente="b"] .cronologia b{font-weight:680}
+html[data-fuente="b"] .rotulo,html[data-fuente="b"] .navbar a,html[data-fuente="b"] .btn{font-weight:600}
+html[data-fuente="b"]{--tinta-2:#363330}
+html[data-fuente="b"][data-fondo="c"]{--tinta-2:#2D3340;--tinta:#10131B}
+html[data-fuente="b"][data-fondo="d"]{--tinta-2:#34332F}
+html[data-fuente="b"] .enlace-flecha,html[data-fuente="b"] .idiomas button,html[data-fuente="b"] .prox-dia,html[data-fuente="b"] .fec,html[data-fuente="b"] .aviso-fecha .m{font-weight:600}
+
+/* Cabecera: logo a la izquierda, nombre y lugar centrados a su lado */
+.cabecera a{display:inline-grid;grid-template-columns:auto auto;column-gap:clamp(.8rem,2vw,1.4rem);align-items:center}
+.cabecera svg{grid-row:1 / 3;grid-column:1;width:clamp(2.4rem,4.6vw,3.3rem);margin:0}
+.cabecera .nombre{grid-column:2;grid-row:1;align-self:end;text-align:center}
+.cabecera .cab-lugar{grid-column:2;grid-row:2;align-self:start;text-align:center;margin-top:.25rem}
+@media (max-width:40rem){.cabecera svg{width:2.2rem}.cabecera .nombre{font-size:1.45rem}}
+
+/* Cabecera con más aire */
+.cabecera{padding:clamp(1.4rem,3vw,2.1rem) 0 clamp(1.3rem,2.6vw,1.9rem)}
+.cabecera a{column-gap:clamp(1.1rem,2.6vw,1.9rem)}
+.cabecera svg{width:clamp(2.6rem,5vw,3.6rem)}
+.cabecera .nombre{font-size:clamp(1.7rem,3.7vw,2.55rem);line-height:1.15}
+.cabecera .cab-lugar{margin-top:.6rem;letter-spacing:.2em}
+.navbar a{padding-top:1.05rem;padding-bottom:1.05rem}
+.utilidades .wrap{min-height:3rem}
+@media (max-width:40rem){.cabecera{padding:1.1rem 0 1rem}.cabecera .nombre{font-size:1.5rem}.cabecera svg{width:2.4rem}.navbar a{padding-top:.85rem;padding-bottom:.85rem}}
+
+/* === Divisiones de la cabecera (prueba): ?cab=a|b|c|d === */
+/* B: limpia, una sola línea fina bajo el menú */
+html[data-cab="b"] .banda{height:3px}
+html[data-cab="b"] .utilidades{border-bottom:0}
+html[data-cab="b"] .navbar{border-top:0;border-bottom:1px solid var(--linea)}
+/* C: franja azul arriba, sin banda ni dobles líneas */
+html[data-cab="c"] .banda{display:none}
+html[data-cab="c"] .utilidades{background:var(--cupula);color:#fff;border-bottom:0}
+html[data-cab="c"] .utilidades .rotulo,html[data-cab="c"] .idiomas button,html[data-cab="c"] .letra button{color:#E4E7F7}
+html[data-cab="c"] .idiomas button[aria-pressed="true"]{color:#fff;border-bottom-color:#fff}
+html[data-cab="c"] .letra{border-left-color:rgba(255,255,255,.3)}
+html[data-cab="c"] .red{color:#fff;border-color:rgba(255,255,255,.4)}
+html[data-cab="c"] .red:hover,html[data-cab="c"] .red:focus-visible{background:#fff;color:var(--cupula);border-color:#fff}
+html[data-cab="c"] .navbar{border-top:0;border-bottom:1px solid var(--linea)}
+/* D: menú como banda de color suave, sin líneas */
+html[data-cab="d"] .utilidades{border-bottom:0}
+html[data-cab="d"] .navbar{border-top:0;border-bottom:0;background:var(--cal-2)}
+.selector-fuente .sep+*{}
+
+/* === E: títulos en EB Garamond, texto y rótulos en Source Serif 4 (nítida en pantalla) === */
+html[data-fuente="e"]{--serif:"Source Serif 4",Georgia,serif;--rotulo:"Source Serif 4",Georgia,serif;--titulo:"EB Garamond",Georgia,serif}
+html[data-fuente="e"] body{font-size:1.05rem;font-weight:420;line-height:1.65}
+html[data-fuente="e"] h1,html[data-fuente="e"] h2,html[data-fuente="e"] .cabecera .nombre,html[data-fuente="e"] .titular-pagina,html[data-fuente="e"] .portada h1,html[data-fuente="e"] .prosa .capital::first-letter{font-family:var(--titulo);font-weight:500}
+html[data-fuente="e"] .portada h1 em{font-family:var(--titulo);font-weight:500}
+html[data-fuente="e"] h3,html[data-fuente="e"] .altares dt,html[data-fuente="e"] .sacerdote b{font-weight:600}
+html[data-fuente="e"] .rotulo,html[data-fuente="e"] .navbar a,html[data-fuente="e"] .btn,html[data-fuente="e"] .enlace-flecha,html[data-fuente="e"] .idiomas button,html[data-fuente="e"] .sub-h,html[data-fuente="e"] .ficha h2,html[data-fuente="e"] .categoria > h2,html[data-fuente="e"] .cronologia h2{font-weight:600;letter-spacing:.11em;font-size:.74rem}
+html[data-fuente="e"] .navbar a{font-size:.78rem}
+html[data-fuente="e"] .prox-hora,html[data-fuente="e"] .aviso-fecha .d,html[data-fuente="e"] .visita-anio b,html[data-fuente="e"] .cronologia b{font-weight:500}
+html[data-fuente="e"]{--tinta-2:#363330}
+html[data-fuente="e"][data-fondo="c"]{--tinta-2:#2D3340;--tinta:#10131B}
+
+/* === Cabecera más compacta, proporciones equilibradas === */
+.cabecera{padding:clamp(.85rem,1.8vw,1.2rem) 0 clamp(.8rem,1.6vw,1.1rem)}
+.cabecera a{column-gap:clamp(.8rem,1.8vw,1.2rem)}
+.cabecera img.escudo{height:clamp(3rem,5vw,3.7rem);margin:0}
+.cabecera .nombre{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.1}
+.cabecera .cab-lugar{margin-top:.35rem;letter-spacing:.16em;font-size:.72rem}
+.navbar a{padding-top:.8rem;padding-bottom:.8rem}
+@media (max-width:40rem){.cabecera{padding:.8rem 0 .7rem}.cabecera img.escudo{height:2.7rem}.cabecera .nombre{font-size:1.3rem}.navbar a{padding-top:.75rem;padding-bottom:.75rem}}

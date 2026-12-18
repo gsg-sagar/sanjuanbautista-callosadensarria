@@ -1,0 +1,38 @@
+{
+ "contacto": {
+  "email": "parroquiacallosadensarria@gmail.com",
+  "despacho_direccion": "Plaça del Convent, 1 · 03510 Callosa d'en Sarrià · Alicante",
+  "despacho_mapa": "https://www.google.com/maps/search/?api=1&query=Pla%C3%A7a+del+Convent,+1,+03510+Callosa+d%27en+Sarri%C3%A0"
+ },
+ "redes": {
+  "instagram": "https://www.instagram.com/parroquia_callosadensarria/",
+  "facebook": "https://www.facebook.com/p/Parroquia-San-Juan-Bautista-Callosa-den-Sarri%C3%A0-100067966658353/",
+  "whatsapp": "https://chat.whatsapp.com/4XPGUFaeKGC9qEePxVf1zh?s=sh&p=a&mlu=4&ilr=4"
+ },
+ "sacerdotes": [
+  {
+   "nombre": "D. José",
+   "cargo": {
+    "es": "Párroco",
+    "va": "Rector",
+    "en": "Parish priest"
+   },
+   "foto": "imagenes/pepe.jpg"
+  }
+ ],
+ "donativos": {
+  "iban": "ES59 3105 2636 1628 1000 8790"
+ },
+ "obispado": {
+  "telefonos": [
+   "965 20 48 22",
+   "965 20 49 09"
+  ],
+  "correos": [
+   "informacion@diocesisoa.org",
+   "obispado@diocesisoa.org"
+  ],
+  "direccion": "Calle Marco Oliver, 5, 03009 Alicante",
+  "web": "https://diocesisoa.org/"
+ }
+}

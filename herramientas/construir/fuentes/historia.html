@@ -1,0 +1,84 @@
+<!--
+pagina: historia
+salida: historia.html
+titulo: Historia de la parroquia
+descripcion: Historia de la iglesia de San Juan Bautista de Callosa d'en Sarrià: inaugurada como parroquia en 1578, con fachada de mármol local, órgano barroco de 1754 y cúpula de tejas azules.
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[his.titulo]]</h1>
+    <p class="lead">[[his.lead]]</p>
+  </div>
+</section>
+<section class="seccion" style="padding-top:2.5rem">
+  <div class="wrap historia">
+    <aside class="cronologia" aria-label="{{t:his.cronologia}}">
+      <h2>[[his.cronologia]]</h2>
+      <ul>
+        <li><b>1574</b><span data-t="his.c1574">{{t:his.c1574}}</span></li>
+        <li><b>1578</b><span data-t="his.c1578">{{t:his.c1578}}</span></li>
+        <li><b>1654</b><span data-t="his.c1654">{{t:his.c1654}}</span></li>
+        <li><b>1754</b><span data-t="his.c1754">{{t:his.c1754}}</span></li>
+        <li><b>1765–1786</b><span data-t="his.c1765">{{t:his.c1765}}</span></li>
+        <li><b>1772</b><span data-t="his.c1772">{{t:his.c1772}}</span></li>
+        <li><b>1807</b><span data-t="his.c1807">{{t:his.c1807}}</span></li>
+        <li><b>1819–1865</b><span data-t="his.c1819">{{t:his.c1819}}</span></li>
+        <li><b>1845</b><span data-t="his.c1845">{{t:his.c1845}}</span></li>
+        <li><b>1917</b><span data-t="his.c1917">{{t:his.c1917}}</span></li>
+      </ul>
+    </aside>
+    <div class="prosa">
+      <nav class="indice-pagina" aria-label="{{t:his.indice}}">
+        <span class="rotulo">[[his.indice]]</span>
+        <a href="#iglesia" data-t="his.ir.iglesia">{{t:his.ir.iglesia}}</a>
+        <a href="#visitas" data-t="his.ir.visitas">{{t:his.ir.visitas}}</a>
+        <a href="#templo" data-t="his.ir.templo">{{t:his.ir.templo}}</a>
+        <a href="#ermitas" data-t="his.ir.ermitas">{{t:his.ir.ermitas}}</a>
+        <a href="#mandatos" data-t="his.ir.mandatos">{{t:his.ir.mandatos}}</a>
+      </nav>
+      <h2 id="iglesia">[[his.iglesia.h]]</h2>
+      <p class="capital">[[his.iglesia.p1_h]]</p>
+      <figure class="fig">
+        <img src="imagenes/fachada.webp" width="1280" height="1003" loading="lazy" alt="{{t:his.fachada.cap}}">
+        <figcaption data-t="his.fachada.cap">{{t:his.fachada.cap}}</figcaption>
+      </figure>
+      <p>[[his.iglesia.p2_h]]</p>
+
+      <h2>[[his.organo.h]]</h2>
+      <p>[[his.organo.p]]</p>
+      <figure class="fig fig--arco">
+        <img src="imagenes/organo.webp" width="1280" height="960" loading="lazy" alt="{{t:his.organo.cap}}">
+        <figcaption style="text-align:center" data-t="his.organo.cap">{{t:his.organo.cap}}</figcaption>
+      </figure>
+
+      <h2>[[his.nave.h]]</h2>
+      <p>[[his.nave.p]]</p>
+      <figure class="fig">
+        <img src="imagenes/interior.webp" width="1280" height="960" loading="lazy" alt="{{t:his.nave.cap}}">
+        <figcaption data-t="his.nave.cap">{{t:his.nave.cap}}</figcaption>
+      </figure>
+
+      <h2 id="visitas">[[his.visitas.h]]</h2>
+      <p>[[his.visitas.p_h]]</p>
+      <ol class="visitas" id="visitas-lista"><li class="vacio">[[common.cargando]]</li></ol>
+
+      <h2 id="templo">[[his.templo.h]]</h2>
+      <p>[[his.templo.p]]</p>
+      <dl class="altares" id="altares-lista"></dl>
+      <h3 class="sub-h">[[his.tesoro.h]]</h3>
+      <p id="tesoro-texto"></p>
+
+      <h2 id="ermitas">[[his.ermitas.h]]</h2>
+      <dl class="altares" id="ermitas-lista"></dl>
+
+      <h2 id="mandatos">[[his.mandatos.h]]</h2>
+      <p>[[his.mandatos.p]]</p>
+      <ul class="mandatos" id="mandatos-lista"></ul>
+
+      <div class="fuente">
+        <span class="rotulo" style="display:block;margin-bottom:.4rem">[[his.fuente.h]]</span>
+        <p style="margin:0">[[his.fuente_h]]</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,37 @@
+{
+ "avisos": [
+  {
+   "fecha": "2026-12-18",
+   "destacado": true,
+   "titulo": {
+    "es": "Horario especial de Navidad",
+    "va": "Horari especial de Nadal",
+    "en": "Special Christmas schedule"
+   },
+   "texto": {
+    "es": "Misa de Nochebuena el jueves 24 a las 19:30 en la Parroquia, precedida a las 16:00 por el Jesuset de les Monges. Misa de Navidad el viernes 25 a las 11:30. Misa de víspera de Año Nuevo el jueves 31 a las 19:30 y Misa de Epifanía el miércoles 6 de enero a las 11:30.",
+    "va": "Missa de Nit de Nadal el dijous 24 a les 19:30 a la Parròquia, precedida a les 16:00 pel Jesuset de les Monges. Missa de Nadal el divendres 25 a les 11:30. Missa de vigília d'Any Nou el dijous 31 a les 19:30 i Missa d'Epifania el dimecres 6 de gener a les 11:30.",
+    "en": "Christmas Eve Mass on Thursday 24 at 19:30 at the Parish church, preceded at 16:00 by the Jesuset de les Monges. Christmas Mass on Friday 25 at 11:30. New Year's Eve vigil Mass on Thursday 31 at 19:30 and Epiphany Mass on Wednesday 6 January at 11:30."
+   },
+   "imagen": "",
+   "enlace": "horarios.html#navidad",
+   "caduca": "2027-01-07"
+  },
+  {
+   "fecha": "2026-12-15",
+   "destacado": false,
+   "titulo": {
+    "es": "Estrenamos web parroquial",
+    "va": "Estrenem web parroquial",
+    "en": "Our new parish website"
+   },
+   "texto": {
+    "es": "Desde aquí publicaremos los avisos, los cambios de horario y las actividades de la parroquia. Si algo cambia en las misas, lo verás primero en esta página.",
+    "va": "Des d'ací publicarem els avisos, els canvis d'horari i les activitats de la parròquia. Si alguna cosa canvia en les misses, ho veuràs primer en esta pàgina.",
+    "en": "From here we will publish notices, schedule changes and parish activities. If anything changes in the Masses, you will see it first on this page."
+   },
+   "imagen": "",
+   "caduca": ""
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# GitHub Pages: no publicar las herramientas de trabajo
+exclude:
+  - herramientas

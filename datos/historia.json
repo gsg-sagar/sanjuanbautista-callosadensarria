@@ -1,0 +1,496 @@
+{
+ "visitas": [
+  {
+   "anio": 1654,
+   "fecha": {
+    "es": "12 de julio",
+    "va": "12 de juliol",
+    "en": "12 July"
+   },
+   "casas": 80,
+   "personas": 300,
+   "visitador": {
+    "es": "El arzobispo de Valencia, fray Pedro de Urbina, en persona",
+    "va": "L'arquebisbe de València, fra Pedro de Urbina, en persona",
+    "en": "The Archbishop of Valencia, Fray Pedro de Urbina, in person"
+   },
+   "texto": {
+    "es": "Se aloja en el castillo y entra en la villa bajo palio y en procesión. Visita el Sagrario, la pila bautismal y el cementerio, y confirma. El rector es mosén Esteban López, natural de Alcoy, que había tomado posesión en noviembre de 1653.",
+    "va": "S'allotja al castell i entra a la vila davall pali i en processó. Visita el Sagrari, la pica baptismal i el cementeri, i confirma. El rector és mossén Esteban López, natural d'Alcoi, que havia pres possessió el novembre de 1653.",
+    "en": "He lodges at the castle and enters the town under a canopy, in procession. He inspects the tabernacle, the font and the cemetery, and administers confirmation. The rector is Esteban López, a native of Alcoy, in post since November 1653."
+   }
+  },
+  {
+   "anio": 1663,
+   "fecha": {
+    "es": "11 de noviembre",
+    "va": "11 de novembre",
+    "en": "11 November"
+   },
+   "casas": 100,
+   "personas": 400,
+   "visitador": {
+    "es": "El canónigo Bernardo Luis Vidal, por el arzobispo Martín López de Hontiveros",
+    "va": "El canonge Bernardo Luis Vidal, per l'arquebisbe Martín López de Hontiveros",
+    "en": "Canon Bernardo Luis Vidal, for Archbishop Martín López de Hontiveros"
+   },
+   "texto": {
+    "es": "El visitador se hospeda en la Abadía. Ordena que las parejas que ya se han dado palabra de matrimonio se casen en tres meses: algunas vivían así dos o tres años, con escándalo en el pueblo.",
+    "va": "El visitador s'hostatja a l'Abadia. Ordena que les parelles que ja s'han donat paraula de matrimoni es casen en tres mesos: algunes vivien així dos o tres anys, amb escàndol al poble.",
+    "en": "The visitor stays at the Abbey house. He orders couples already promised to each other to marry within three months: some had lived that way for two or three years, to the town's scandal."
+   }
+  },
+  {
+   "anio": 1666,
+   "fecha": {
+    "es": "16 de noviembre",
+    "va": "16 de novembre",
+    "en": "16 November"
+   },
+   "casas": 102,
+   "personas": 409,
+   "visitador": {
+    "es": "Un canónigo de Valencia, con la sede vacante",
+    "va": "Un canonge de València, amb la seu vacant",
+    "en": "A canon of Valencia, during the vacancy of the see"
+   },
+   "texto": {
+    "es": "Manda cerrar el cementerio con cerraja y llave y reparar sus paredes, restaurar la imagen del Santo Cristo del altar mayor y arreglar el tejado de la ermita de San Sebastián, que amenaza ruina: no se dirá misa en ella hasta que esté reparada.",
+    "va": "Mana tancar el cementeri amb pany i clau i reparar-ne les parets, restaurar la imatge del Sant Crist de l'altar major i adobar la teulada de l'ermita de Sant Sebastià, que amenaça ruïna: no s'hi dirà missa fins que estiga reparada.",
+    "en": "He orders the cemetery to be locked and its walls repaired, the Holy Christ image on the high altar restored, and the roof of the hermitage of Saint Sebastian, close to collapse, mended: no Mass is to be said there until it is."
+   }
+  },
+  {
+   "anio": 1673,
+   "fecha": {
+    "es": "15 de julio",
+    "va": "15 de juliol",
+    "en": "15 July"
+   },
+   "casas": 102,
+   "personas": 299,
+   "visitador": {
+    "es": "José Barberá, obispo de Maronea, por el arzobispo Luis Alfonso de los Cameros",
+    "va": "José Barberá, bisbe de Maronea, per l'arquebisbe Luis Alfonso de los Cameros",
+    "en": "José Barberá, Bishop of Maronea, for Archbishop Luis Alfonso de los Cameros"
+   },
+   "texto": {
+    "es": "La villa sigue siendo del marqués de Aytona. El acta nombra expresamente la iglesia «so invocación de San Juan Bautista». Continúa como rector Esteban López, cuya rectoría rendía unas 180 libras al año.",
+    "va": "La vila continua sent del marqués d'Aitona. L'acta anomena expressament l'església «so invocació de Sant Joan Baptista». Continua de rector Esteban López, la rectoria del qual rendia unes 180 lliures l'any.",
+    "en": "The town still belongs to the Marquis of Aytona. The record names the church \"under the invocation of Saint John the Baptist\". Esteban López is still rector; the living yielded about 180 pounds a year."
+   }
+  },
+  {
+   "anio": 1688,
+   "fecha": {
+    "es": "10 de diciembre",
+    "va": "10 de desembre",
+    "en": "10 December"
+   },
+   "casas": 140,
+   "personas": 400,
+   "visitador": {
+    "es": "Antonio Ferrer y Milán, obispo de Heliópolis, por el arzobispo fray Juan Tomás de Rocabertí",
+    "va": "Antonio Ferrer y Milán, bisbe d'Heliòpolis, per l'arquebisbe fra Juan Tomás de Rocabertí",
+    "en": "Antonio Ferrer y Milán, Bishop of Heliopolis, for Archbishop Fray Juan Tomás de Rocabertí"
+   },
+   "texto": {
+    "es": "La parroquia de Callosa tiene como anejos la Torre y villa de Altea y los lugares de Micleta y Algar, ya despoblados. El rector paga cada año quince libras al vicario de Altea.",
+    "va": "La parròquia de Callosa té com a annexos la Torre i vila d'Altea i els llocs de Micleta i Algar, ja despoblats. El rector paga cada any quinze lliures al vicari d'Altea.",
+    "en": "Callosa's parish includes the tower and town of Altea and the hamlets of Micleta and Algar, by then deserted. The rector pays fifteen pounds a year to the vicar of Altea."
+   }
+  },
+  {
+   "anio": 1725,
+   "fecha": {
+    "es": "5 de enero",
+    "va": "5 de gener",
+    "en": "5 January"
+   },
+   "casas": null,
+   "personas": null,
+   "visitador": {
+    "es": "El canónigo Antonio Tegores y Valenzuela, con la sede vacante",
+    "va": "El canonge Antonio Tegores y Valenzuela, amb la seu vacant",
+    "en": "Canon Antonio Tegores y Valenzuela, during the vacancy of the see"
+   },
+   "texto": {
+    "es": "Ordena barrer la iglesia y las capillas una vez por semana y quitar el polvo de los altares, y que el sacristán toque a misa tres veces, con tiempo entre toque y toque, para que los vecinos puedan llegar.",
+    "va": "Ordena agranar l'església i les capelles una vegada per setmana i llevar la pols dels altars, i que el sagristà toque a missa tres vegades, amb temps entre toc i toc, perquè els veïns puguen arribar.",
+    "en": "He orders the church and chapels to be swept once a week and the altars dusted, and the sacristan to ring for Mass three times, well spaced, so that people can arrive in time."
+   }
+  },
+  {
+   "anio": 1732,
+   "fecha": {
+    "es": "22 de noviembre",
+    "va": "22 de novembre",
+    "en": "22 November"
+   },
+   "casas": null,
+   "personas": null,
+   "visitador": {
+    "es": "El obispo de Albarracín",
+    "va": "El bisbe d'Albarrasí",
+    "en": "The Bishop of Albarracín"
+   },
+   "texto": {
+    "es": "Confirma y revisa libros y cuentas. Es rector el doctor Agapito Blasco, que seguirá al frente de la parroquia en 1758.",
+    "va": "Confirma i revisa llibres i comptes. És rector el doctor Agapito Blasco, que continuarà al capdavant de la parròquia el 1758.",
+    "en": "He confirms and checks the books and accounts. The rector is Dr Agapito Blasco, still in charge of the parish in 1758."
+   }
+  },
+  {
+   "anio": 1758,
+   "fecha": {
+    "es": "3 de julio",
+    "va": "3 de juliol",
+    "en": "3 July"
+   },
+   "casas": 500,
+   "personas": 1990,
+   "visitador": {
+    "es": "José Ignacio Piñana, por el arzobispo Andrés Mayoral",
+    "va": "José Ignacio Piñana, per l'arquebisbe Andrés Mayoral",
+    "en": "José Ignacio Piñana, for Archbishop Andrés Mayoral"
+   },
+   "texto": {
+    "es": "Callosa ha crecido mucho: quinientas casas. Se levanta el inventario completo de altares y ornamentos que resumimos más abajo. Se manda hacer cada año un padrón de feligreses por calles y familias.",
+    "va": "Callosa ha crescut molt: cinc-centes cases. S'alça l'inventari complet d'altars i ornaments que resumim més avall. Es mana fer cada any un padró de feligresos per carrers i famílies.",
+    "en": "Callosa has grown a great deal: five hundred houses. A full inventory of altars and vestments is drawn up (summarised below), and a yearly register of parishioners by street and family is ordered."
+   }
+  },
+  {
+   "anio": 1772,
+   "fecha": {
+    "es": "10 de noviembre",
+    "va": "10 de novembre",
+    "en": "10 November"
+   },
+   "casas": null,
+   "personas": 3000,
+   "vecinos": 800,
+   "visitador": {
+    "es": "Fray Rafael Lasala, obispo de Adramite y auxiliar de Valencia",
+    "va": "Fra Rafael Lasala, bisbe d'Adramit i auxiliar de València",
+    "en": "Fray Rafael Lasala, Bishop of Adramyttium and auxiliary of Valencia"
+   },
+   "texto": {
+    "es": "La villa ya es de la Corona. Es cura el doctor José Escrivà (desde 1765). La nueva iglesia está en obras: el Ayuntamiento pide, y obtiene, que las limosnas recogidas para una lámpara a la Virgen de los Dolores se destinen a la nueva fábrica, donde se hará una capilla con su título.",
+    "va": "La vila ja és de la Corona. És rector el doctor José Escrivà (des de 1765). La nova església està en obres: l'Ajuntament demana, i obté, que les almoines arreplegades per a una llàntia a la Mare de Déu dels Dolors es destinen a la nova fàbrica, on es farà una capella amb el seu títol.",
+    "en": "The town now belongs to the Crown. The parish priest is Dr José Escrivà (since 1765). The new church is under construction: the town council asks, successfully, that alms collected for a lamp to Our Lady of Sorrows go to the new building, where a chapel will bear her name."
+   }
+  },
+  {
+   "anio": 1783,
+   "fecha": {
+    "es": "9 de junio",
+    "va": "9 de juny",
+    "en": "9 June"
+   },
+   "casas": 826,
+   "personas": 3189,
+   "visitador": {
+    "es": "Juan Bautista Ferrer, por el arzobispo Francisco Fabián y Fuero",
+    "va": "Juan Bautista Ferrer, per l'arquebisbe Francisco Fabián y Fuero",
+    "en": "Juan Bautista Ferrer, for Archbishop Francisco Fabián y Fuero"
+   },
+   "texto": {
+    "es": "Visita de espíritu ilustrado: manda retirar los exvotos de altares, capillas y ermitas, no admitir milagros ni reliquias nuevos sin aprobación del arzobispo, ordenar el archivo parroquial y que no salga de él ningún libro.",
+    "va": "Visita d'esperit il·lustrat: mana retirar els exvots d'altars, capelles i ermites, no admetre miracles ni relíquies nous sense aprovació de l'arquebisbe, ordenar l'arxiu parroquial i que no n'isca cap llibre.",
+    "en": "An Enlightenment-minded visit: votive offerings are to be removed from altars, chapels and hermitages, no new miracles or relics accepted without the archbishop's approval, and the parish archive put in order, with no book to leave it."
+   }
+  },
+  {
+   "anio": 1792,
+   "fecha": {
+    "es": "27 de julio",
+    "va": "27 de juliol",
+    "en": "27 July"
+   },
+   "casas": null,
+   "personas": null,
+   "visitador": {
+    "es": "José Castell, por el arzobispo Francisco Fabián y Fuero",
+    "va": "José Castell, per l'arquebisbe Francisco Fabián y Fuero",
+    "en": "José Castell, for Archbishop Francisco Fabián y Fuero"
+   },
+   "texto": {
+    "es": "La ermita de San Vicente Ferrer está en regla; la de San Miguel y Santa Bárbara sigue en entredicho por no tener licencia. Al inventario solo se añade un reloj en el presbiterio.",
+    "va": "L'ermita de Sant Vicent Ferrer està en regla; la de Sant Miquel i Santa Bàrbara continua en entredit per no tindre llicència. A l'inventari només s'afig un rellotge al presbiteri.",
+    "en": "The hermitage of Saint Vincent Ferrer is in order; that of Saint Michael and Saint Barbara remains under interdict for lack of a licence. The only addition to the inventory is a clock in the sanctuary."
+   }
+  },
+  {
+   "anio": 1807,
+   "fecha": {
+    "es": "15 de octubre",
+    "va": "15 d'octubre",
+    "en": "15 October"
+   },
+   "casas": null,
+   "personas": null,
+   "visitador": {
+    "es": "Pedro Baeza, por el arzobispo Joaquín Company",
+    "va": "Pedro Baeza, per l'arquebisbe Joaquín Company",
+    "en": "Pedro Baeza, for Archbishop Joaquín Company"
+   },
+   "texto": {
+    "es": "Última visita del manuscrito. La villa es del conde de Sumacàrcer y el visitador se aloja en casa del cura ecónomo. Se registran las nuevas ermitas de San José y San Roque.",
+    "va": "Última visita del manuscrit. La vila és del comte de Sumacàrcer i el visitador s'allotja a casa del rector ecònom. Es registren les noves ermites de Sant Josep i Sant Roc.",
+    "en": "The last visit in the manuscript. The town belongs to the Count of Sumacàrcer and the visitor stays with the acting parish priest. The new hermitages of Saint Joseph and Saint Roch are recorded."
+   }
+  }
+ ],
+ "altares": [
+  {
+   "nombre": {
+    "es": "Altar mayor",
+    "va": "Altar major",
+    "en": "High altar"
+   },
+   "texto": {
+    "es": "Retablo de mazonería con San Juan Bautista en el nicho y, alrededor, San José, San Jaime, San Sebastián, San Gregorio, San Roque, la Resurrección y San Esteban. Lámpara grande de plata y un lienzo de la Virgen de los Desamparados en el presbiterio.",
+    "va": "Retaule de maçoneria amb Sant Joan Baptista al nínxol i, al voltant, Sant Josep, Sant Jaume, Sant Sebastià, Sant Gregori, Sant Roc, la Resurrecció i Sant Esteve. Llàntia gran de plata i un llenç de la Mare de Déu dels Desemparats al presbiteri.",
+    "en": "Carved altarpiece with Saint John the Baptist in the central niche, surrounded by Saints Joseph, James, Sebastian, Gregory, Roch and Stephen and the Resurrection. A large silver lamp and a canvas of Our Lady of the Forsaken in the sanctuary."
+   }
+  },
+  {
+   "nombre": {
+    "es": "Capilla de la Comunión",
+    "va": "Capella de la Comunió",
+    "en": "Communion chapel"
+   },
+   "texto": {
+    "es": "Dedicada a San Joaquín, con su imagen y la de la Virgen, un crucifijo y un frontal pintado con el escudo de la Sagrada Familia.",
+    "va": "Dedicada a Sant Joaquim, amb la seua imatge i la de la Mare de Déu, un crucifix i un frontal pintat amb l'escut de la Sagrada Família.",
+    "en": "Dedicated to Saint Joachim, with his image and the Virgin's, a crucifix and a painted frontal bearing the arms of the Holy Family."
+   }
+  },
+  {
+   "nombre": {
+    "es": "Virgen del Rosario",
+    "va": "Mare de Déu del Roser",
+    "en": "Our Lady of the Rosary"
+   },
+   "texto": {
+    "es": "Retablo nuevo tallado con la Virgen del Rosario y una imagen de San Benito de Palermo; el retablo viejo había pasado a la capilla de la Comunión.",
+    "va": "Retaule nou tallat amb la Mare de Déu del Roser i una imatge de Sant Benet de Palerm; el retaule vell havia passat a la capella de la Comunió.",
+    "en": "A new carved altarpiece with Our Lady of the Rosary and an image of Saint Benedict of Palermo; the old one had been moved to the Communion chapel."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San Miguel Arcángel",
+    "va": "Sant Miquel Arcàngel",
+    "en": "Saint Michael the Archangel"
+   },
+   "texto": {
+    "es": "Retablo de lienzo tallado con la imagen del arcángel.",
+    "va": "Retaule de llenç tallat amb la imatge de l'arcàngel.",
+    "en": "Carved altarpiece with a painting of the archangel."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San Antonio Abad",
+    "va": "Sant Antoni Abat",
+    "en": "Saint Anthony the Abbot"
+   },
+   "texto": {
+    "es": "Imagen del santo en retablo de madera, rematado con un lienzo de San Antonio de Padua.",
+    "va": "Imatge del sant en retaule de fusta, rematat amb un llenç de Sant Antoni de Pàdua.",
+    "en": "Image of the saint in a wooden altarpiece crowned by a painting of Saint Anthony of Padua."
+   }
+  },
+  {
+   "nombre": {
+    "es": "Virgen de los Desamparados",
+    "va": "Mare de Déu dels Desemparats",
+    "en": "Our Lady of the Forsaken"
+   },
+   "texto": {
+    "es": "Imagen encarnada y dorada en retablo de mazonería, con cortina para cubrir el nicho.",
+    "va": "Imatge encarnada i daurada en retaule de maçoneria, amb cortina per a cobrir el nínxol.",
+    "en": "Painted and gilded image in a carved altarpiece, with a curtain to veil the niche."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San José",
+    "va": "Sant Josep",
+    "en": "Saint Joseph"
+   },
+   "texto": {
+    "es": "Gran lienzo con el santo patriarca junto a Santa Lucía, Santa Águeda y San Blas.",
+    "va": "Gran llenç amb el sant patriarca al costat de Santa Llúcia, Santa Àgueda i Sant Blai.",
+    "en": "A large canvas of Saint Joseph with Saints Lucy, Agatha and Blaise."
+   }
+  },
+  {
+   "nombre": {
+    "es": "Purísima Concepción",
+    "va": "Puríssima Concepció",
+    "en": "Immaculate Conception"
+   },
+   "texto": {
+    "es": "Retablo de mazonería sin dorar con la imagen de la Inmaculada.",
+    "va": "Retaule de maçoneria sense daurar amb la imatge de la Immaculada.",
+    "en": "Ungilded carved altarpiece with the image of the Immaculate Conception."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San Pedro",
+    "va": "Sant Pere",
+    "en": "Saint Peter"
+   },
+   "texto": {
+    "es": "Lienzo con la imagen del santo y lámpara de azófar.",
+    "va": "Llenç amb la imatge del sant i llàntia de llautó.",
+    "en": "A painting of the saint and a brass lamp."
+   }
+  },
+  {
+   "nombre": {
+    "es": "Santísimo Cristo",
+    "va": "Santíssim Crist",
+    "en": "Holy Christ"
+   },
+   "texto": {
+    "es": "Imagen de talla en un nicho que se cubría con cortinas de seda morada.",
+    "va": "Imatge de talla en un nínxol que es cobria amb cortines de seda morada.",
+    "en": "A carved figure in a niche veiled with purple silk curtains."
+   }
+  },
+  {
+   "nombre": {
+    "es": "Pila bautismal",
+    "va": "Pica baptismal",
+    "en": "Baptismal font"
+   },
+   "texto": {
+    "es": "Presidida por un gran lienzo de San Antonio Abad; al lado, otro con las almas del Purgatorio.",
+    "va": "Presidida per un gran llenç de Sant Antoni Abat; al costat, un altre amb les ànimes del Purgatori.",
+    "en": "Overlooked by a large canvas of Saint Anthony the Abbot, beside another of the souls in Purgatory."
+   }
+  }
+ ],
+ "tesoro": {
+  "es": "En 1807 la parroquia guardaba una custodia con pie de bronce y rayos de plata, un globo de plata para llevar la comunión a los enfermos, una cruz de plata con reliquia del <em>Lignum Crucis</em>, tres cálices, incensarios, crismeras y un hisopo de plata, y en el campanario dos campanas grandes con reloj.",
+  "va": "El 1807 la parròquia guardava una custòdia amb peu de bronze i raigs de plata, un globus de plata per a portar la comunió als malalts, una creu de plata amb relíquia del <em>Lignum Crucis</em>, tres calzes, encensers, crismeres i un hisop de plata, i al campanar dues campanes grans amb rellotge.",
+  "en": "In 1807 the parish kept a monstrance with a bronze foot and silver rays, a silver pyx for taking communion to the sick, a silver cross with a relic of the <em>Lignum Crucis</em>, three chalices, censers, chrismatories and a silver aspergillum, and in the tower two large bells with a clock."
+ },
+ "ermitas": [
+  {
+   "nombre": {
+    "es": "San Sebastián",
+    "va": "Sant Sebastià",
+    "en": "Saint Sebastian"
+   },
+   "texto": {
+    "es": "En 1666 amenazaba ruina: el visitador prohibió decir misa hasta reparar el tejado y la puerta.",
+    "va": "El 1666 amenaçava ruïna: el visitador va prohibir dir missa fins que s'adobaren la teulada i la porta.",
+    "en": "Close to collapse in 1666: the visitor forbade Mass there until the roof and door were repaired."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San Vicente Ferrer",
+    "va": "Sant Vicent Ferrer",
+    "en": "Saint Vincent Ferrer"
+   },
+   "texto": {
+    "es": "En la partida de Mosmai. En 1792 tenía licencia y los ornamentos necesarios.",
+    "va": "A la partida de Mosmai. El 1792 tenia llicència i els ornaments necessaris.",
+    "en": "In the Mosmai area. In 1792 it was licensed and properly furnished."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San Miguel y Santa Bárbara",
+    "va": "Sant Miquel i Santa Bàrbara",
+    "en": "Saint Michael and Saint Barbara"
+   },
+   "texto": {
+    "es": "Sin licencia en 1792, por lo que seguía en entredicho.",
+    "va": "Sense llicència el 1792, per la qual cosa continuava en entredit.",
+    "en": "Unlicensed in 1792, and therefore still under interdict."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San Roque",
+    "va": "Sant Roc",
+    "en": "Saint Roch"
+   },
+   "texto": {
+    "es": "En la partida de Algar. Erigida por decreto de 23 de junio de 1801 y bendecida por el vicario Vicente Galiana.",
+    "va": "A la partida d'Algar. Erigida per decret de 23 de juny de 1801 i beneïda pel vicari Vicent Galiana.",
+    "en": "In the Algar area. Founded by decree of 23 June 1801 and blessed by the vicar Vicente Galiana."
+   }
+  },
+  {
+   "nombre": {
+    "es": "San José",
+    "va": "Sant Josep",
+    "en": "Saint Joseph"
+   },
+   "texto": {
+    "es": "En la partida de Micleta, en la heredad de Andrés Ferrandis. Erigida por decreto de 15 de mayo de 1803.",
+    "va": "A la partida de Micleta, a l'heretat d'Andrés Ferrandis. Erigida per decret de 15 de maig de 1803.",
+    "en": "In the Micleta area, on the estate of Andrés Ferrandis. Founded by decree of 15 May 1803."
+   }
+  }
+ ],
+ "mandatos": [
+  {
+   "anio": 1663,
+   "texto": {
+    "es": "Que las parejas comprometidas se casen en tres meses, bajo pena de excomunión y cinco libras de multa.",
+    "va": "Que les parelles compromeses es casen en tres mesos, davall pena d'excomunió i cinc lliures de multa.",
+    "en": "Engaged couples must marry within three months, on pain of excommunication and a five-pound fine."
+   }
+  },
+  {
+   "anio": 1725,
+   "texto": {
+    "es": "Barrer la iglesia cada semana y tocar a misa tres veces, con tiempo entre toques.",
+    "va": "Agranar l'església cada setmana i tocar a missa tres vegades, amb temps entre tocs.",
+    "en": "Sweep the church weekly and ring for Mass three times, with time between peals."
+   }
+  },
+  {
+   "anio": 1758,
+   "texto": {
+    "es": "Vigilar el cumplimiento pascual: había quien conseguía la cédula de confesión de otro.",
+    "va": "Vigilar el compliment pasqual: hi havia qui aconseguia la cèdula de confessió d'un altre.",
+    "en": "Check Easter duties: some people obtained someone else's confession certificate."
+   }
+  },
+  {
+   "anio": 1758,
+   "texto": {
+    "es": "Que los prometidos no vivan bajo el mismo techo antes de la boda.",
+    "va": "Que els promesos no visquen davall el mateix sostre abans de les noces.",
+    "en": "Engaged couples are not to live under the same roof before the wedding."
+   }
+  },
+  {
+   "anio": 1778,
+   "texto": {
+    "es": "Sentencia del pleito con los capuchinos: el cura no puede entrar con cruz alta y estola en la iglesia del convento, fundado en 1621, para oficiar entierros.",
+    "va": "Sentència del plet amb els caputxins: el rector no pot entrar amb creu alçada i estola a l'església del convent, fundat el 1621, per a oficiar enterraments.",
+    "en": "Ruling in the lawsuit with the Capuchins: the parish priest may not enter the friary church, founded in 1621, with processional cross and stole to officiate at burials."
+   }
+  },
+  {
+   "anio": 1783,
+   "texto": {
+    "es": "Retirar los exvotos y no admitir nuevos milagros sin aprobación; y practicar la cesárea y disponer de la «máquina fumigatoria» para reanimar ahogados.",
+    "va": "Retirar els exvots i no admetre nous miracles sense aprovació; i practicar la cesària i disposar de la «màquina fumigatòria» per a reanimar ofegats.",
+    "en": "Remove votive offerings and accept no new miracles without approval; perform caesarean sections and keep the \"fumigation machine\" used to revive the drowned."
+   }
+  }
+ ]
+}

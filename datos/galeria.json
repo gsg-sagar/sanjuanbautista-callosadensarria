@@ -1,0 +1,76 @@
+{
+ "fotos": [
+  {
+   "imagen": "imagenes/hero.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "La cúpula de tejas azules sobre Callosa d'en Sarrià",
+    "va": "La cúpula de teules blaves sobre Callosa d'en Sarrià",
+    "en": "The blue-tiled dome above Callosa d'en Sarrià"
+   }
+  },
+  {
+   "imagen": "imagenes/fachada.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "Fachada principal de mármol, Plaça d'Espanya",
+    "va": "Façana principal de marbre, Plaça d'Espanya",
+    "en": "Main marble façade, Plaça d'Espanya"
+   }
+  },
+  {
+   "imagen": "imagenes/interior.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "Interior de la nave principal",
+    "va": "Interior de la nau principal",
+    "en": "Inside the main nave"
+   }
+  },
+  {
+   "imagen": "imagenes/hero11.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "Bóveda de la nave",
+    "va": "Volta de la nau",
+    "en": "Vault of the nave"
+   }
+  },
+  {
+   "imagen": "imagenes/organo.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "Órgano barroco de 1754",
+    "va": "Orgue barroc de 1754",
+    "en": "1754 Baroque organ"
+   }
+  },
+  {
+   "imagen": "imagenes/capilla_virgeninjurias.webp",
+   "categoria": "capillas",
+   "titulo": {
+    "es": "Capilla de la Virgen de las Injurias",
+    "va": "Capella de la Mare de Déu de les Injúries",
+    "en": "Chapel of Our Lady of the Injuries"
+   }
+  },
+  {
+   "imagen": "imagenes/capilla_asilo.webp",
+   "categoria": "capillas",
+   "titulo": {
+    "es": "Capilla del Asilo",
+    "va": "Capella de l'Asil",
+    "en": "Care Home Chapel"
+   }
+  },
+  {
+   "imagen": "imagenes/adoracion_eucaristica.webp",
+   "categoria": "capillas",
+   "titulo": {
+    "es": "Exposición del Santísimo Sacramento",
+    "va": "Exposició del Santíssim Sagrament",
+    "en": "Exposition of the Blessed Sacrament"
+   }
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "titulo": {
+  "es": "Horario especial de Navidad",
+  "va": "Horari especial de Nadal",
+  "en": "Special Christmas schedule"
+ },
+ "hasta": "2027-01-06",
+ "dias": [
+  {
+   "fecha": "2026-12-24",
+   "nombre": {
+    "es": "Nochebuena",
+    "va": "Nit de Nadal",
+    "en": "Christmas Eve"
+   },
+   "misas": [
+    {
+     "hora": "16:00",
+     "texto": {
+      "es": "Jesuset de les Monges",
+      "va": "Jesuset de les Monges",
+      "en": "Jesuset de les Monges"
+     },
+     "lugar": ""
+    },
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa de Nochebuena",
+      "va": "Missa de Nit de Nadal",
+      "en": "Christmas Eve Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "nombre": {
+    "es": "Navidad",
+    "va": "Nadal",
+    "en": "Christmas Day"
+   },
+   "misas": [
+    {
+     "hora": "10:15",
+     "texto": {
+      "es": "Misa en el Asilo",
+      "va": "Missa a l'Asil",
+      "en": "Mass at the Care Home"
+     },
+     "lugar": ""
+    },
+    {
+     "hora": "11:30",
+     "texto": {
+      "es": "Misa de Navidad",
+      "va": "Missa de Nadal",
+      "en": "Christmas Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "nombre": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "misas": [
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-27",
+   "nombre": {
+    "es": "Sagrada Familia",
+    "va": "Sagrada Família",
+    "en": "Holy Family"
+   },
+   "misas": [
+    {
+     "hora": "09:30",
+     "texto": {
+      "es": "Misa dominical",
+      "va": "Missa dominical",
+      "en": "Sunday Mass"
+     },
+     "lugar": "iglesia"
+    },
+    {
+     "hora": "11:30",
+     "texto": {
+      "es": "Misa dominical",
+      "va": "Missa dominical",
+      "en": "Sunday Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "nombre": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "misas": [
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "injurias"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "nombre": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "misas": [
+    {
+     "hora": "09:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "injurias"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "nombre": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "misas": [
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "injurias"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "nombre": {
+    "es": "Víspera de Año Nuevo",
+    "va": "Vigília d'Any Nou",
+    "en": "New Year's Eve"
+   },
+   "misas": [
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa de víspera",
+      "va": "Missa de vigília",
+      "en": "Vigil Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "nombre": {
+    "es": "Año Nuevo",
+    "va": "Any Nou",
+    "en": "New Year's Day"
+   },
+   "misas": [
+    {
+     "hora": "10:15",
+     "texto": {
+      "es": "Misa en el Asilo",
+      "va": "Missa a l'Asil",
+      "en": "Mass at the Care Home"
+     },
+     "lugar": ""
+    },
+    {
+     "hora": "11:30",
+     "texto": {
+      "es": "Misa de Navidad",
+      "va": "Missa de Nadal",
+      "en": "Christmas Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-02",
+   "nombre": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "misas": [
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-03",
+   "nombre": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "misas": [
+    {
+     "hora": "09:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "iglesia"
+    },
+    {
+     "hora": "11:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "nombre": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "misas": [
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "injurias"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-05",
+   "nombre": {
+    "es": "Víspera de Epifanía",
+    "va": "Vigília de l'Epifania",
+    "en": "Epiphany Eve"
+   },
+   "misas": [
+    {
+     "hora": "17:00",
+     "texto": {
+      "es": "Misa de víspera",
+      "va": "Missa de vigília",
+      "en": "Vigil Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-06",
+   "nombre": {
+    "es": "Epifanía",
+    "va": "Epifania",
+    "en": "Epiphany"
+   },
+   "misas": [
+    {
+     "hora": "10:15",
+     "texto": {
+      "es": "Misa en el Asilo",
+      "va": "Missa a l'Asil",
+      "en": "Mass at the Care Home"
+     },
+     "lugar": ""
+    },
+    {
+     "hora": "11:30",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  }
+ ]
+}

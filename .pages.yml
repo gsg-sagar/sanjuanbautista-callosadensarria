@@ -1,0 +1,588 @@
+# Panel de edición (Pages CMS) — https://pagescms.org
+# Cada apartado edita uno de los archivos de la carpeta /datos.
+# Solo usa opciones documentadas en https://pagescms.org/docs/reference.md
+media:
+  input: imagenes
+  output: /imagenes
+settings:
+  content:
+    merge: true
+content:
+  - name: avisos
+    label: "📣 Avisos y noticias"
+    type: file
+    path: datos/avisos.json
+    format: json
+    fields:
+      - name: avisos
+        label: Avisos
+        type: object
+        list: true
+        fields:
+          - name: fecha
+            label: Fecha de publicación
+            type: date
+          - name: destacado
+            label: Destacar arriba (aviso importante)
+            type: boolean
+          - name: titulo
+            label: Título
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: texto
+            label: Texto
+            type: object
+            description: "Si dejas Valencià o English vacíos, se mostrará el texto en español."
+            fields:
+              - name: es
+                label: Español
+                type: text
+              - name: va
+                label: Valencià
+                type: text
+              - name: en
+                label: English
+                type: text
+          - name: imagen
+            label: Imagen (opcional)
+            type: image
+          - name: enlace
+            label: Enlace al pulsar "Ver el horario completo" (opcional, ej. horarios.html#navidad)
+            type: string
+          - name: caduca
+            label: Dejar de mostrar a partir del día (opcional)
+            type: date
+  - name: navidad
+    label: "🎄 Horario especial de Navidad"
+    type: file
+    path: datos/navidad.json
+    format: json
+    fields:
+      - name: hasta
+        label: Mostrar hasta el día (después se oculta solo)
+        type: date
+      - name: dias
+        label: Días
+        type: object
+        list: true
+        fields:
+          - name: fecha
+            label: Fecha
+            type: date
+          - name: nombre
+            label: Nombre de la fiesta (opcional, ej. Nochebuena)
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: misas
+            label: Misas de ese día
+            type: object
+            list: true
+            fields:
+              - name: hora
+                label: Hora (ej. 19:30)
+                type: string
+              - name: texto
+                label: Qué se celebra
+                type: object
+                fields:
+                  - name: es
+                    label: Español
+                    type: string
+                  - name: va
+                    label: Valencià
+                    type: string
+                  - name: en
+                    label: English
+                    type: string
+              - name: lugar
+                label: Lugar
+                type: select
+                options:
+                  values:
+                    - { value: "", label: "(no indicar)" }
+                    - { value: iglesia, label: "En la Parroquia" }
+                    - { value: injurias, label: "Capilla de la Patrona" }
+  - name: horarios
+    label: "🕯️ Horarios de misa"
+    type: file
+    path: datos/horarios.json
+    format: json
+    fields:
+      - name: cambios
+        label: Cambios de horario (Navidad, Semana Santa, fiestas…)
+        type: object
+        list: true
+        fields:
+          - name: fecha
+            label: Día del cambio
+            type: date
+          - name: accion
+            label: ¿Qué ocurre ese día?
+            type: select
+            options:
+              values:
+                - { value: suspender, label: "Se suspende una celebración" }
+                - { value: anadir, label: "Se añade una celebración extraordinaria" }
+          - name: lugar
+            label: Lugar
+            type: select
+            options:
+              values:
+                - { value: iglesia, label: "Iglesia de San Juan Bautista" }
+                - { value: injurias, label: "Capilla Virgen de las Injurias" }
+                - { value: asilo, label: "Capilla del Asilo" }
+                - { value: despacho, label: "Despacho parroquial" }
+                - { value: todos, label: "Todos los lugares" }
+          - name: tipo
+            label: Tipo de celebración
+            type: select
+            options:
+              values:
+                - { value: misa, label: "Misa" }
+                - { value: santisimo, label: "Exposición del Santísimo" }
+                - { value: despacho, label: "Despacho parroquial" }
+                - { value: caritas, label: "Cáritas" }
+                - { value: todos, label: "Todos" }
+          - name: hora
+            label: Hora (HH:MM). Al suspender, déjalo vacío para suspender todas las de ese lugar
+            type: string
+          - name: nota
+            label: Nota (opcional)
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+      - name: celebraciones
+        label: Horario habitual semanal
+        type: object
+        list: true
+        fields:
+          - name: lugar
+            label: Lugar
+            type: select
+            options:
+              values:
+                - { value: iglesia, label: "Iglesia de San Juan Bautista" }
+                - { value: injurias, label: "Capilla Virgen de las Injurias" }
+                - { value: asilo, label: "Capilla del Asilo" }
+                - { value: despacho, label: "Despacho parroquial" }
+          - name: tipo
+            label: Tipo
+            type: select
+            options:
+              values:
+                - { value: misa, label: "Misa" }
+                - { value: santisimo, label: "Exposición del Santísimo" }
+                - { value: despacho, label: "Despacho parroquial" }
+                - { value: caritas, label: "Cáritas" }
+          - name: dias
+            label: Días de la semana
+            type: select
+            options:
+              multiple: true
+              values:
+                - { value: lun, label: "Lunes" }
+                - { value: mar, label: "Martes" }
+                - { value: mie, label: "Miércoles" }
+                - { value: jue, label: "Jueves" }
+                - { value: vie, label: "Viernes" }
+                - { value: sab, label: "Sábado" }
+                - { value: dom, label: "Domingo" }
+          - name: hora
+            label: Hora (HH:MM, por ejemplo 19:30)
+            type: string
+      - name: lugares
+        label: Lugares de culto (ficha, dirección, mapa)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Identificador (no cambiar)
+            type: string
+          - name: nombre
+            label: Nombre
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: tipo
+            label: Tipo (Sede parroquial, Capilla…)
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: direccion
+            label: Dirección
+            type: string
+          - name: mapa
+            label: Enlace de Google Maps
+            type: string
+          - name: imagen
+            label: Foto
+            type: image
+  - name: calendario
+    label: "📅 Calendario de eventos"
+    type: file
+    path: datos/calendario.json
+    format: json
+    fields:
+      - name: eventos
+        label: Eventos
+        type: object
+        list: true
+        fields:
+          - name: fecha
+            label: Fecha
+            type: date
+          - name: fecha_fin
+            label: Fecha de fin (si dura varios días)
+            type: date
+          - name: hora
+            label: Hora de inicio (HH:MM, opcional)
+            type: string
+          - name: hora_fin
+            label: Hora de fin (HH:MM, opcional)
+            type: string
+          - name: titulo
+            label: Título
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: lugar
+            label: Lugar
+            type: string
+          - name: descripcion
+            label: Descripción
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: text
+              - name: va
+                label: Valencià
+                type: text
+              - name: en
+                label: English
+                type: text
+  - name: pastoral
+    label: "🌱 Pastoral y grupos"
+    type: file
+    path: datos/pastoral.json
+    format: json
+    fields:
+      - name: grupos
+        label: Grupos
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Identificador (no cambiar)
+            type: string
+          - name: categoria
+            label: Categoría
+            type: select
+            options:
+              values:
+                - { value: ninos, label: "Niños y preadolescentes" }
+                - { value: jovenes, label: "Jóvenes" }
+                - { value: adultos, label: "Adultos" }
+                - { value: servicio, label: "Servicio y caridad" }
+          - name: logo
+            label: Logotipo
+            type: image
+          - name: nombre
+            label: Nombre
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: subtitulo
+            label: Subtítulo
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: descripcion
+            label: Descripción
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: text
+              - name: va
+                label: Valencià
+                type: text
+              - name: en
+                label: English
+                type: text
+          - name: horario
+            label: Horario (texto que se muestra)
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: dias
+            label: Días de reunión (para la agenda semanal)
+            type: select
+            options:
+              multiple: true
+              values:
+                - { value: lun, label: "Lunes" }
+                - { value: mar, label: "Martes" }
+                - { value: mie, label: "Miércoles" }
+                - { value: jue, label: "Jueves" }
+                - { value: vie, label: "Viernes" }
+                - { value: sab, label: "Sábado" }
+                - { value: dom, label: "Domingo" }
+          - name: desde
+            label: Hora de inicio (HH:MM)
+            type: string
+          - name: hasta
+            label: Hora de fin (HH:MM)
+            type: string
+          - name: enlace
+            label: Enlace externo (opcional)
+            type: string
+          - name: enlace_texto
+            label: Texto del enlace
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+  - name: cofradias
+    label: "⛪ Cofradías"
+    type: file
+    path: datos/cofradias.json
+    format: json
+    fields:
+      - name: cofradias
+        label: Cofradías
+        type: object
+        list: true
+        fields:
+          - name: logo
+            label: Imagen
+            type: image
+          - name: nombre
+            label: Nombre
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: descripcion
+            label: Descripción
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: text
+              - name: va
+                label: Valencià
+                type: text
+              - name: en
+                label: English
+                type: text
+          - name: facebook
+            label: Facebook (opcional)
+            type: string
+          - name: instagram
+            label: Instagram (opcional)
+            type: string
+  - name: galeria
+    label: "🖼️ Galería"
+    type: file
+    path: datos/galeria.json
+    format: json
+    fields:
+      - name: fotos
+        label: Fotografías
+        type: object
+        list: true
+        fields:
+          - name: imagen
+            label: Foto
+            type: image
+          - name: categoria
+            label: Categoría
+            type: select
+            options:
+              values:
+                - { value: templo, label: "El templo" }
+                - { value: capillas, label: "Capillas" }
+                - { value: comunidad, label: "Comunidad" }
+          - name: titulo
+            label: Pie de foto
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+  - name: parroquia
+    label: "📞 Contacto, donativos y redes"
+    type: file
+    path: datos/parroquia.json
+    format: json
+    fields:
+      - name: contacto
+        label: Contacto
+        type: object
+        fields:
+          - name: email
+            label: Correo electrónico
+            type: string
+          - name: despacho_direccion
+            label: Dirección del despacho
+            type: string
+          - name: despacho_mapa
+            label: Enlace de mapa del despacho
+            type: string
+      - name: redes
+        label: Redes sociales
+        type: object
+        fields:
+          - name: instagram
+            label: Instagram
+            type: string
+          - name: facebook
+            label: Facebook
+            type: string
+          - name: whatsapp
+            label: Grupo de WhatsApp
+            type: string
+      - name: sacerdotes
+        label: Sacerdotes
+        type: object
+        list: true
+        fields:
+          - name: nombre
+            label: Nombre
+            type: string
+          - name: cargo
+            label: Cargo
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: va
+                label: Valencià
+                type: string
+              - name: en
+                label: English
+                type: string
+          - name: foto
+            label: Foto
+            type: image
+      - name: donativos
+        label: Donativos
+        type: object
+        fields:
+          - name: iban
+            label: Número de cuenta (IBAN)
+            type: string
+      - name: obispado
+        label: Obispado
+        type: object
+        fields:
+          - name: telefonos
+            label: Teléfonos
+            type: string
+            list: true
+          - name: correos
+            label: Correos
+            type: string
+            list: true
+          - name: direccion
+            label: Dirección
+            type: string
+          - name: web
+            label: Web
+            type: string

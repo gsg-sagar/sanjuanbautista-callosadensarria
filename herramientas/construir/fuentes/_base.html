@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es" data-lit="verde">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRIPCION}}">
+<meta name="robots" content="{{ROBOTS}}">
+<link rel="canonical" href="{{CANONICA}}">
+<meta name="author" content="Parroquia San Juan Bautista — Callosa d'en Sarrià">
+<meta name="geo.region" content="ES-A">
+<meta name="geo.placename" content="Callosa d'en Sarrià, Alicante">
+<meta name="geo.position" content="38.6513581;-0.1221180">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Parroquia San Juan Bautista — Callosa d'en Sarrià">
+<meta property="og:title" content="{{OG_TITULO}} · Parroquia San Juan Bautista">
+<meta property="og:description" content="{{DESCRIPCION}}">
+<meta property="og:url" content="{{CANONICA}}">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://parroquiacallosadensarria.es/imagenes/min/hero-1100.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/estilo.css">
+<link rel="stylesheet" href="assets/css/fuentes-prueba.css">
+<script src="assets/js/fuentes-prueba.js"></script>
+<script>document.documentElement.classList.add('js')</script>
+{{EXTRA_HEAD}}
+</head>
+<body data-pagina="{{PAGINA}}">
+<a class="saltar" href="#contenido">[[nav.saltar]]</a>
+<div class="banda" aria-hidden="true"></div>
+
+<div class="utilidades">
+  <div class="wrap">
+    <p class="dia-lit" style="margin:0"><span class="punto" aria-hidden="true"></span><span class="rotulo" id="dia-lit"></span></p>
+    <div class="herramientas">
+      {{REDES_ICONOS}}
+      <div class="idiomas" role="group" aria-label="{{t:nav.idioma}}" data-t-aria="nav.idioma">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="va" aria-pressed="false">VAL</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="cabecera">
+  <div class="wrap">
+    <a href="./" aria-label="{{t:nav.inicio}}">
+      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <span class="nombre">[[site.nombre]]</span>
+      <span class="cab-lugar rotulo"><span data-t="site.lugar">{{t:site.lugar}}</span><span class="lema"> · <span data-t="site.lema">{{t:site.lema}}</span></span></span>
+    </a>
+  </div>
+</header>
+
+<nav class="navbar" aria-label="Principal">
+  <div class="wrap">
+    <button class="nav-boton" type="button" aria-expanded="false" aria-controls="menu-principal"><span data-t="nav.menu">{{t:nav.menu}}</span><i aria-hidden="true"></i></button>
+    <ul id="menu-principal">
+        {{NAV}}
+    </ul>
+  </div>
+</nav>
+
+<main id="contenido">
+{{CONTENIDO}}
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <div class="pie-marca">
+      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <div><b data-t="site.nombre">{{t:site.nombre}}</b><span class="rotulo" data-t="site.lema" style="color:#B9AE99">{{t:site.lema}}</span></div>
+    </div>
+    <div class="pie-rejilla">
+      <div>
+        <h2>[[foot.visitanos]]</h2>
+        <address>Plaça d'Espanya, 10<br>03510 Callosa d'en Sarrià<br>Alicante</address>
+        <p><a class="flecha" href="https://www.google.com/maps/search/?api=1&amp;query=Parroquia+San+Juan+Bautista,+Pla%C3%A7a+d%27Espanya,+10,+03510+Callosa+d%27en+Sarri%C3%A0" target="_blank" rel="noopener" data-t="common.comoLlegar">{{t:common.comoLlegar}}</a></p>
+      </div>
+      <div>
+        <h2>[[con.despacho]]</h2>
+        <address data-bind="despacho">{{DESPACHO}}</address>
+        <p><a class="red-texto" data-bind="email" href="mailto:{{EMAIL}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.2"/><path d="m4 7 8 6 8-6"/></svg><span>{{EMAIL_WBR}}</span></a></p>
+      </div>
+      <div>
+        <h2>[[con.redes]]</h2>
+        <ul class="lista-redes">{{REDES_LISTA}}</ul>
+      </div>
+      <div>
+        <h2>[[con.obispado]]</h2>
+        <p>{{OB_TEL}}</p>
+        <p>{{OB_MAIL}}</p>
+        <p>{{OB_DIR}}</p>
+        <p><a class="flecha" href="{{OB_WEB}}" target="_blank" rel="noopener">diocesisoa.org</a></p>
+      </div>
+    </div>
+    <div class="pie-base">
+      <span data-t="foot.derechos">{{t:foot.derechos}}</span>
+      <span><a href="politica.html" data-t="foot.privacidad">{{t:foot.privacidad}}</a> · <span data-t="foot.dioc">{{t:foot.dioc}}</span></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+HERRAMIENTAS (no forman parte de la web publicada)
+
+1-VER-WEB-LOCAL.bat        Abre la web en http://localhost:8001 para revisarla antes de publicar.
+2-PUBLICAR-EN-GITHUB.bat   Sube los cambios a GitHub; GitHub Pages publica la web en 1-2 minutos.
+                           Antes trae lo que se haya editado desde el panel (Pages CMS).
+3-REGENERAR-PAGINAS.bat    Solo si cambia el menu, el pie o la estructura de una pagina.
+
+servidor_local.py   Servidor que usan los .bat (sin cache, con puerto libre automatico).
+construir\          Plantillas y programa que generan las paginas .html.
+documentacion\      AYUDA.md (como se edita todo) y PUBLICAR.md (como se publica).
+material\           Originales de trabajo (carteles, fotos fuente). No se publican.
+prototipo-anterior\ Copia de la web anterior por si hiciera falta volver atras.

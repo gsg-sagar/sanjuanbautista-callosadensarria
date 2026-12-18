@@ -1,0 +1,29 @@
+<!--
+pagina: calendario
+titulo: Calendario parroquial
+descripcion: Agenda semanal de la Parroquia San Juan Bautista de Callosa d'en Sarrià: misas, catequesis y grupos, próximos eventos y fechas del año litúrgico.
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[cal.titulo]]</h1>
+    <p class="lead">[[cal.lead]]</p>
+  </div>
+</section>
+<section class="seccion" style="padding-bottom:2rem">
+  <div class="wrap">
+    <div class="cab-seccion"><h2>[[cal.semana]]</h2></div>
+    <div class="semana" id="cal-semana"><p class="vacio">[[common.cargando]]</p></div>
+  </div>
+</section>
+<section class="seccion seccion--papel">
+  <div class="wrap dos-col">
+    <div class="cab-seccion"><span class="rotulo rotulo--cupula">[[nav.calendario]]</span><h2>[[cal.proximos]]</h2></div>
+    <div id="cal-eventos"></div>
+  </div>
+</section>
+<section class="seccion">
+  <div class="wrap dos-col">
+    <div class="cab-seccion"><span class="rotulo rotulo--cupula">[[lit.nota]]</span><h2>[[cal.ano]]</h2></div>
+    <ul class="fechas-lit" id="cal-liturgico"></ul>
+  </div>
+</section>

@@ -1,0 +1,49 @@
+{
+ "cofradias": [
+  {
+   "logo": "imagenes/min/logo_virgen_injurias.webp",
+   "nombre": {
+    "es": "Mare de Déu de les Injúries",
+    "va": "Mare de Déu de les Injúries",
+    "en": "Our Lady of the Injuries"
+   },
+   "descripcion": {
+    "es": "Cofradía dedicada a la veneración y custodia del culto a la Mare de Déu de les Injúries, foco de profunda devoción popular en su capilla y barrio histórico.",
+    "va": "Confraria dedicada a la veneració i custòdia del culte a la Mare de Déu de les Injúries, focus de profunda devoció popular en la seua capella i barri històric.",
+    "en": "Confraternity devoted to the veneration and care of the cult of Our Lady of the Injuries, a centre of deep popular devotion in her chapel and historic neighbourhood."
+   },
+   "facebook": "https://www.facebook.com/profile.php?id=100069547698315",
+   "instagram": "https://www.instagram.com/virgendelasinjurias/"
+  },
+  {
+   "logo": "imagenes/min/virgen_del_cisne.webp",
+   "nombre": {
+    "es": "Virgen del Cisne",
+    "va": "Verge del Cisne",
+    "en": "Our Lady of El Cisne"
+   },
+   "descripcion": {
+    "es": "Cofradía dedicada a la advocación y festividad de la Virgen del Cisne, promoviendo la fraternidad, la vida comunitaria y la fe viva en Callosa d'en Sarrià.",
+    "va": "Confraria dedicada a l'advocació i festivitat de la Verge del Cisne, promovent la fraternitat, la vida comunitària i la fe viva a Callosa d'en Sarrià.",
+    "en": "Confraternity devoted to Our Lady of El Cisne and her feast, fostering fraternity, community life and living faith in Callosa d'en Sarrià."
+   },
+   "facebook": "",
+   "instagram": ""
+  },
+  {
+   "logo": "imagenes/min/sagrado_corazon.webp",
+   "nombre": {
+    "es": "Sagrado Corazón de Jesús",
+    "va": "Sagrat Cor de Jesús",
+    "en": "Sacred Heart of Jesus"
+   },
+   "descripcion": {
+    "es": "Cofradía dedicada a la devoción, el culto y la espiritualidad del Sagrado Corazón de Jesús en la parroquia de San Juan Bautista.",
+    "va": "Confraria dedicada a la devoció, el culte i l'espiritualitat del Sagrat Cor de Jesús en la parròquia de Sant Joan Baptista.",
+    "en": "Confraternity devoted to the devotion, worship and spirituality of the Sacred Heart of Jesus in the parish of Saint John the Baptist."
+   },
+   "facebook": "",
+   "instagram": ""
+  }
+ ]
+}

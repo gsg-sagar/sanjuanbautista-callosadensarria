@@ -1,0 +1,992 @@
+{
+ "nav.inicio": {
+  "es": "Inicio",
+  "va": "Inici",
+  "en": "Home"
+ },
+ "nav.horarios": {
+  "es": "Horarios",
+  "va": "Horaris",
+  "en": "Mass times"
+ },
+ "nav.avisos": {
+  "es": "Avisos",
+  "va": "Avisos",
+  "en": "Notices"
+ },
+ "nav.calendario": {
+  "es": "Calendario",
+  "va": "Calendari",
+  "en": "Calendar"
+ },
+ "nav.pastoral": {
+  "es": "Pastoral",
+  "va": "Pastoral",
+  "en": "Pastoral"
+ },
+ "nav.cofradias": {
+  "es": "Cofradías",
+  "va": "Confraries",
+  "en": "Confraternities"
+ },
+ "nav.historia": {
+  "es": "Historia",
+  "va": "Història",
+  "en": "History"
+ },
+ "nav.galeria": {
+  "es": "Galería",
+  "va": "Galeria",
+  "en": "Gallery"
+ },
+ "nav.contacto": {
+  "es": "Contacto",
+  "va": "Contacte",
+  "en": "Contact"
+ },
+ "nav.donativos": {
+  "es": "Donativos",
+  "va": "Donatius",
+  "en": "Donations"
+ },
+ "nav.menu": {
+  "es": "Menú",
+  "va": "Menú",
+  "en": "Menu"
+ },
+ "nav.saltar": {
+  "es": "Saltar al contenido",
+  "va": "Saltar al contingut",
+  "en": "Skip to content"
+ },
+ "nav.letra": {
+  "es": "Tamaño de letra",
+  "va": "Mida de la lletra",
+  "en": "Text size"
+ },
+ "nav.idioma": {
+  "es": "Idioma",
+  "va": "Idioma",
+  "en": "Language"
+ },
+ "site.nombre": {
+  "es": "Parroquia de San Juan Bautista",
+  "va": "Parròquia de Sant Joan Baptista",
+  "en": "Parish of Saint John the Baptist"
+ },
+ "site.lugar": {
+  "es": "Callosa d'en Sarrià",
+  "va": "Callosa d'en Sarrià",
+  "en": "Callosa d'en Sarrià"
+ },
+ "site.lema": {
+  "es": "Iglesia arciprestal · desde 1578",
+  "va": "Església arxiprestal · des de 1578",
+  "en": "Archpriest church · since 1578"
+ },
+ "lit.adviento": {
+  "es": "Tiempo de Adviento",
+  "va": "Temps d'Advent",
+  "en": "Season of Advent"
+ },
+ "lit.navidad": {
+  "es": "Tiempo de Navidad",
+  "va": "Temps de Nadal",
+  "en": "Season of Christmas"
+ },
+ "lit.cuaresma": {
+  "es": "Tiempo de Cuaresma",
+  "va": "Temps de Quaresma",
+  "en": "Season of Lent"
+ },
+ "lit.pascua": {
+  "es": "Tiempo de Pascua",
+  "va": "Temps de Pasqua",
+  "en": "Season of Easter"
+ },
+ "lit.ordinario": {
+  "es": "Tiempo ordinario",
+  "va": "Temps ordinari",
+  "en": "Ordinary Time"
+ },
+ "lit.ceniza": {
+  "es": "Miércoles de Ceniza",
+  "va": "Dimecres de Cendra",
+  "en": "Ash Wednesday"
+ },
+ "lit.ramos": {
+  "es": "Domingo de Ramos",
+  "va": "Diumenge de Rams",
+  "en": "Palm Sunday"
+ },
+ "lit.jueves": {
+  "es": "Jueves Santo",
+  "va": "Dijous Sant",
+  "en": "Holy Thursday"
+ },
+ "lit.viernes": {
+  "es": "Viernes Santo",
+  "va": "Divendres Sant",
+  "en": "Good Friday"
+ },
+ "lit.pascuaDia": {
+  "es": "Domingo de Pascua",
+  "va": "Diumenge de Pasqua",
+  "en": "Easter Sunday"
+ },
+ "lit.pentecostes": {
+  "es": "Pentecostés",
+  "va": "Pentecosta",
+  "en": "Pentecost"
+ },
+ "lit.adviento1": {
+  "es": "Primer domingo de Adviento",
+  "va": "Primer diumenge d'Advent",
+  "en": "First Sunday of Advent"
+ },
+ "lit.natividad": {
+  "es": "Natividad del Señor",
+  "va": "Nativitat del Senyor",
+  "en": "Nativity of the Lord"
+ },
+ "lit.epifania": {
+  "es": "Epifanía del Señor",
+  "va": "Epifania del Senyor",
+  "en": "Epiphany of the Lord"
+ },
+ "lit.nota": {
+  "es": "Año litúrgico",
+  "va": "Any litúrgic",
+  "en": "Liturgical year"
+ },
+ "home.h1_h": {
+  "es": "En el corazón de Callosa, <em>desde 1578</em>",
+  "va": "Al cor de Callosa, <em>des de 1578</em>",
+  "en": "In the heart of Callosa, <em>since 1578</em>"
+ },
+ "home.titulo1": {
+  "es": "Parroquia de",
+  "va": "Parròquia de",
+  "en": "Parish of"
+ },
+ "home.titulo2": {
+  "es": "San Juan Bautista",
+  "va": "Sant Joan Baptista",
+  "en": "Saint John the Baptist"
+ },
+ "home.lead": {
+  "es": "Una comunidad viva en el corazón de Callosa d'en Sarrià. Aquí encontrarás los horarios de misa, los avisos y todo lo que ocurre en la vida parroquial.",
+  "va": "Una comunitat viva al cor de Callosa d'en Sarrià. Ací trobaràs els horaris de missa, els avisos i tot el que passa en la vida parroquial.",
+  "en": "A living community in the heart of Callosa d'en Sarrià. Find Mass times, notices and everything happening in parish life."
+ },
+ "home.btnHorarios": {
+  "es": "Horarios de misa",
+  "va": "Horaris de missa",
+  "en": "Mass times"
+ },
+ "home.btnAvisos": {
+  "es": "Ver avisos",
+  "va": "Veure avisos",
+  "en": "See notices"
+ },
+ "home.proximas": {
+  "es": "Próximas celebraciones",
+  "va": "Properes celebracions",
+  "en": "Upcoming celebrations"
+ },
+ "home.todosHorarios": {
+  "es": "Todos los horarios",
+  "va": "Tots els horaris",
+  "en": "All times"
+ },
+ "home.sinProximas": {
+  "es": "No hay celebraciones programadas en los próximos días.",
+  "va": "No hi ha celebracions programades els pròxims dies.",
+  "en": "No celebrations scheduled in the coming days."
+ },
+ "home.avisosTitulo": {
+  "es": "Avisos recientes",
+  "va": "Avisos recents",
+  "en": "Recent notices"
+ },
+ "home.avisosTodos": {
+  "es": "Todos los avisos",
+  "va": "Tots els avisos",
+  "en": "All notices"
+ },
+ "home.avisosVacio": {
+  "es": "Por ahora no hay avisos.",
+  "va": "Per ara no hi ha avisos.",
+  "en": "No notices for now."
+ },
+ "home.temploEyebrow": {
+  "es": "El templo",
+  "va": "El temple",
+  "en": "The church"
+ },
+ "home.temploTitulo": {
+  "es": "Una iglesia con más de cuatro siglos",
+  "va": "Una església amb més de quatre segles",
+  "en": "A church more than four centuries old"
+ },
+ "home.temploTexto": {
+  "es": "Inaugurada como parroquia en 1578, con su órgano barroco de 1754 y una cúpula de tejas azules que se ve desde buena parte del valle.",
+  "va": "Inaugurada com a parròquia en 1578, amb el seu orgue barroc de 1754 i una cúpula de teules blaves que es veu des de bona part de la vall.",
+  "en": "Opened as a parish church in 1578, with its 1754 Baroque organ and a blue-tiled dome visible from much of the valley."
+ },
+ "home.temploEnlace": {
+  "es": "Conocer la historia",
+  "va": "Conéixer la història",
+  "en": "Read the history"
+ },
+ "home.pastoralEyebrow": {
+  "es": "Vida parroquial",
+  "va": "Vida parroquial",
+  "en": "Parish life"
+ },
+ "home.pastoralTitulo": {
+  "es": "Un lugar para cada edad",
+  "va": "Un lloc per a cada edat",
+  "en": "A place for every age"
+ },
+ "home.pastoralTexto": {
+  "es": "Catequesis, formación, vida comunitaria y servicio a los demás.",
+  "va": "Catequesi, formació, vida comunitària i servei als altres.",
+  "en": "Catechesis, formation, community life and service to others."
+ },
+ "home.donEyebrow": {
+  "es": "Colaboración",
+  "va": "Col·laboració",
+  "en": "Support"
+ },
+ "home.donTitulo": {
+  "es": "Ayúdanos a conservar el templo",
+  "va": "Ajuda'ns a conservar el temple",
+  "en": "Help us preserve the church"
+ },
+ "home.donTexto": {
+  "es": "Tu donativo sostiene la restauración del templo parroquial y la acción pastoral.",
+  "va": "El teu donatiu sosté la restauració del temple parroquial i l'acció pastoral.",
+  "en": "Your gift supports the restoration of the church and our pastoral work."
+ },
+ "home.donEnlace": {
+  "es": "Cómo colaborar",
+  "va": "Com col·laborar",
+  "en": "How to give"
+ },
+ "common.hoy": {
+  "es": "Hoy",
+  "va": "Hui",
+  "en": "Today"
+ },
+ "common.manana": {
+  "es": "Mañana",
+  "va": "Demà",
+  "en": "Tomorrow"
+ },
+ "common.comoLlegar": {
+  "es": "Cómo llegar",
+  "va": "Com arribar",
+  "en": "Directions"
+ },
+ "common.leerMas": {
+  "es": "Leer más",
+  "va": "Llegir més",
+  "en": "Read more"
+ },
+ "common.verTodo": {
+  "es": "Ver todo",
+  "va": "Veure-ho tot",
+  "en": "See all"
+ },
+ "common.cerrar": {
+  "es": "Cerrar",
+  "va": "Tancar",
+  "en": "Close"
+ },
+ "common.cargando": {
+  "es": "Cargando…",
+  "va": "Carregant…",
+  "en": "Loading…"
+ },
+ "common.errorDatos": {
+  "es": "No se han podido cargar los datos. Inténtalo de nuevo más tarde o llama al despacho parroquial.",
+  "va": "No s'han pogut carregar les dades. Torna-ho a provar més tard.",
+  "en": "The data could not be loaded. Please try again later."
+ },
+ "hor.titulo": {
+  "es": "Horarios",
+  "va": "Horaris",
+  "en": "Mass times"
+ },
+ "hor.lead": {
+  "es": "Horario habitual de las tres sedes, salvo modificaciones por fiestas patronales, Semana Santa o cualquier otro motivo puntual.",
+  "va": "Horari habitual de les tres seus, llevat de modificacions per festes patronals, Setmana Santa o qualsevol altre motiu puntual.",
+  "en": "Regular schedule for the three sites, unless changed for patronal feasts, Holy Week or other one-off reasons."
+ },
+ "hor.imprimir": {
+  "es": "Imprimir horarios",
+  "va": "Imprimir horaris",
+  "en": "Print schedule"
+ },
+ "hor.cambios": {
+  "es": "Cambios de horario",
+  "va": "Canvis d'horari",
+  "en": "Schedule changes"
+ },
+ "hor.suspendida": {
+  "es": "Suspendida",
+  "va": "Suspesa",
+  "en": "Cancelled"
+ },
+ "hor.extra": {
+  "es": "Celebración extraordinaria",
+  "va": "Celebració extraordinària",
+  "en": "Special celebration"
+ },
+ "hor.tipo.misa": {
+  "es": "Misa",
+  "va": "Missa",
+  "en": "Mass"
+ },
+ "hor.tipo.santisimo": {
+  "es": "Exposición del Santísimo",
+  "va": "Exposició del Santíssim",
+  "en": "Exposition of the Blessed Sacrament"
+ },
+ "hor.tipo.despacho": {
+  "es": "Despacho parroquial",
+  "va": "Despatx parroquial",
+  "en": "Parish office"
+ },
+ "hor.tipo.caritas": {
+  "es": "Cáritas",
+  "va": "Càritas",
+  "en": "Caritas"
+ },
+ "hor.santisimoNota": {
+  "es": "Oración silenciosa, adoración eucarística y bendición.",
+  "va": "Oració silenciosa, adoració eucarística i benedicció.",
+  "en": "Silent prayer, Eucharistic adoration and blessing."
+ },
+ "hor.despachoNota": {
+  "es": "Atención del párroco para expedientes matrimoniales, partidas de bautismo, certificados y consultas pastorales.",
+  "va": "Atenció del rector per a expedients matrimonials, partides de baptisme, certificats i consultes pastorals.",
+  "en": "The parish priest attends marriage files, baptism records, certificates and pastoral enquiries."
+ },
+ "hor.caritasNota": {
+  "es": "Acogida, acompañamiento social y ayuda a familias necesitadas. Salones de la Patrona.",
+  "va": "Acollida, acompanyament social i ajuda a famílies necessitades. Salons de la Patrona.",
+  "en": "Welcome, social support and help for families in need. Patroness Halls."
+ },
+ "hor.atencion": {
+  "es": "Atención y secretaría",
+  "va": "Atenció i secretaria",
+  "en": "Office and reception"
+ },
+ "hor.cultos": {
+  "es": "Misas y cultos",
+  "va": "Misses i cultes",
+  "en": "Masses and worship"
+ },
+ "hor.dias.todos": {
+  "es": "todos los días",
+  "va": "tots els dies",
+  "en": "every day"
+ },
+ "avi.titulo": {
+  "es": "Avisos y noticias",
+  "va": "Avisos i notícies",
+  "en": "Notices and news"
+ },
+ "avi.lead": {
+  "es": "Novedades, cambios de horario y actividades de la parroquia.",
+  "va": "Novetats, canvis d'horari i activitats de la parròquia.",
+  "en": "News, schedule changes and parish activities."
+ },
+ "avi.vacio": {
+  "es": "No hay avisos publicados por ahora.",
+  "va": "No hi ha avisos publicats per ara.",
+  "en": "There are no published notices for now."
+ },
+ "avi.destacado": {
+  "es": "Aviso importante",
+  "va": "Avís important",
+  "en": "Important notice"
+ },
+ "cal.titulo": {
+  "es": "Calendario",
+  "va": "Calendari",
+  "en": "Calendar"
+ },
+ "cal.lead": {
+  "es": "Lo que ocurre cada semana en la parroquia, los próximos eventos y las fechas del año litúrgico.",
+  "va": "Allò que passa cada setmana a la parròquia, els pròxims esdeveniments i les dates de l'any litúrgic.",
+  "en": "What happens each week in the parish, upcoming events and dates of the liturgical year."
+ },
+ "cal.semana": {
+  "es": "Los próximos siete días",
+  "va": "Els pròxims set dies",
+  "en": "The next seven days"
+ },
+ "cal.proximos": {
+  "es": "Eventos programados",
+  "va": "Esdeveniments programats",
+  "en": "Scheduled events"
+ },
+ "cal.proximosVacio": {
+  "es": "No hay eventos puntuales programados.",
+  "va": "No hi ha esdeveniments puntuals programats.",
+  "en": "No one-off events scheduled."
+ },
+ "cal.anadir": {
+  "es": "Añadir a mi calendario",
+  "va": "Afegir al meu calendari",
+  "en": "Add to my calendar"
+ },
+ "cal.nadaDia": {
+  "es": "Sin actividades",
+  "va": "Sense activitats",
+  "en": "No activities"
+ },
+ "cal.ano": {
+  "es": "Fechas del año litúrgico",
+  "va": "Dates de l'any litúrgic",
+  "en": "Dates of the liturgical year"
+ },
+ "cal.reunion": {
+  "es": "Reunión",
+  "va": "Reunió",
+  "en": "Meeting"
+ },
+ "pas.titulo": {
+  "es": "Pastoral",
+  "va": "Pastoral",
+  "en": "Pastoral"
+ },
+ "pas.lead": {
+  "es": "Grupos de catequesis, formación, vida comunitaria y acompañamiento en la fe para niños, jóvenes y adultos.",
+  "va": "Grups de catequesi, formació, vida comunitària i acompanyament en la fe per a xiquets, joves i adults.",
+  "en": "Catechism groups, formation, community life and accompaniment in faith for children, young people and adults."
+ },
+ "pas.cat.ninos": {
+  "es": "Niños y preadolescentes",
+  "va": "Xiquets i preadolescents",
+  "en": "Children and pre-teens"
+ },
+ "pas.cat.jovenes": {
+  "es": "Jóvenes",
+  "va": "Joves",
+  "en": "Young people"
+ },
+ "pas.cat.adultos": {
+  "es": "Adultos",
+  "va": "Adults",
+  "en": "Adults"
+ },
+ "pas.cat.servicio": {
+  "es": "Servicio y caridad",
+  "va": "Servei i caritat",
+  "en": "Service and charity"
+ },
+ "pas.contacto": {
+  "es": "¿Quieres apuntarte o tienes dudas? Escríbenos o pasa por el despacho parroquial.",
+  "va": "Vols apuntar-te o tens dubtes? Escriu-nos o passa pel despatx parroquial.",
+  "en": "Want to join or have questions? Write to us or visit the parish office."
+ },
+ "cof.titulo": {
+  "es": "Cofradías parroquiales",
+  "va": "Confraries parroquials",
+  "en": "Parish confraternities"
+ },
+ "cof.lead": {
+  "es": "Hermandades y cofradías de gran tradición y devoción popular vinculadas a la vida parroquial de Callosa d'en Sarrià.",
+  "va": "Germandats i confraries de gran tradició i devoció popular vinculades a la vida parroquial de Callosa d'en Sarrià.",
+  "en": "Brotherhoods and confraternities of long tradition and popular devotion tied to parish life in Callosa d'en Sarrià."
+ },
+ "his.titulo": {
+  "es": "Historia de la parroquia",
+  "va": "Història de la parròquia",
+  "en": "History of the parish"
+ },
+ "his.lead": {
+  "es": "Cuatro siglos de fe, piedra y música en el centro de Callosa d'en Sarrià, y siglo y medio de visitas pastorales.",
+  "va": "Quatre segles de fe, pedra i música al centre de Callosa d'en Sarrià, i segle i mig de visites pastorals.",
+  "en": "Four centuries of faith, stone and music in the heart of Callosa d'en Sarrià, and a century and a half of pastoral visits."
+ },
+ "his.iglesia.h": {
+  "es": "La iglesia de San Juan Bautista",
+  "va": "L'església de Sant Joan Baptista",
+  "en": "The church of Saint John the Baptist"
+ },
+ "his.iglesia.p1_h": {
+  "es": "La primera noticia de la iglesia actual es de <strong>1574</strong>; en <strong>1578</strong> Francisco de Mesa la inauguró como parroquia de Callosa. El crucero se construyó entre 1765 y 1786, y la fachada de mármol de canteras locales se levantó entre 1819 y 1865; el cuerpo superior, ya en cemento imitando mármol, se añadió en 1917.",
+  "va": "La primera notícia de l'església actual és de <strong>1574</strong>; en <strong>1578</strong> Francisco de Mesa la va inaugurar com a parròquia de Callosa. El creuer es va construir entre 1765 i 1786, i la façana de marbre de pedreres locals es va alçar entre 1819 i 1865; el cos superior, ja en ciment imitant marbre, es va afegir en 1917.",
+  "en": "The earliest record of the current church dates from <strong>1574</strong>; in <strong>1578</strong> Francisco de Mesa opened it as Callosa's parish church. The transept was built between 1765 and 1786, and the marble façade, using stone from local quarries, went up between 1819 and 1865; the upper section, in concrete made to look like marble, was added in 1917."
+ },
+ "his.iglesia.p2_h": {
+  "es": "El templo, de transición entre el barroco y el neoclásico, conserva un <strong>órgano barroco de 1754</strong> traído de un convento de Cocentaina en 1845, y una cúpula de tejas azules que se ve desde buena parte del valle.",
+  "va": "El temple, de transició entre el barroc i el neoclàssic, conserva un <strong>orgue barroc de 1754</strong> portat d'un convent de Cocentaina en 1845, i una cúpula de teules blaves que es veu des de bona part de la vall.",
+  "en": "The church, built in the transition from Baroque to Neoclassical style, houses a <strong>1754 Baroque organ</strong> brought from a convent in Cocentaina in 1845, and a blue-tiled dome visible from much of the valley."
+ },
+ "his.fachada.cap": {
+  "es": "Fachada principal de mármol, Plaça d'Espanya",
+  "va": "Façana principal de marbre, Plaça d'Espanya",
+  "en": "Main marble façade, Plaça d'Espanya"
+ },
+ "his.organo.h": {
+  "es": "El órgano barroco",
+  "va": "L'orgue barroc",
+  "en": "The Baroque organ"
+ },
+ "his.organo.p": {
+  "es": "Conservado celosamente en el coro de la iglesia, este histórico órgano barroco traído en 1845 desde Cocentaina representa una de las joyas del patrimonio musical y litúrgico de Callosa d'en Sarrià.",
+  "va": "Conservat gelosament en el cor de l'església, este històric orgue barroc portat en 1845 des de Cocentaina representa una de les joies del patrimoni musical i litúrgic de Callosa d'en Sarrià.",
+  "en": "Preserved in the church choir, this historic Baroque organ brought from Cocentaina in 1845 is a musical and liturgical treasure of Callosa d'en Sarrià."
+ },
+ "his.organo.cap": {
+  "es": "Órgano barroco histórico de 1754",
+  "va": "Orgue barroc històric de 1754",
+  "en": "Historic 1754 Baroque organ"
+ },
+ "his.nave.h": {
+  "es": "La nave",
+  "va": "La nau",
+  "en": "The nave"
+ },
+ "his.nave.p": {
+  "es": "Espacio de culto y oración con sus imponentes bóvedas y pilastras de transición barroco-neoclásica que cobijan la vida espiritual del pueblo de Callosa.",
+  "va": "Espai de culte i oració amb les seues imponents voltes i pilastres de transició barroc-neoclàssica que acullen la vida espiritual del poble de Callosa.",
+  "en": "A space for worship and prayer, with imposing vaults and pilasters of Baroque-Neoclassical transition that shelter the spiritual life of Callosa."
+ },
+ "his.nave.cap": {
+  "es": "Interior de la nave principal del templo",
+  "va": "Interior de la nau principal del temple",
+  "en": "Inside the main nave of the church"
+ },
+ "his.fuente_h": {
+  "es": "Adolfo Salvá y Ballester, <em>Documentos históricos de la villa de Callosa d'en Sarrià. Transcritos y recopilados</em>, vol. 2: <em>Visitas de los años 1633–1807</em> (manuscrito). Del mismo autor, <em>La Villa de Callosa de Ensarriá</em> (1960). Las fechas, cifras y nombres proceden de esas transcripciones.",
+  "va": "Adolfo Salvà i Ballester, <em>Documentos históricos de la villa de Callosa d'en Sarrià. Transcritos y recopilados</em>, vol. 2: <em>Visitas de los años 1633–1807</em> (manuscrit). Del mateix autor, <em>La Villa de Callosa de Ensarriá</em> (1960). Les dates, xifres i noms procedeixen d'aquestes transcripcions.",
+  "en": "Adolfo Salvá y Ballester, <em>Documentos históricos de la villa de Callosa d'en Sarrià. Transcritos y recopilados</em>, vol. 2: <em>Visitas de los años 1633–1807</em> (manuscript). By the same author, <em>La Villa de Callosa de Ensarriá</em> (1960). Dates, figures and names come from these transcriptions."
+ },
+ "his.fuente.h": {
+  "es": "Fuentes",
+  "va": "Fonts",
+  "en": "Sources"
+ },
+ "his.cronologia": {
+  "es": "Cronología",
+  "va": "Cronologia",
+  "en": "Timeline"
+ },
+ "his.c1574": {
+  "es": "Primera noticia de la iglesia actual",
+  "va": "Primera notícia de l'església actual",
+  "en": "First record of the current church"
+ },
+ "his.c1578": {
+  "es": "Francisco de Mesa la inaugura como parroquia de Callosa",
+  "va": "Francisco de Mesa la inaugura com a parròquia de Callosa",
+  "en": "Francisco de Mesa opens it as Callosa's parish church"
+ },
+ "his.c1754": {
+  "es": "Año del órgano barroco",
+  "va": "Any de l'orgue barroc",
+  "en": "Year of the Baroque organ"
+ },
+ "his.c1765": {
+  "es": "Construcción del crucero",
+  "va": "Construcció del creuer",
+  "en": "Construction of the transept"
+ },
+ "his.c1819": {
+  "es": "Fachada de mármol de canteras locales",
+  "va": "Façana de marbre de pedreres locals",
+  "en": "Marble façade from local quarries"
+ },
+ "his.c1845": {
+  "es": "El órgano llega desde Cocentaina",
+  "va": "L'orgue arriba des de Cocentaina",
+  "en": "The organ arrives from Cocentaina"
+ },
+ "his.c1917": {
+  "es": "Se añade el cuerpo superior de la fachada",
+  "va": "S'afig el cos superior de la façana",
+  "en": "Upper section of the façade added"
+ },
+ "gal.titulo": {
+  "es": "Galería",
+  "va": "Galeria",
+  "en": "Gallery"
+ },
+ "gal.lead": {
+  "es": "Imágenes del templo, las capillas y la vida de la comunidad.",
+  "va": "Imatges del temple, les capelles i la vida de la comunitat.",
+  "en": "Images of the church, the chapels and community life."
+ },
+ "gal.todas": {
+  "es": "Todas",
+  "va": "Totes",
+  "en": "All"
+ },
+ "gal.templo": {
+  "es": "El templo",
+  "va": "El temple",
+  "en": "The church"
+ },
+ "gal.capillas": {
+  "es": "Capillas",
+  "va": "Capelles",
+  "en": "Chapels"
+ },
+ "gal.comunidad": {
+  "es": "Comunidad",
+  "va": "Comunitat",
+  "en": "Community"
+ },
+ "gal.anterior": {
+  "es": "Anterior",
+  "va": "Anterior",
+  "en": "Previous"
+ },
+ "gal.siguiente": {
+  "es": "Siguiente",
+  "va": "Següent",
+  "en": "Next"
+ },
+ "gal.vacio": {
+  "es": "No hay imágenes en esta categoría.",
+  "va": "No hi ha imatges en esta categoria.",
+  "en": "No images in this category."
+ },
+ "con.titulo": {
+  "es": "Contacto y despacho",
+  "va": "Contacte i despatx",
+  "en": "Contact and parish office"
+ },
+ "con.lead": {
+  "es": "Estamos para atenderte. Puedes pasar por el despacho parroquial, escribirnos o seguirnos en redes.",
+  "va": "Estem per atendre't. Pots passar pel despatx parroquial, escriure'ns o seguir-nos en xarxes.",
+  "en": "We are here for you. Visit the parish office, write to us or follow us online."
+ },
+ "con.parroco": {
+  "es": "Párroco",
+  "va": "Rector",
+  "en": "Parish priest"
+ },
+ "con.despacho": {
+  "es": "Despacho parroquial",
+  "va": "Despatx parroquial",
+  "en": "Parish office"
+ },
+ "con.correo": {
+  "es": "Correo electrónico",
+  "va": "Correu electrònic",
+  "en": "Email"
+ },
+ "con.redes": {
+  "es": "Redes y comunidad",
+  "va": "Xarxes i comunitat",
+  "en": "Social and community"
+ },
+ "con.whatsapp": {
+  "es": "Grupo de WhatsApp de la parroquia",
+  "va": "Grup de WhatsApp de la parròquia",
+  "en": "Parish WhatsApp group"
+ },
+ "con.escribenos": {
+  "es": "Escríbenos",
+  "va": "Escriu-nos",
+  "en": "Write to us"
+ },
+ "con.tema": {
+  "es": "Motivo de la consulta",
+  "va": "Motiu de la consulta",
+  "en": "Subject"
+ },
+ "con.t1": {
+  "es": "Información general",
+  "va": "Informació general",
+  "en": "General information"
+ },
+ "con.t2": {
+  "es": "Bautismo",
+  "va": "Baptisme",
+  "en": "Baptism"
+ },
+ "con.t3": {
+  "es": "Matrimonio",
+  "va": "Matrimoni",
+  "en": "Marriage"
+ },
+ "con.t4": {
+  "es": "Certificados y partidas",
+  "va": "Certificats i partides",
+  "en": "Certificates and records"
+ },
+ "con.t5": {
+  "es": "Catequesis y grupos",
+  "va": "Catequesi i grups",
+  "en": "Catechesis and groups"
+ },
+ "con.t6": {
+  "es": "Visita a enfermos",
+  "va": "Visita a malalts",
+  "en": "Home visits to the sick"
+ },
+ "con.mensaje": {
+  "es": "Tu mensaje",
+  "va": "El teu missatge",
+  "en": "Your message"
+ },
+ "con.nombre": {
+  "es": "Tu nombre",
+  "va": "El teu nom",
+  "en": "Your name"
+ },
+ "con.enviar": {
+  "es": "Abrir en mi correo",
+  "va": "Obrir en el meu correu",
+  "en": "Open in my email"
+ },
+ "con.aviso": {
+  "es": "Al pulsar se abrirá tu programa de correo con el mensaje preparado; no guardamos ningún dato en esta web.",
+  "va": "En prémer s'obrirà el teu programa de correu amb el missatge preparat; no guardem cap dada en esta web.",
+  "en": "Pressing the button opens your email app with the message ready; this website stores no data."
+ },
+ "con.obispado": {
+  "es": "Obispado Orihuela-Alicante",
+  "va": "Bisbat Oriola-Alacant",
+  "en": "Diocese of Orihuela-Alicante"
+ },
+ "con.telefono": {
+  "es": "Teléfono",
+  "va": "Telèfon",
+  "en": "Phone"
+ },
+ "con.direccion": {
+  "es": "Dirección",
+  "va": "Adreça",
+  "en": "Address"
+ },
+ "con.web": {
+  "es": "Web oficial",
+  "va": "Web oficial",
+  "en": "Official website"
+ },
+ "con.sacerdotes": {
+  "es": "Sacerdotes",
+  "va": "Sacerdots",
+  "en": "Priests"
+ },
+ "con.mapa": {
+  "es": "Ver en el mapa",
+  "va": "Veure en el mapa",
+  "en": "View on map"
+ },
+ "don.titulo": {
+  "es": "Donativos y restauración",
+  "va": "Donatius i restauració",
+  "en": "Donations and restoration"
+ },
+ "don.lead": {
+  "es": "Tu colaboración ayuda a mantener viva nuestra iglesia y a financiar los trabajos de restauración, conservación del templo parroquial e historia de Callosa d'en Sarrià, así como el sostenimiento de la acción pastoral.",
+  "va": "La teua col·laboració ajuda a mantindre viva la nostra església i a finançar els treballs de restauració, conservació del temple parroquial i història de Callosa d'en Sarrià, així com el sosteniment de l'acció pastoral.",
+  "en": "Your support helps keep our church alive and funds restoration and conservation of the parish church and the history of Callosa d'en Sarrià, as well as our pastoral work."
+ },
+ "don.cuenta": {
+  "es": "Número de cuenta de la parroquia (restauración)",
+  "va": "Número de compte de la parròquia (restauració)",
+  "en": "Parish account number (restoration)"
+ },
+ "don.copiar": {
+  "es": "Copiar",
+  "va": "Copiar",
+  "en": "Copy"
+ },
+ "don.copiado": {
+  "es": "¡Copiado!",
+  "va": "Copiat!",
+  "en": "Copied!"
+ },
+ "don.gracias": {
+  "es": "Gracias de corazón por tu generosidad.",
+  "va": "Gràcies de cor per la teua generositat.",
+  "en": "Heartfelt thanks for your generosity."
+ },
+ "foot.privacidad": {
+  "es": "Política de privacidad y cookies",
+  "va": "Política de privacitat i cookies",
+  "en": "Privacy and cookies policy"
+ },
+ "foot.dioc": {
+  "es": "Diócesis de Orihuela-Alicante",
+  "va": "Diòcesi d'Oriola-Alacant",
+  "en": "Diocese of Orihuela-Alicante"
+ },
+ "foot.visitanos": {
+  "es": "Visítanos",
+  "va": "Visita'ns",
+  "en": "Visit us"
+ },
+ "foot.derechos": {
+  "es": "© 2026 Parroquia de San Juan Bautista · Callosa d'en Sarrià",
+  "va": "© 2026 Parròquia de Sant Joan Baptista · Callosa d'en Sarrià",
+  "en": "© 2026 Parish of Saint John the Baptist · Callosa d'en Sarrià"
+ },
+ "e404.titulo": {
+  "es": "Página no encontrada",
+  "va": "Pàgina no trobada",
+  "en": "Page not found"
+ },
+ "e404.texto": {
+  "es": "La página que buscas no existe o ha cambiado de lugar.",
+  "va": "La pàgina que busques no existix o ha canviat de lloc.",
+  "en": "The page you are looking for does not exist or has moved."
+ },
+ "e404.volver": {
+  "es": "Volver al inicio",
+  "va": "Tornar a l'inici",
+  "en": "Back to home"
+ },
+ "pol.titulo": {
+  "es": "Política de privacidad y cookies",
+  "va": "Política de privacitat i cookies",
+  "en": "Privacy and cookies policy"
+ },
+ "pol.lead": {
+  "es": "Información sobre el tratamiento de datos personales y el uso de cookies en este sitio web.",
+  "va": "Informació sobre el tractament de dades personals i l'ús de cookies en este lloc web.",
+  "en": "Information on personal data processing and cookies on this website."
+ },
+ "home.eyebrow": {
+  "es": "Callosa d'en Sarrià · Marina Baixa",
+  "va": "Callosa d'en Sarrià · Marina Baixa",
+  "en": "Callosa d'en Sarrià · Marina Baixa"
+ },
+ "hor.caritasLugar": {
+  "es": "Salones de la Patrona",
+  "va": "Salons de la Patrona",
+  "en": "Patroness Halls"
+ },
+ "his.indice": {
+  "es": "En esta página",
+  "va": "En aquesta pàgina",
+  "en": "On this page"
+ },
+ "his.ir.iglesia": {
+  "es": "La iglesia",
+  "va": "L'església",
+  "en": "The church"
+ },
+ "his.ir.visitas": {
+  "es": "Visitas pastorales",
+  "va": "Visites pastorals",
+  "en": "Pastoral visits"
+ },
+ "his.ir.templo": {
+  "es": "El templo en 1758",
+  "va": "El temple el 1758",
+  "en": "The church in 1758"
+ },
+ "his.ir.ermitas": {
+  "es": "Ermitas",
+  "va": "Ermites",
+  "en": "Hermitages"
+ },
+ "his.ir.mandatos": {
+  "es": "Mandatos curiosos",
+  "va": "Manaments curiosos",
+  "en": "Curious orders"
+ },
+ "his.visitas.h": {
+  "es": "Las visitas pastorales, 1654–1807",
+  "va": "Les visites pastorals, 1654–1807",
+  "en": "Pastoral visits, 1654–1807"
+ },
+ "his.visitas.p_h": {
+  "es": "Cada cierto tiempo el arzobispo de Valencia, o un visitador en su nombre, inspeccionaba la parroquia: el Sagrario, la pila, los altares, las cuentas, los libros y las costumbres del pueblo, y dejaba por escrito sus <em>mandatos</em>. Las actas de Callosa permiten seguir siglo y medio de vida parroquial y ver cómo la villa pasó de ochenta casas a más de ochocientas.",
+  "va": "Cada cert temps l'arquebisbe de València, o un visitador en nom seu, inspeccionava la parròquia: el Sagrari, la pica, els altars, els comptes, els llibres i els costums del poble, i deixava per escrit els seus <em>manaments</em>. Les actes de Callosa permeten seguir segle i mig de vida parroquial i veure com la vila va passar de huitanta cases a més de huit-centes.",
+  "en": "From time to time the Archbishop of Valencia, or a visitor acting for him, inspected the parish: the tabernacle, the font, the altars, the accounts, the registers and local customs, leaving his <em>orders</em> in writing. Callosa's records span a century and a half of parish life and show the town growing from eighty houses to more than eight hundred."
+ },
+ "his.casas": {
+  "es": "casas",
+  "va": "cases",
+  "en": "houses"
+ },
+ "his.vecinos": {
+  "es": "vecinos",
+  "va": "veïns",
+  "en": "households"
+ },
+ "his.personas": {
+  "es": "personas de confesión",
+  "va": "persones de confessió",
+  "en": "adults of confession age"
+ },
+ "his.templo.h": {
+  "es": "El templo en 1758",
+  "va": "El temple el 1758",
+  "en": "The church in 1758"
+ },
+ "his.templo.p": {
+  "es": "El inventario de la visita de 1758 describe, altar por altar, la iglesia anterior a la actual, que se empezó a levantar pocos años después.",
+  "va": "L'inventari de la visita de 1758 descriu, altar per altar, l'església anterior a l'actual, que es va començar a alçar pocs anys després.",
+  "en": "The inventory of the 1758 visit describes, altar by altar, the church that preceded the present one, begun a few years later."
+ },
+ "his.tesoro.h": {
+  "es": "Plata y campanas",
+  "va": "Plata i campanes",
+  "en": "Silver and bells"
+ },
+ "his.ermitas.h": {
+  "es": "Las ermitas del término",
+  "va": "Les ermites del terme",
+  "en": "Hermitages around the town"
+ },
+ "his.mandatos.h": {
+  "es": "Mandatos curiosos",
+  "va": "Manaments curiosos",
+  "en": "Curious orders"
+ },
+ "his.mandatos.p": {
+  "es": "Entre las órdenes de los visitadores hay algunas que retratan bien la vida del pueblo.",
+  "va": "Entre les ordres dels visitadors n'hi ha algunes que retraten bé la vida del poble.",
+  "en": "Some of the visitors' orders paint a vivid picture of everyday life in the town."
+ },
+ "his.c1654": {
+  "es": "Primera visita pastoral conservada",
+  "va": "Primera visita pastoral conservada",
+  "en": "Earliest surviving pastoral visit"
+ },
+ "his.c1772": {
+  "es": "La nueva iglesia, en obras",
+  "va": "La nova església, en obres",
+  "en": "The new church under construction"
+ },
+ "his.c1807": {
+  "es": "Última visita del manuscrito de Salvá",
+  "va": "Última visita del manuscrit de Salvà",
+  "en": "Last visit in Salvá's manuscript"
+ },
+ "hor.navi.iglesia": {
+  "es": "en la Parroquia",
+  "va": "a la Parròquia",
+  "en": "at the Parish church"
+ },
+ "hor.navi.injurias": {
+  "es": "en la Capilla de la Patrona",
+  "va": "a la Capella de la Patrona",
+  "en": "at the Patroness's chapel"
+ },
+ "hor.navi.lead": {
+  "es": "Del 24 de diciembre al 6 de enero.",
+  "va": "Del 24 de desembre al 6 de gener.",
+  "en": "From 24 December to 6 January."
+ },
+ "avi.verHorario": {
+  "es": "Ver el horario completo",
+  "va": "Veure l'horari complet",
+  "en": "See the full schedule"
+ }
+}

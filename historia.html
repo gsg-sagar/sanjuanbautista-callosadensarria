@@ -11,7 +11,10 @@
 <meta name="geo.region" content="ES-A">
 <meta name="geo.placename" content="Callosa d'en Sarrià, Alicante">
 <meta name="geo.position" content="38.6513581;-0.1221180">
-<meta name="theme-color" content="#F4EFE6">
+<meta name="theme-color" content="#2F3A63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Parroquia Callosa">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <meta property="og:type" content="website">
@@ -22,11 +25,9 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:image" content="https://parroquiacallosadensarria.es/imagenes/min/hero-1100.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/estilo.css">
-<link rel="stylesheet" href="assets/css/fuentes-prueba.css">
-<script src="assets/js/fuentes-prueba.js"></script>
 <script>document.documentElement.classList.add('js')</script>
 
 </head>
@@ -34,11 +35,12 @@
 <a class="saltar" href="#contenido" data-t="nav.saltar">Saltar al contenido</a>
 <div class="banda" aria-hidden="true"></div>
 
-<div class="utilidades">
+<div class="utilidades" role="region" aria-label="Día litúrgico, redes e idioma">
   <div class="wrap">
     <p class="dia-lit" style="margin:0"><span class="punto" aria-hidden="true"></span><span class="rotulo" id="dia-lit"></span></p>
     <div class="herramientas">
       <div class="redes-iconos"><a class="red red--whatsapp" data-bind="whatsapp" href="https://chat.whatsapp.com/4XPGUFaeKGC9qEePxVf1zh?s=sh&p=a&mlu=4&ilr=4" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a><a class="red red--instagram" data-bind="instagram" href="https://www.instagram.com/parroquia_callosadensarria/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17.1" cy="6.9" r="1" fill="currentColor" stroke="none"/></svg></a><a class="red red--facebook" data-bind="facebook" href="https://www.facebook.com/p/Parroquia-San-Juan-Bautista-Callosa-den-Sarri%C3%A0-100067966658353/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.9"/><path d="M13.3 20.9v-7.3h2.4l.4-2.8h-2.8V9.2c0-.8.3-1.4 1.4-1.4h1.5V5.3c-.3 0-1.1-.1-2.1-.1-2.2 0-3.6 1.3-3.6 3.7v1.9H8v2.8h2.5v7.3" stroke-linejoin="round"/></svg></a></div>
+      <button type="button" class="btn-bn" id="btn-bn" aria-pressed="false" hidden title="Modo oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><span class="sr" data-t="app.bn">Modo oscuro</span></button>
       <div class="idiomas" role="group" aria-label="Idioma" data-t-aria="nav.idioma">
         <button type="button" data-lang="es" aria-pressed="true">ES</button>
         <button type="button" data-lang="va" aria-pressed="false">VAL</button>
@@ -62,9 +64,8 @@
   <div class="wrap">
     <button class="nav-boton" type="button" aria-expanded="false" aria-controls="menu-principal"><span data-t="nav.menu">Menú</span><i aria-hidden="true"></i></button>
     <ul id="menu-principal">
-        <li><a href="horarios.html" data-t="nav.horarios">Horarios</a></li>
+        <li><a href="horarios.html" data-t="nav.horarios">Horarios y calendario</a></li>
         <li><a href="avisos.html" data-t="nav.avisos">Avisos</a></li>
-        <li><a href="calendario.html" data-t="nav.calendario">Calendario</a></li>
         <li><a href="oracion.html" data-t="nav.oracion">Oración</a></li>
         <li><a href="pastoral.html" data-t="nav.pastoral">Pastoral</a></li>
         <li><a href="cofradias.html" data-t="nav.cofradias">Cofradías</a></li>
@@ -81,6 +82,14 @@
   <div class="wrap">
     <h1 class="titular-pagina" data-t="his.titulo">Historia de la parroquia</h1>
     <p class="lead" data-t="his.lead">Cuatro siglos de fe, piedra y música en el centro de Callosa d'en Sarrià, y siglo y medio de visitas pastorales.</p>
+  </div>
+</section>
+<section class="seccion recorrido" id="recorrido" aria-labelledby="rec-t">
+  <div class="wrap">
+    <div class="cab-seccion"><h2 id="rec-t" data-t="rec.titulo">Recorrido por el templo</h2></div>
+    <p class="lead" style="max-width:44rem" data-t="rec.lead">Pieza a pieza, con lo que cuentan los documentos del archivo y el manuscrito de Adolfo Salvá.</p>
+    <div class="rec-visor" id="rec-visor"><p class="vacio" data-t="common.cargando">Cargando…</p></div>
+    <p class="lec-fuente"><a href="contacto.html" data-t="rec.aporta">¿Tienes fotos antiguas o datos de alguna pieza? Escríbenos y los añadiremos.</a></p>
   </div>
 </section>
 <section class="seccion" style="padding-top:2.5rem">
@@ -103,6 +112,7 @@
     <div class="prosa">
       <nav class="indice-pagina" aria-label="En esta página">
         <span class="rotulo" data-t="his.indice">En esta página</span>
+        <a href="#recorrido" data-t="rec.titulo">Recorrido por el templo</a>
         <a href="#iglesia" data-t="his.ir.iglesia">La iglesia</a>
         <a href="#visitas" data-t="his.ir.visitas">Visitas pastorales</a>
         <a href="#templo" data-t="his.ir.templo">El templo en 1758</a>
@@ -163,6 +173,10 @@
     <div class="pie-marca">
       <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
       <div><b data-t="site.nombre">Parroquia de San Juan Bautista</b><span class="rotulo" data-t="site.lema" style="color:#B9AE99">Iglesia arciprestal</span></div>
+    </div>
+    <div class="pie-app" id="pie-app" hidden>
+      <div><b data-t="app.titulo">Llévala en el móvil</b><p data-t="app.texto">Instala la web como una app: horarios, lecturas, oficio y rosario a un toque, también sin conexión.</p><p class="pie-ios" id="pie-ios" hidden data-t="app.ios">En iPhone: pulsa Compartir y luego «Añadir a pantalla de inicio».</p></div>
+      <button type="button" class="btn btn--claro" id="btn-instalar" hidden data-t="app.instalar">Instalar la app</button>
     </div>
     <div class="pie-rejilla">
       <div>

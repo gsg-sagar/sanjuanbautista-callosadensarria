@@ -5,9 +5,9 @@
   "en": "Home"
  },
  "nav.horarios": {
-  "es": "Horarios",
-  "va": "Horaris",
-  "en": "Mass times"
+  "es": "Horarios y calendario",
+  "va": "Horaris i calendari",
+  "en": "Times & calendar"
  },
  "nav.avisos": {
   "es": "Avisos",
@@ -860,9 +860,9 @@
   "en": "Information on personal data processing and cookies on this website."
  },
  "home.eyebrow": {
-  "es": "Callosa d'en Sarrià · Marina Baixa",
-  "va": "Callosa d'en Sarrià · Marina Baixa",
-  "en": "Callosa d'en Sarrià · Marina Baixa"
+  "es": "Callosa d'en Sarrià · Vicaría V, La Marina",
+  "va": "Callosa d'en Sarrià · Vicaria V, la Marina",
+  "en": "Callosa d'en Sarrià · Vicariate V, La Marina"
  },
  "hor.caritasLugar": {
   "es": "Salones de la Patrona",
@@ -1553,5 +1553,255 @@
   "es": "Para hoy",
   "va": "Per a avui",
   "en": "For today"
+ },
+ "ora.intencion": {
+  "es": "Intención del Papa",
+  "va": "Intenció del Papa",
+  "en": "The Pope's intention"
+ },
+ "ora.intencionMes": {
+  "es": "Este mes rezamos con el Papa",
+  "va": "Este mes resem amb el Papa",
+  "en": "This month we pray with the Pope"
+ },
+ "ora.intencionFuente": {
+  "es": "Red Mundial de Oración del Papa.",
+  "va": "Xarxa Mundial d'Oració del Papa.",
+  "en": "Pope's Worldwide Prayer Network."
+ },
+ "home.versiculo": {
+  "es": "Palabra para hoy",
+  "va": "Paraula per a avui",
+  "en": "Word for today"
+ },
+ "rec.titulo": {
+  "es": "Recorrido por el templo",
+  "va": "Recorregut pel temple",
+  "en": "A tour of the church"
+ },
+ "rec.lead": {
+  "es": "Pieza a pieza, con lo que cuentan los documentos del archivo y el manuscrito de Adolfo Salvá.",
+  "va": "Peça a peça, amb el que conten els documents de l'arxiu i el manuscrit d'Adolfo Salvà.",
+  "en": "Piece by piece, with what the archive documents and Adolfo Salvá's manuscript tell us."
+ },
+ "rec.anterior": {
+  "es": "Anterior",
+  "va": "Anterior",
+  "en": "Previous"
+ },
+ "rec.siguiente": {
+  "es": "Siguiente",
+  "va": "Següent",
+  "en": "Next"
+ },
+ "rec.de": {
+  "es": "de",
+  "va": "de",
+  "en": "of"
+ },
+ "rec.aporta": {
+  "es": "¿Tienes fotos antiguas o datos de alguna pieza? Escríbenos y los añadiremos.",
+  "va": "Tens fotos antigues o dades d'alguna peça? Escriu-nos i les afegirem.",
+  "en": "Do you have old photos or information about any piece? Write to us and we'll add them."
+ },
+ "don.bizum": {
+  "es": "Bizum",
+  "va": "Bizum",
+  "en": "Bizum"
+ },
+ "don.bizumProx": {
+  "es": "Próximamente podrás colaborar también por Bizum.",
+  "va": "Pròximament també podràs col·laborar per Bizum.",
+  "en": "Bizum donations coming soon."
+ },
+ "don.proximamente": {
+  "es": "Próximamente",
+  "va": "Pròximament",
+  "en": "Coming soon"
+ },
+ "app.instalar": {
+  "es": "Instalar la app",
+  "va": "Instal·lar l'app",
+  "en": "Install the app"
+ },
+ "app.titulo": {
+  "es": "Llévala en el móvil",
+  "va": "Porta-la al mòbil",
+  "en": "Take it on your phone"
+ },
+ "app.texto": {
+  "es": "Instala la web como una app: horarios, lecturas, oficio y rosario a un toque, también sin conexión.",
+  "va": "Instal·la la web com una app: horaris, lectures, ofici i rosari a un toc, també sense connexió.",
+  "en": "Install the website as an app: Mass times, readings, office and rosary one tap away, even offline."
+ },
+ "app.ios": {
+  "es": "En iPhone: pulsa Compartir y luego «Añadir a pantalla de inicio».",
+  "va": "En iPhone: prem Compartir i després «Afegir a la pantalla d'inici».",
+  "en": "On iPhone: tap Share, then “Add to Home Screen”."
+ },
+ "app.bn": {
+  "es": "Modo oscuro",
+  "va": "Mode fosc",
+  "en": "Dark mode"
+ },
+ "cal.mes": {
+  "es": "Mes a mes",
+  "va": "Mes a mes",
+  "en": "Month by month"
+ },
+ "cal.mesAnt": {
+  "es": "Mes anterior",
+  "va": "Mes anterior",
+  "en": "Previous month"
+ },
+ "cal.mesSig": {
+  "es": "Mes siguiente",
+  "va": "Mes següent",
+  "en": "Next month"
+ },
+ "cal.f.misa": {
+  "es": "Misas",
+  "va": "Misses",
+  "en": "Masses"
+ },
+ "cal.f.grupo": {
+  "es": "Grupos",
+  "va": "Grups",
+  "en": "Groups"
+ },
+ "cal.f.evento": {
+  "es": "Eventos y fiestas",
+  "va": "Esdeveniments i festes",
+  "en": "Events and festivities"
+ },
+ "cal.f.liturgia": {
+  "es": "Liturgia",
+  "va": "Litúrgia",
+  "en": "Liturgy"
+ },
+ "cal.filtrar": {
+  "es": "Mostrar",
+  "va": "Mostrar",
+  "en": "Show"
+ },
+ "cal.misas": {
+  "es": "misas",
+  "va": "misses",
+  "en": "Masses"
+ },
+ "cal.misa1": {
+  "es": "misa",
+  "va": "missa",
+  "en": "Mass"
+ },
+ "cal.especial": {
+  "es": "Horario especial",
+  "va": "Horari especial",
+  "en": "Special timetable"
+ },
+ "cal.ayuno": {
+  "es": "Ayuno y abstinencia",
+  "va": "Dejuni i abstinència",
+  "en": "Fasting and abstinence"
+ },
+ "cal.abstinencia": {
+  "es": "Abstinencia",
+  "va": "Abstinència",
+  "en": "Abstinence"
+ },
+ "cal.jornada": {
+  "es": "Jornada",
+  "va": "Jornada",
+  "en": "Day"
+ },
+ "cal.fiesta": {
+  "es": "Fiesta local",
+  "va": "Festa local",
+  "en": "Local festivity"
+ },
+ "cal.solemnidad": {
+  "es": "Solemnidad",
+  "va": "Solemnitat",
+  "en": "Solemnity"
+ },
+ "cal.fiestaLit": {
+  "es": "Fiesta",
+  "va": "Festa",
+  "en": "Feast"
+ },
+ "cal.anoLead": {
+  "es": "Solemnidades y fiestas del calendario litúrgico de España, jornadas de la Iglesia, días de ayuno y fiestas de Callosa en los próximos doce meses.",
+  "va": "Solemnitats i festes del calendari litúrgic d'Espanya, jornades de l'Església, dies de dejuni i festes de Callosa en els pròxims dotze mesos.",
+  "en": "Solemnities and feasts of the liturgical calendar of Spain, Church observances, fast days and Callosa's festivities over the next twelve months."
+ },
+ "cal.nomEs": {
+  "es": "",
+  "va": "Els noms de les celebracions litúrgiques apareixen en castellà.",
+  "en": "Liturgical celebration names appear in Spanish."
+ },
+ "home.semanaTit": {
+  "es": "Esta semana en la parroquia",
+  "va": "Esta setmana a la parròquia",
+  "en": "This week in the parish"
+ },
+ "home.semanaVer": {
+  "es": "Ver el calendario",
+  "va": "Veure el calendari",
+  "en": "See the calendar"
+ },
+ "lit.ascension": {
+  "es": "Ascensión del Señor",
+  "va": "Ascensió del Senyor",
+  "en": "Ascension of the Lord"
+ },
+ "lit.corpus": {
+  "es": "Santísimo Cuerpo y Sangre de Cristo",
+  "va": "Santíssim Cos i Sang de Crist",
+  "en": "The Most Holy Body and Blood of Christ"
+ },
+ "a11y.utilidades": {
+  "es": "Día litúrgico, redes e idioma",
+  "va": "Dia litúrgic, xarxes i idioma",
+  "en": "Liturgical day, social media and language"
+ },
+ "hor.tituloCal": {
+  "es": "Horarios y calendario",
+  "va": "Horaris i calendari",
+  "en": "Mass times and calendar"
+ },
+ "hor.leadCal": {
+  "es": "El horario habitual de misas en las tres sedes y todo lo que pasa en la parroquia: esta semana, mes a mes y a lo largo del año litúrgico.",
+  "va": "L'horari habitual de misses a les tres seus i tot el que passa a la parròquia: esta setmana, mes a mes i al llarg de l'any litúrgic.",
+  "en": "Regular Mass times at the three sites and everything happening in the parish: this week, month by month and through the liturgical year."
+ },
+ "hor.secciones": {
+  "es": "Secciones de horarios y calendario",
+  "va": "Seccions d'horaris i calendari",
+  "en": "Times and calendar sections"
+ },
+ "hor.tab.habitual": {
+  "es": "Horario habitual",
+  "va": "Horari habitual",
+  "en": "Regular times"
+ },
+ "hor.tab.semana": {
+  "es": "Esta semana",
+  "va": "Esta setmana",
+  "en": "This week"
+ },
+ "hor.tab.mes": {
+  "es": "Mes a mes",
+  "va": "Mes a mes",
+  "en": "Month by month"
+ },
+ "hor.tab.ano": {
+  "es": "Año litúrgico",
+  "va": "Any litúrgic",
+  "en": "Liturgical year"
+ },
+ "cal.movido": {
+  "es": "El calendario está ahora en «Horarios y calendario».",
+  "va": "El calendari està ara a «Horaris i calendari».",
+  "en": "The calendar is now under “Times & calendar”."
  }
 }

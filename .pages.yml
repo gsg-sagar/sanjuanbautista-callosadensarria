@@ -614,3 +614,131 @@ content:
               - {name: es, label: Castellano, type: string}
               - {name: va, label: Valencià, type: string}
               - {name: en, label: English, type: string}
+  - name: intenciones
+    label: "🙏 Intenciones del Papa (una por mes)"
+    type: file
+    path: datos/intenciones.json
+    format: json
+    fields:
+      - name: intenciones
+        label: Intenciones (la web muestra sola la del mes en curso)
+        type: object
+        list: true
+        fields:
+          - name: mes
+            label: Mes (formato AAAA-MM, ej. 2028-01)
+            type: string
+          - name: titulo
+            label: Título
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: string}
+              - {name: va, label: Valencià, type: string}
+              - {name: en, label: English, type: string}
+          - name: texto
+            label: Breve explicación
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: text}
+              - {name: va, label: Valencià, type: text}
+              - {name: en, label: English, type: text}
+  - name: patrimonio
+    label: "⛪ Recorrido por el templo"
+    type: file
+    path: datos/patrimonio.json
+    format: json
+    fields:
+      - name: estaciones
+        label: Piezas del recorrido (en orden)
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Nombre de la pieza
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: string}
+              - {name: va, label: Valencià, type: string}
+              - {name: en, label: English, type: string}
+          - name: imagen
+            label: Foto (opcional)
+            type: image
+          - name: texto
+            label: Texto
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: text}
+              - {name: va, label: Valencià, type: text}
+              - {name: en, label: English, type: text}
+  - name: jornadas
+    label: "📅 Jornadas de la Iglesia (calendario)"
+    type: file
+    path: datos/jornadas.json
+    format: json
+    fields:
+      - name: jornadas
+        label: Jornadas y colectas (se publican cada año en el calendario de la CEE)
+        type: object
+        list: true
+        fields:
+          - name: fecha
+            label: Fecha
+            type: date
+          - name: fecha_fin
+            label: Hasta (opcional, si dura varios días)
+            type: date
+          - name: titulo
+            label: Nombre
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: string}
+              - {name: va, label: Valencià, type: string}
+              - {name: en, label: English, type: string}
+  - name: fiestas
+    label: "🎉 Fiestas de Callosa (calendario)"
+    type: file
+    path: datos/fiestas.json
+    format: json
+    fields:
+      - name: fiestas
+        label: Fiestas (se calculan solas cada año según la regla)
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Nombre
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: string}
+              - {name: va, label: Valencià, type: string}
+              - {name: en, label: English, type: string}
+          - name: nota
+            label: Nota (opcional)
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: string}
+              - {name: va, label: Valencià, type: string}
+              - {name: en, label: English, type: string}
+          - name: regla
+            label: "Cómo se calcula: fija (mismo día cada año), domingo (n-ésimo domingo de un mes; con «Días respecto» se puede empezar antes), sabado (n-ésimo sábado), pascua (días antes/después de Pascua) o fecha (un día concreto)"
+            type: select
+            options:
+              values: [fija, domingo, sabado, pascua, fecha]
+          - name: mes
+            label: Mes (1-12) para «fija» y «sabado»
+            type: number
+          - name: dia
+            label: Día del mes para «fija»
+            type: number
+          - name: n
+            label: Qué domingo o sábado del mes (1 = primero, 2 = segundo…)
+            type: number
+          - name: desde
+            label: Días de desplazamiento (respecto a Pascua, o al domingo; ej. -1 = el sábado anterior)
+            type: number
+          - name: fecha
+            label: Fecha concreta para «fecha»
+            type: date
+          - name: dias
+            label: Cuántos días dura
+            type: number

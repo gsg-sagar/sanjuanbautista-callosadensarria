@@ -173,18 +173,21 @@ function ocurrencias(H, desde, n){
 /* ---------- módulo: próximas celebraciones (portada) ---------- */
 async function proximas(){
   const cont = $('#proximas-lista'); if (!cont) return;
-  const H = await cargar('horarios');
+  const D = await datosCal(), H = D.H;
   const ahora = ahoraMadrid(), hoy = dia0(ahora);
-  const lista3 = ocurrencias(H, hoy, 9).filter(o => o.tipo === 'misa' && !o.suspendida && o.inicio >= ahora).slice(0, 3);
+  let todas = [];
+  for (let i = 0; i < 9; i++) todas = todas.concat(misasDia(D, sumaDias(hoy, i)));
+  const lista3 = todas.filter(o => o.tipo === 'misa' && !o.suspendida && o.inicio >= ahora).sort((a, b) => a.inicio - b.inicio).slice(0, 3);
   if (!lista3.length){ cont.innerHTML = `<li class="vacio">${esc(t('home.sinProximas'))}</li>`; return; }
   cont.innerHTML = lista3.map(o => {
     const dif = Math.round((dia0(o.inicio) - hoy) / DIA);
     const quien = dif === 0 ? t('common.hoy') : dif === 1 ? t('common.manana') : cap(fmt(o.fecha, { weekday:'long' }));
     const fecha = fmt(o.fecha, { day:'numeric', month:'short' });
+    const donde = o.lugar ? lugarNombre(H, o.lugar) : (o.especial ? t('cal.especial') : '');
     return `<li class="prox${dif === 0 ? ' prox--hoy' : ''}">
       <span class="prox-dia"><b>${esc(quien)}</b> · ${esc(fecha)}</span>
       <span class="prox-hora">${esc(o.hora)}</span>
-      <span class="prox-lugar">${esc(t('hor.tipo.' + o.tipo))}<small>${esc(lugarNombre(H, o.lugar))}</small></span>
+      <span class="prox-lugar">${esc(o.texto || t('hor.tipo.' + o.tipo))}<small>${esc(donde)}</small></span>
     </li>`;
   }).join('');
 }
@@ -195,12 +198,13 @@ const avisosVigentes = datos => {
   return (datos.avisos || []).filter(a => !a.caduca || a.caduca >= hoy)
     .sort((a, b) => (b.destacado ? 1 : 0) - (a.destacado ? 1 : 0) || (b.fecha || '').localeCompare(a.fecha || ''));
 };
-function htmlAviso(a){
+function htmlAviso(a, nivel){
+  const h = nivel === 2 ? 'h2' : 'h3';
   const d = a.fecha ? parseISO(a.fecha) : null;
   const fecha = d ? `<div class="aviso-fecha"><span class="d">${fmt(d, { day:'numeric' })}</span><span class="m">${esc(fmt(d, { month:'short', year:'numeric' }))}</span></div>` : '<div></div>';
   return `<article class="aviso${a.destacado ? ' aviso--destacado' : ''}">${fecha}<div>
     ${a.destacado ? `<span class="rotulo etiqueta-aviso">${esc(t('avi.destacado'))}</span>` : ''}
-    <h3>${esc(L(a.titulo))}</h3>${parrafos(L(a.texto))}
+    <${h} class="aviso-tit">${esc(L(a.titulo))}</${h}>${parrafos(L(a.texto))}
     ${a.imagen ? `<img src="${esc(R(a.imagen))}" alt="" loading="lazy">` : ''}
     ${a.enlace ? `<p><a class="flecha" href="${esc(a.enlace)}">${esc(t('avi.verHorario'))}</a></p>` : ''}
   </div></article>`;
@@ -208,12 +212,12 @@ function htmlAviso(a){
 async function avisosPagina(){
   const cont = $('#avisos-lista'); if (!cont) return;
   const lst = avisosVigentes(await cargar('avisos'));
-  cont.innerHTML = lst.length ? lst.map(htmlAviso).join('') : `<p class="vacio">${esc(t('avi.vacio'))}</p>`;
+  cont.innerHTML = lst.length ? lst.map(x => htmlAviso(x, 2)).join('') : `<p class="vacio">${esc(t('avi.vacio'))}</p>`;
 }
 async function avisosPortada(){
   const cont = $('#avisos-home'); if (!cont) return;
   const lst = avisosVigentes(await cargar('avisos')).slice(0, 3);
-  cont.innerHTML = lst.length ? lst.map(htmlAviso).join('') : `<p class="vacio">${esc(t('home.avisosVacio'))}</p>`;
+  cont.innerHTML = lst.length ? lst.map(x => htmlAviso(x, 3)).join('') : `<p class="vacio">${esc(t('home.avisosVacio'))}</p>`;
 }
 
 /* ---------- módulo: horario especial de Navidad ---------- */
@@ -406,13 +410,18 @@ async function rosarioPagina(){
 /* ---------- página Oración: pestañas y oraciones diversas ---------- */
 async function oracionPestanas(){
   const nav = $('.ora-nav'); if (!nav) return;
-  const paneles = $$('.ora-panel'), enlaces = $$('a', nav);
-  const ids = paneles.map(p => p.id);
-  const ver = (id, desplazar) => {
-    if (!ids.includes(id)) id = 'lecturas';
+  const paneles = $$('.ora-panel'), enlaces = $$('a', nav), ids = paneles.map(p => p.id), def = ids[0];
+  const ver = (h, desplazar) => {
+    let id = h, objetivo = null;
+    if (!ids.includes(id)){
+      const el = id && document.getElementById(id), pan = el && el.closest('.ora-panel');
+      if (pan){ id = pan.id; objetivo = el; } else id = def;
+    }
     paneles.forEach(p => { p.hidden = p.id !== id; });
     enlaces.forEach(a => a.setAttribute('aria-current', a.dataset.panel === id ? 'page' : 'false'));
-    if (desplazar) nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.body.dataset.panel = id;
+    if (objetivo) setTimeout(() => objetivo.scrollIntoView({ block:'start' }), 400);
+    else if (desplazar) nav.scrollIntoView({ behavior:'smooth', block:'start' });
   };
   enlaces.forEach(a => a.addEventListener('click', e => {
     e.preventDefault(); history.replaceState(null, '', '#' + a.dataset.panel); ver(a.dataset.panel, false);
@@ -431,6 +440,69 @@ async function oracionesPagina(){
     return `<details class="lec-item"><summary><span>${esc(o.titulo)}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}<p>${par(o.texto)}</p></div></details>`;
   }).join('')).join('');
   $('#orc-solo-es').textContent = t('ros.soloEs');
+}
+/* ---------- intención del Papa del mes (datos/intenciones.json) ---------- */
+async function intencionPapa(){
+  const box = $('#ora-intencion'); if (!box) return;
+  const D = await cargar('intenciones'), mes = iso(dia0(ahoraMadrid())).slice(0, 7);
+  const it = (D.intenciones || []).find(x => x.mes === mes); if (!it) return;
+  $('#intencion-titulo').textContent = L(it.titulo);
+  $('#intencion-texto').textContent = L(it.texto);
+  box.hidden = false;
+}
+/* ---------- versículo del día en la portada (lectura breve de Laudes) ---------- */
+async function versiculoPortada(){
+  const fig = $('#versiculo'); if (!fig) return;
+  const f = iso(dia0(ahoraMadrid()));
+  try{
+    const r = await fetch(`datos/horas/${f.slice(0, 7)}.json`, { cache: 'no-cache' }); if (!r.ok) return;
+    const D = (await r.json())[f], Lb = D && D.laudes; if (!Lb || !Lb.lectura_biblica) return;
+    let txt = Lb.lectura_biblica.replace(/\$[^$]*\$/g, '').replace(/_([^_]+)_/g, '$1').replace(/\s+/g, ' ').trim();
+    if (txt.length > 230){ const c = txt.slice(0, 230); const p = Math.max(c.lastIndexOf('. '), c.lastIndexOf('; '), c.lastIndexOf(': ')); txt = (p > 80 ? c.slice(0, p + 1) : c.replace(/\s+\S*$/, '')) + ' […]'; }
+    $('#versiculo-texto').textContent = '«' + txt + '»';
+    $('#versiculo-cita').textContent = Lb.lectura_biblica_cita || '';
+    fig.hidden = false;
+  }catch(e){}
+}
+/* ---------- recorrido por el templo (datos/patrimonio.json) ---------- */
+async function recorridoTemplo(){
+  const visor = $('#rec-visor'); if (!visor) return;
+  const P = await cargar('patrimonio'), E = (P.estaciones || []).filter(e => L(e.titulo));
+  if (!E.length){ $('#recorrido').hidden = true; return; }
+  let i = 0;
+  visor.innerHTML = `<ol class="rec-pasos" aria-label="${esc(t('rec.titulo'))}">${E.map((e, k) => `<li><button type="button" data-k="${k}" aria-label="${k + 1}. ${esc(L(e.titulo))}">${k + 1}</button></li>`).join('')}</ol>
+    <div class="rec-ficha" aria-live="polite"></div>
+    <div class="rec-nav"><button type="button" class="btn" data-dir="-1">← ${esc(t('rec.anterior'))}</button><span class="rec-cuenta"></span><button type="button" class="btn btn--solido" data-dir="1">${esc(t('rec.siguiente'))} →</button></div>`;
+  const ficha = $('.rec-ficha', visor), cuenta = $('.rec-cuenta', visor), botones = $$('.rec-pasos button', visor);
+  const ver = k => {
+    i = (k + E.length) % E.length; const e = E[i];
+    ficha.innerHTML = (e.imagen ? `<figure class="rec-foto"><img src="${esc(e.imagen)}" alt="${esc(L(e.titulo))}" loading="lazy"></figure>` : `<div class="rec-foto rec-foto--vacia" aria-hidden="true"><span>${i + 1}</span></div>`) +
+      `<div class="rec-texto"><span class="rotulo rotulo--cupula">${i + 1} · ${esc(L(e.titulo))}</span><h3>${esc(L(e.titulo))}</h3><p>${esc(L(e.texto))}</p></div>`;
+    cuenta.textContent = `${i + 1} ${t('rec.de')} ${E.length}`;
+    botones.forEach((b, k2) => { if (k2 === i) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+  };
+  botones.forEach(b => b.addEventListener('click', () => ver(+b.dataset.k)));
+  $$('.rec-nav button', visor).forEach(b => b.addEventListener('click', () => ver(i + +b.dataset.dir)));
+  ver(0);
+}
+/* ---------- app instalable (PWA) y modo blanco y negro (solo en la app) ---------- */
+async function appInstalable(){
+  const enApp = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  const bn = $('#btn-bn');
+  if (bn && enApp){
+    const poner = on => { document.documentElement.toggleAttribute('data-bn', on); bn.setAttribute('aria-pressed', String(on)); store.set('bn', on ? '1' : '0'); };
+    poner(store.get('bn') === '1');
+    bn.hidden = false;
+    bn.addEventListener('click', () => poner(!document.documentElement.hasAttribute('data-bn')));
+  }
+  const pie = $('#pie-app'), btn = $('#btn-instalar'); if (!pie || enApp) return;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+  if (ios){ $('#pie-ios').hidden = false; pie.hidden = false; }
+  let aviso = null;
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); aviso = e; btn.hidden = false; pie.hidden = false; });
+  btn.addEventListener('click', async () => { if (!aviso) return; aviso.prompt(); await aviso.userChoice.catch(() => null); aviso = null; pie.hidden = true; });
+  window.addEventListener('appinstalled', () => { pie.hidden = true; });
 }
 /* ---------- módulo: horarios ---------- */
 function filasCultos(items){
@@ -469,7 +541,7 @@ async function horariosPagina(){
     }).join('');
     return `<section class="lugar" id="${esc(lg.id)}">
       <div>
-        <div class="lugar-foto"><img src="${esc(R(lg.imagen))}" alt="${esc(L(lg.nombre))}" loading="lazy"></div>
+        ${lg.imagen ? `<div class="lugar-foto"><img src="${esc(R(lg.imagen))}" alt="${esc(L(lg.nombre))}" loading="lazy"></div>` : `<div class="lugar-foto lugar-foto--vacia"><img src="imagenes/escudo.webp" alt="" loading="lazy"></div>`}
       </div>
       <div class="lugar-info">
         <div>
@@ -519,28 +591,149 @@ function descargarICS(ev){
   a.download = 'evento-parroquia.ics';
   document.body.appendChild(a); a.click(); a.remove();
 }
+/* ---------- calendario: datos combinados (horarios, horarios especiales, grupos, eventos, liturgia, jornadas, fiestas) ---------- */
+let CALD = null;
+const vacio = () => ({});
+async function datosCal(){
+  if (CALD) return CALD;
+  const [H, N, P, C, LT, J, F] = await Promise.all([cargar('horarios'), cargar('navidad').catch(vacio), cargar('pastoral').catch(vacio), cargar('calendario').catch(vacio), cargar('liturgia').catch(vacio), cargar('jornadas').catch(vacio), cargar('fiestas').catch(vacio)]);
+  return (CALD = { H, N, P, C, LT, J, F, fiestas: {} });
+}
+const diaEspecial = (N, f) => ((N && N.dias) || []).find(x => x.fecha === f) || null;
+/* Misas de un día: si hay horario especial (Navidad…) sustituye al horario normal ese día */
+function misasDia(D, d){
+  const esp = diaEspecial(D.N, iso(d));
+  if (esp) return (esp.misas || []).map(m => ({ fecha:d, inicio:conHora(d, m.hora), hora:m.hora, lugar:m.lugar || '', tipo:'misa', texto:L(m.texto), especial:true }));
+  return ocurrencias(D.H, d, 1);
+}
+function fiestasAnio(D, y){
+  if (D.fiestas[y]) return D.fiestas[y];
+  const out = [];
+  ((D.F && D.F.fiestas) || []).forEach(x => {
+    let ini = null;
+    if (x.regla === 'fija') ini = Date.UTC(y, x.mes - 1, x.dia);
+    else if (x.regla === 'pascua') ini = pascua(y) + (x.desde || 0) * DIA;
+    else if (x.regla === 'domingo'){ const p = Date.UTC(y, x.mes - 1, 1), off = (7 - new Date(p).getUTCDay()) % 7; ini = p + (off + 7 * ((x.n || 1) - 1) + (x.desde || 0)) * DIA; }
+    else if (x.regla === 'sabado'){ const p = Date.UTC(y, x.mes - 1, 1), off = (6 - new Date(p).getUTCDay() + 7) % 7; ini = p + (off + 7 * ((x.n || 1) - 1)) * DIA; }
+    else if (x.regla === 'fecha' && x.fecha && +x.fecha.slice(0, 4) === y) ini = parseISO(x.fecha).getTime();
+    if (ini === null) return;
+    const n = Math.max(1, x.dias || 1);
+    for (let k = 0; k < n; k++) out.push({ f:iso(new Date(ini + k * DIA)), x, primero:k === 0, fin:iso(new Date(ini + (n - 1) * DIA)) });
+  });
+  return (D.fiestas[y] = out);
+}
+const COLORES = { PURPLE:'morado', WHITE:'blanco', RED:'rojo', GREEN:'verde', ROSE:'rosa', BLACK:'negro' };
+function colorDia(D, d){
+  const lt = D.LT[iso(d)]; if (lt && COLORES[lt[2]]) return COLORES[lt[2]];
+  return COLOR[tiempoLiturgico(d)] || 'verde';
+}
+/* ¿Es solemnidad en España? (Ascensión y Corpus en domingo; la octava de Pascua no cuenta) */
+function esSolemnidad(D, d){
+  const y = d.getUTCFullYear(), x = d.getTime(), P = pascua(y), lt = D.LT[iso(d)];
+  if (x === P + 42 * DIA || x === P + 63 * DIA) return true;
+  if (!lt || lt[1] !== 'SOLEMNITY') return false;
+  if (d.getUTCDay() !== 0 && /ascensi[oó]n del se[nñ]or|corpus christi|cuerpo y sangre/i.test(lt[0])) return false;
+  return !/octava de pascua/i.test(lt[0]);
+}
+const esCatequesis = g => /catequesi|catechesis/i.test([g.nombre && g.nombre.es, g.nombre && g.nombre.va, g.nombre && g.nombre.en, typeof g.nombre === 'string' ? g.nombre : ''].join(' '));
+/* Todo lo que pasa un día: items con hora (misas, grupos, eventos) y etiquetas (liturgia, jornadas, fiestas) */
+function itemsDia(D, d, ahora){
+  const f = iso(d), y = d.getUTCFullYear(), dow = d.getUTCDay(), ordClave = ORDEN[(dow + 6) % 7], esHoy = f === iso(dia0(ahora));
+  const items = [], et = [];
+  misasDia(D, d).forEach(o => items.push({ k:'misa', h:o.hora, t:o.texto || (t('hor.tipo.' + o.tipo) + (o.extra ? ' · ' + t('hor.extra') : '')), l:o.lugar && o.lugar !== 'despacho' ? lugarNombre(D.H, o.lugar) : '', s:o.suspendida, p:esHoy && o.inicio < ahora, esp:o.especial }));
+  const solem = esSolemnidad(D, d);
+  ((D.P && D.P.grupos) || []).forEach(g => { if ((g.dias || []).includes(ordClave) && g.desde) items.push({ k:'grupo', h:g.desde, t:L(g.nombre), l:t('cal.reunion'), s:solem && esCatequesis(g), p:esHoy && conHora(d, g.desde) < ahora }); });
+  ((D.C && D.C.eventos) || []).filter(x => x.fecha <= f && (x.fecha_fin || x.fecha) >= f).forEach(x => items.push({ k:'evento', h:x.hora || '', t:L(x.titulo), l:x.lugar || '' }));
+  items.sort((a, b) => (a.h || '24').localeCompare(b.h || '24'));
+  let lt = D.LT[f], rango = lt ? lt[1] : '';
+  const P = pascua(y), x = d.getTime();
+  // En España la Ascensión y el Corpus se celebran en domingo
+  if (lt && dow !== 0 && /ascensi[oó]n del se[nñ]or|corpus christi|cuerpo y sangre/i.test(lt[0])){ lt = null; rango = ''; }
+  if (lt && /octava de pascua/i.test(lt[0])) rango = 'WEEKDAY';
+  if (x === P + 42 * DIA){ lt = [t('lit.ascension'), 'SOLEMNITY', 'WHITE']; rango = 'SOLEMNITY'; }
+  if (x === P + 63 * DIA){ lt = [t('lit.corpus'), 'SOLEMNITY', 'WHITE']; rango = 'SOLEMNITY'; }
+  if (dow === 0){
+    const grande = lt && ['SOLEMNITY', 'FEAST'].includes(rango);
+    et.push({ k:'liturgia', t:grande ? lt[0] : detalleLiturgico(d), r:grande ? rango : 'SUNDAY', tag:grande ? (rango === 'SOLEMNITY' ? t('cal.solemnidad') : t('cal.fiestaLit')) : '' });
+  }
+  else if (lt && ['SOLEMNITY', 'FEAST', 'MEMORIAL'].includes(rango) && lt[0]) et.push({ k:'liturgia', t:lt[0], r:rango, tag:rango === 'SOLEMNITY' ? t('cal.solemnidad') : rango === 'FEAST' ? t('cal.fiestaLit') : '' });
+  if (x === P - 46 * DIA || x === P - 2 * DIA){
+    const nom = t(x === P - 46 * DIA ? 'lit.ceniza' : 'lit.viernes');
+    for (let k = et.length - 1; k >= 0; k--) if (et[k].k === 'liturgia') et.splice(k, 1);
+    et.push({ k:'liturgia', t:nom, tag:t('cal.ayuno'), r:'AYUNO' });
+  }
+  else if (dow === 5 && tiempoLiturgico(d) === 'cuaresma') et.push({ k:'liturgia', t:t('cal.abstinencia'), r:'ABST' });
+  const esp = diaEspecial(D.N, f);
+  const norm = v => String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^(la|el)\s+/, '');
+  if (esp && L(esp.nombre)){ const nn = norm(L(esp.nombre)); if (!et.some(e => norm(e.t).includes(nn) || nn.includes(norm(e.t)))) et.push({ k:'evento', t:L(esp.nombre), tag:t('cal.especial'), esp:true }); }
+  ((D.J && D.J.jornadas) || []).filter(j => j.fecha <= f && (j.fecha_fin || j.fecha) >= f).forEach(j => et.push({ k:'evento', t:L(j.titulo), tag:t('cal.jornada'), r:'JORNADA' }));
+  fiestasAnio(D, y).filter(z => z.f === f).forEach(z => et.push({ k:'evento', t:L(z.x.titulo) + (L(z.x.nota) ? ' · ' + L(z.x.nota) : ''), tag:t('cal.fiesta'), r:'FIESTA' }));
+  return { items, et, color:colorDia(D, d) };
+}
+function htmlDia(D, d, ahora, etiqueta, esHoy){
+  const { items, et, color } = itemsDia(D, d, ahora);
+  const ets = et.map(e => `<p class="dia-et k-${e.k}">${e.tag ? `<span class="tag">${esc(e.tag)}</span> ` : ''}${esc(e.t)}</p>`).join('');
+  const lis = items.map(x => `<li class="k-${x.k}${x.s ? ' susp' : ''}${x.p ? ' pasado' : ''}"><span class="h">${esc(x.h)}</span><span><span class="t">${esc(x.t)}</span>${x.l ? ` <span class="l">· ${esc(x.l)}</span>` : ''}${x.s ? ` <span class="l">(${esc(t('hor.suspendida'))})</span>` : ''}</span></li>`).join('');
+  return `<div class="dia${esHoy ? ' dia--hoy' : ''}"><div class="dia-cab"><span class="nom">${esc(etiqueta)}</span><span class="fec"><i class="punto c-${color}" aria-hidden="true"></i>${esc(fmt(d, { day:'numeric', month:'long' }))}</span></div>
+    <div class="dia-cuerpo">${ets}<ul>${lis || `<li class="nada-li"><span></span><span class="nada">${esc(t('cal.nadaDia'))}</span></li>`}</ul></div></div>`;
+}
 async function calendarioPagina(){
   const sem = $('#cal-semana'); if (!sem) return;
-  const [H, P, C] = await Promise.all([cargar('horarios'), cargar('pastoral'), cargar('calendario')]);
-  const ahora = ahoraMadrid(), hoy = dia0(ahora), oc = ocurrencias(H, hoy, 7);
-  const ev = (C.eventos || []);
+  const D = await datosCal(), ahora = ahoraMadrid(), hoy = dia0(ahora), hoyS = iso(hoy);
+  // filtros
+  const cal = $('#cal');
+  $$('.cal-filtros .chip').forEach(b => b.addEventListener('click', () => {
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    $$(`.cal-filtros .chip[data-f="${b.dataset.f}"]`).forEach(x => x.setAttribute('aria-pressed', String(on)));
+    cal.classList.toggle('sin-' + b.dataset.f, !on);
+  }));
+  // semana
   let html = '';
   for (let i = 0; i < 7; i++){
-    const d = sumaDias(hoy, i), f = iso(d), clave = CLAVES[d.getUTCDay()], ordClave = ORDEN[(d.getUTCDay() + 6) % 7];
-    const items = [];
-    oc.filter(o => iso(o.fecha) === f).forEach(o => items.push({ h:o.hora, t:t('hor.tipo.' + o.tipo) + (o.extra ? ' · ' + t('hor.extra') : ''), l:o.lugar === 'despacho' ? '' : lugarNombre(H, o.lugar), s:o.suspendida, p:i === 0 && o.inicio < ahora }));
-    (P.grupos || []).forEach(g => { if ((g.dias || []).includes(ordClave) && g.desde) items.push({ h:g.desde, t:L(g.nombre), l:t('cal.reunion'), p:i === 0 && conHora(d, g.desde) < ahora }); });
-    ev.filter(x => x.fecha <= f && (x.fecha_fin || x.fecha) >= f).forEach(x => items.push({ h:x.hora || '', t:L(x.titulo), l:x.lugar || '' }));
-    items.sort((a, b) => (a.h || '24').localeCompare(b.h || '24'));
-    const etiqueta = i === 0 ? t('common.hoy') : i === 1 ? t('common.manana') : cap(fmt(d, { weekday:'long' }));
-    html += `<div class="dia${i === 0 ? ' dia--hoy' : ''}"><div class="dia-cab"><span class="nom">${esc(etiqueta)}</span><span class="fec">${esc(fmt(d, { day:'numeric', month:'long' }))}</span></div>
-      <ul>${items.length ? items.map(x => `<li class="${x.s ? 'susp ' : ''}${x.p ? 'pasado' : ''}"><span class="h">${esc(x.h)}</span><span><span class="t">${esc(x.t)}</span>${x.l ? ` <span class="l">· ${esc(x.l)}</span>` : ''}${x.s ? ` <span class="l">(${esc(t('hor.suspendida'))})</span>` : ''}</span></li>`).join('') : `<li><span></span><span class="nada">${esc(t('cal.nadaDia'))}</span></li>`}</ul></div>`;
+    const d = sumaDias(hoy, i), etq = i === 0 ? t('common.hoy') : i === 1 ? t('common.manana') : cap(fmt(d, { weekday:'long' }));
+    html += htmlDia(D, d, ahora, etq, i === 0);
   }
   sem.innerHTML = html;
-
-  const pe = $('#cal-eventos');
+  // mes
+  const rej = $('#mes-rejilla');
+  if (rej){
+    const min = Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth() - 1, 1), max = Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth() + 12, 1);
+    let base = Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth(), 1), sel = hoyS;
+    const cabs = [0, 1, 2, 3, 4, 5, 6].map(i => `<span class="mes-sem" aria-hidden="true">${esc(cap(fmt(new Date(Date.UTC(2024, 0, 1 + i)), { weekday:'short' })).replace('.', ''))}</span>`).join('');
+    const detalle = f => {
+      const d = parseISO(f), etq = f === hoyS ? t('common.hoy') : cap(fmt(d, { weekday:'long' }));
+      $('#mes-detalle').innerHTML = htmlDia(D, d, ahora, etq, f === hoyS);
+    };
+    const pintar = () => {
+      const p = new Date(base), y = p.getUTCFullYear(), m = p.getUTCMonth(), n = new Date(Date.UTC(y, m + 1, 0)).getUTCDate(), off = (p.getUTCDay() + 6) % 7;
+      $('#mes-titulo').textContent = cap(fmt(p, { month:'long', year:'numeric' }));
+      let c = cabs + '<span class="mes-vacio"></span>'.repeat(off);
+      for (let k = 1; k <= n; k++){
+        const d = new Date(Date.UTC(y, m, k)), f = iso(d), { items, et, color } = itemsDia(D, d, ahora);
+        const nm = items.filter(x => x.k === 'misa' && !x.s).length, ng = items.filter(x => x.k === 'grupo').length, ne = items.filter(x => x.k === 'evento').length + et.filter(e => e.k === 'evento').length;
+        const marcas = et.filter(e => e.k === 'evento' || (e.r && e.r !== 'MEMORIAL' && e.r !== 'ABST')).slice(0, 2)
+          .map(e => `<span class="mes-et k-${e.k}${e.esp ? ' esp' : ''}">${esc(e.t)}</span>`).join('');
+        c += `<button type="button" class="mes-dia${f === hoyS ? ' hoy' : ''}${f === sel ? ' sel' : ''}${f < hoyS ? ' pasado' : ''}" data-f="${f}" aria-pressed="${f === sel}" aria-label="${esc(cap(fmt(d, { weekday:'long', day:'numeric', month:'long' })))}">
+          <span class="mes-n"><i class="punto c-${color}" aria-hidden="true"></i>${k}</span>${marcas}
+          <span class="mes-pie">${nm ? `<span class="k-misa">${nm} ${esc(nm === 1 ? t('cal.misa1') : t('cal.misas'))}</span>` : ''}${ng ? '<i class="pto k-grupo"></i>' : ''}${ne ? '<i class="pto k-evento"></i>' : ''}</span></button>`;
+      }
+      rej.innerHTML = c;
+      $$('.mes-dia', rej).forEach(b => b.addEventListener('click', () => {
+        sel = b.dataset.f; $$('.mes-dia', rej).forEach(x => { x.classList.toggle('sel', x === b); x.setAttribute('aria-pressed', String(x === b)); }); detalle(sel);
+      }));
+      if (sel.slice(0, 7) !== iso(p).slice(0, 7)){ sel = (iso(p).slice(0, 7) === hoyS.slice(0, 7)) ? hoyS : iso(p); const b = $(`.mes-dia[data-f="${sel}"]`, rej); if (b){ b.classList.add('sel'); b.setAttribute('aria-pressed', 'true'); } }
+      detalle(sel);
+      $('#mes-ant').disabled = base <= min; $('#mes-sig').disabled = base >= max;
+    };
+    const mover = k => { const p = new Date(base); base = Date.UTC(p.getUTCFullYear(), p.getUTCMonth() + k, 1); pintar(); };
+    $('#mes-ant').addEventListener('click', () => mover(-1));
+    $('#mes-sig').addEventListener('click', () => mover(1));
+    pintar();
+    $('#cal-nom-es').textContent = t('cal.nomEs');
+  }
+  // próximos eventos
+  const pe = $('#cal-eventos'), ev = (D.C && D.C.eventos) || [];
   if (pe){
-    const hoyS = iso(hoy);
     const prox = ev.filter(x => (x.fecha_fin || x.fecha) >= hoyS).sort((a, b) => (a.fecha + (a.hora || '')).localeCompare(b.fecha + (b.hora || '')));
     pe.innerHTML = prox.length ? '<ul class="eventos">' + prox.map((x, i) => {
       const d = parseISO(x.fecha);
@@ -550,9 +743,43 @@ async function calendarioPagina(){
     }).join('') + '</ul>' : `<p class="vacio">${esc(t('cal.proximosVacio'))}</p>`;
     $$('[data-ics]', pe).forEach(b => b.addEventListener('click', () => descargarICS(prox[+b.dataset.ics])));
   }
-
-  const fl = $('#cal-liturgico');
-  if (fl) fl.innerHTML = fechasLiturgicas(hoy).map(o => `<li><span>${esc(t(o.k))}</span><span class="guia" aria-hidden="true"></span><span class="f">${esc(cap(fmt(o.f, { weekday:'short', day:'numeric', month:'long', year:'numeric' })))}</span></li>`).join('');
+  // año litúrgico (12 meses)
+  const al = $('#cal-liturgico');
+  if (al){
+    const meses = new Map(), vistos = new Set();
+    const add = (d, e, fin) => {
+      const k = iso(d).slice(0, 7), clave = iso(d) + e.t; if (vistos.has(clave)) return; vistos.add(clave);
+      if (!meses.has(k)) meses.set(k, []); meses.get(k).push({ d, e, fin });
+    };
+    for (let i = 0; i < 366; i++){
+      const d = sumaDias(hoy, i), f = iso(d), { et } = itemsDia(D, d, ahora);
+      et.forEach(e => {
+        if (e.k === 'liturgia' && !['SOLEMNITY', 'FEAST', 'AYUNO'].includes(e.r)) return;
+        if (e.r === 'JORNADA'){ const j = D.J.jornadas.find(j => L(j.titulo) === e.t && j.fecha <= f && (j.fecha_fin || j.fecha) >= f); if (j && j.fecha !== f && i > 0) return; if (j && j.fecha_fin) return add(d, e, parseISO(j.fecha_fin)); }
+        if (e.r === 'FIESTA'){ const z = fiestasAnio(D, d.getUTCFullYear()).find(z => z.f === f && e.t.startsWith(L(z.x.titulo))); if (z && !z.primero && i > 0) return; if (z && z.fin !== z.f) return add(d, e, parseISO(z.fin)); }
+        if (e.esp) return;
+        add(d, e);
+      });
+      if (!et.some(e => e.k === 'liturgia' && ['SOLEMNITY', 'FEAST', 'AYUNO'].includes(e.r))) fechasLiturgicas(hoy).forEach(o => { if (iso(o.f) === f) add(d, { k:'liturgia', t:t(o.k), r:'SOLEMNITY' }); });
+    }
+    al.innerHTML = [...meses.entries()].map(([k, arr]) => `<div class="ano-mes"><h3>${esc(cap(fmt(parseISO(k + '-01'), { month:'long', year:'numeric' })))}</h3><ul class="fechas-lit">${arr.map(({ d, e, fin }) =>
+      `<li class="k-${e.k}"><span>${e.tag ? `<span class="tag">${esc(e.tag)}</span> ` : ''}${esc(e.t)}</span><span class="guia" aria-hidden="true"></span><span class="f">${esc(fmt(d, { day:'numeric', month:'short' }))}${fin ? ' – ' + esc(fmt(fin, { day:'numeric', month:'short' })) : ''}</span></li>`).join('')}</ul></div>`).join('');
+  }
+}
+/* ---------- portada: esta semana en la parroquia ---------- */
+async function estaSemana(){
+  const sec = $('#esta-semana'); if (!sec) return;
+  const D = await datosCal(), ahora = ahoraMadrid(), hoy = dia0(ahora), filas = [];
+  for (let i = 0; i < 7; i++){
+    const d = sumaDias(hoy, i), { items, et } = itemsDia(D, d, ahora);
+    const cosas = et.filter(e => e.k === 'evento' || ['SOLEMNITY', 'FEAST', 'AYUNO'].includes(e.r)).map(e => ({ t:e.t, tag:e.tag || '', esp:e.esp }))
+      .concat(items.filter(x => x.k === 'evento').map(x => ({ t:x.t, tag:[x.h, x.l].filter(Boolean).join(' · ') })));
+    if (!cosas.length) continue;
+    const dia = i === 0 ? t('common.hoy') : i === 1 ? t('common.manana') : cap(fmt(d, { weekday:'short', day:'numeric' }));
+    cosas.forEach(c => filas.push(`<li><span class="es-dia">${esc(dia)}</span><span class="es-t">${c.esp ? `<a href="horarios.html#navidad">${esc(c.t)}</a>` : esc(c.t)}${c.tag ? ` <small>${esc(c.tag)}</small>` : ''}</span></li>`));
+  }
+  if (!filas.length) return;
+  $('#es-lista').innerHTML = filas.join(''); sec.hidden = false;
 }
 
 /* ---------- módulo: pastoral ---------- */
@@ -724,7 +951,7 @@ async function historiaPagina(){
   $('#mandatos-lista').innerHTML = (H.mandatos || []).map(m => `<li><b>${m.anio}</b><span>${esc(L(m.texto))}</span></li>`).join('');
 }
 
-const MODULOS = [proximas, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, oracionPestanas, oracionesPagina, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
+const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, oracionPestanas, oracionesPagina, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
 async function pintarDatos(){
   pintarTiempo();
   await Promise.all(MODULOS.map(m => m().catch(err => { console.error(err); })));

@@ -1,22 +1,65 @@
 <!--
 pagina: horarios
-titulo: Horarios de misa
-descripcion: Horarios de misa en la Iglesia de San Juan Bautista, la Capilla de la Virgen de las Injurias y la Capilla del Asilo de Callosa d'en Sarrià. Despacho parroquial y Cáritas.
+titulo: Horarios de misa y calendario parroquial
+descripcion: Horarios de misa en la Iglesia de San Juan Bautista, la Capilla de la Virgen de las Injurias y la Capilla del Asilo de Callosa d'en Sarrià. Calendario semanal y mensual, eventos y año litúrgico.
 -->
 <section class="cab-pagina">
   <div class="wrap">
-    <h1 class="titular-pagina">[[hor.titulo]]</h1>
-    <p class="lead">[[hor.lead]]</p>
-    <div class="herramienta-pagina"><button type="button" class="btn" id="btn-imprimir">[[hor.imprimir]]</button></div>
+    <h1 class="titular-pagina">[[hor.tituloCal]]</h1>
+    <p class="lead">[[hor.leadCal]]</p>
   </div>
 </section>
+<div class="cal" id="cal">
 <section class="seccion" style="padding-top:2rem">
   <div class="wrap">
-    <div class="cambios" id="horarios-cambios" hidden></div>
-    <section class="navidad" id="navidad" hidden></section>
-    <div id="horarios-lugares"><p class="vacio">[[common.cargando]]</p></div>
-    <div class="cab-seccion" style="margin:3rem 0 1rem"><span class="rotulo rotulo--cupula">[[hor.atencion]]</span></div>
-    <div class="atencion" id="horarios-atencion"></div>
-    <noscript><p class="vacio">Para ver los horarios actualizados necesitas activar JavaScript. También puedes llamar o escribir al despacho parroquial: parroquiacallosadensarria@gmail.com</p></noscript>
+    <nav class="ora-nav" aria-label="{{t:hor.secciones}}">
+      <a href="#habitual" data-panel="habitual">[[hor.tab.habitual]]</a>
+      <a href="#semana" data-panel="semana">[[hor.tab.semana]]</a>
+      <a href="#mes" data-panel="mes">[[hor.tab.mes]]</a>
+      <a href="#ano" data-panel="ano">[[hor.tab.ano]]</a>
+    </nav>
+    <div class="cal-filtros" role="group" aria-label="{{t:cal.filtrar}}">
+      <span class="rotulo">[[cal.filtrar]]</span>
+      <button type="button" class="chip" data-f="misa" aria-pressed="true">[[cal.f.misa]]</button>
+      <button type="button" class="chip" data-f="grupo" aria-pressed="true">[[cal.f.grupo]]</button>
+      <button type="button" class="chip" data-f="evento" aria-pressed="true">[[cal.f.evento]]</button>
+      <button type="button" class="chip" data-f="liturgia" aria-pressed="true">[[cal.f.liturgia]]</button>
+    </div>
+
+    <section class="ora-panel" id="habitual">
+      <div class="herramienta-pagina"><button type="button" class="btn" id="btn-imprimir">[[hor.imprimir]]</button></div>
+      <p class="navi-lead">[[hor.lead]]</p>
+      <div class="cambios" id="horarios-cambios" hidden></div>
+      <section class="navidad" id="navidad" hidden></section>
+      <div id="horarios-lugares"><p class="vacio">[[common.cargando]]</p></div>
+      <div class="cab-seccion" style="margin:3rem 0 1rem"><span class="rotulo rotulo--cupula">[[hor.atencion]]</span></div>
+      <div class="atencion" id="horarios-atencion"></div>
+      <noscript><p class="vacio">Para ver los horarios actualizados necesitas activar JavaScript. También puedes llamar o escribir al despacho parroquial: parroquiacallosadensarria@gmail.com</p></noscript>
+    </section>
+
+    <section class="ora-panel" id="semana">
+      <h2>[[cal.semana]]</h2>
+      <div class="semana" id="cal-semana"><p class="vacio">[[common.cargando]]</p></div>
+      <h2 style="margin-top:3rem">[[cal.proximos]]</h2>
+      <div id="cal-eventos"></div>
+    </section>
+
+    <section class="ora-panel" id="mes">
+      <div class="mes-cab">
+        <button type="button" class="btn" id="mes-ant" aria-label="{{t:cal.mesAnt}}">←</button>
+        <h2 id="mes-titulo" aria-live="polite"></h2>
+        <button type="button" class="btn" id="mes-sig" aria-label="{{t:cal.mesSig}}">→</button>
+      </div>
+      <div class="mes-rejilla" id="mes-rejilla"></div>
+      <div class="semana mes-detalle" id="mes-detalle"></div>
+      <p class="lec-fuente" id="cal-nom-es"></p>
+    </section>
+
+    <section class="ora-panel" id="ano">
+      <h2>[[cal.ano]]</h2>
+      <p class="navi-lead">[[cal.anoLead]]</p>
+      <div class="ano-lit" id="cal-liturgico"></div>
+    </section>
   </div>
 </section>
+</div>

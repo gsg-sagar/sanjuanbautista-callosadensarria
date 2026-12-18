@@ -1,0 +1,108 @@
+{
+ "estaciones": [
+  {
+   "titulo": {
+    "es": "La fachada",
+    "va": "La façana",
+    "en": "The façade"
+   },
+   "imagen": "imagenes/fachada.webp",
+   "texto": {
+    "es": "El recorrido empieza en la Plaça d'Espanya. La fachada de mármol, con piedra de canteras de la zona, se levantó entre 1819 y 1865. El cuerpo superior, en cemento que imita el mármol, se añadió en 1917.",
+    "va": "El recorregut comença a la Plaça d'Espanya. La façana de marbre, amb pedra de pedreres de la zona, es va alçar entre 1819 i 1865. El cos superior, en ciment que imita el marbre, es va afegir en 1917.",
+    "en": "The tour begins in Plaça d'Espanya. The marble façade, built with stone from local quarries, went up between 1819 and 1865. The upper section, in concrete made to look like marble, was added in 1917."
+   }
+  },
+  {
+   "titulo": {
+    "es": "La nave",
+    "va": "La nau",
+    "en": "The nave"
+   },
+   "imagen": "imagenes/interior.webp",
+   "texto": {
+    "es": "Al entrar se ve un templo de transición entre el barroco y el neoclásico. La primera noticia de esta iglesia es de 1574; en 1578 Francisco de Mesa la inauguró como parroquia de Callosa.",
+    "va": "En entrar es veu un temple de transició entre el barroc i el neoclàssic. La primera notícia d'esta església és de 1574; en 1578 Francisco de Mesa la va inaugurar com a parròquia de Callosa.",
+    "en": "Inside, the church shows the transition from Baroque to Neoclassical. The earliest record of it dates from 1574; in 1578 Francisco de Mesa opened it as Callosa's parish church."
+   }
+  },
+  {
+   "titulo": {
+    "es": "El presbiterio y el altar mayor",
+    "va": "El presbiteri i l'altar major",
+    "en": "The sanctuary and high altar"
+   },
+   "imagen": "",
+   "texto": {
+    "es": "La iglesia está dedicada a San Juan Bautista. La visita pastoral de 1758 describe aquí un retablo de mazonería con el Bautista en el nicho central, rodeado de San José, San Jaime, San Sebastián, San Gregorio, San Roque, la Resurrección y San Esteban, una gran lámpara de plata y un lienzo de la Virgen de los Desamparados.",
+    "va": "L'església està dedicada a Sant Joan Baptista. La visita pastoral de 1758 hi descriu un retaule de maçoneria amb el Baptista al nínxol central, envoltat de Sant Josep, Sant Jaume, Sant Sebastià, Sant Gregori, Sant Roc, la Resurrecció i Sant Esteve, una gran llàntia de plata i un llenç de la Mare de Déu dels Desemparats.",
+    "en": "The church is dedicated to Saint John the Baptist. The 1758 pastoral visitation describes here a carved altarpiece with the Baptist in the central niche, surrounded by Saints Joseph, James, Sebastian, Gregory, Roch and Stephen and the Resurrection, a large silver lamp and a canvas of Our Lady of the Forsaken."
+   }
+  },
+  {
+   "titulo": {
+    "es": "El crucero y la cúpula",
+    "va": "El creuer i la cúpula",
+    "en": "The transept and dome"
+   },
+   "imagen": "imagenes/hero.webp",
+   "texto": {
+    "es": "El crucero se construyó entre 1765 y 1786. Desde fuera, su cúpula de tejas azules es la imagen de Callosa: se ve desde buena parte del valle.",
+    "va": "El creuer es va construir entre 1765 i 1786. Des de fora, la cúpula de teules blaves és la imatge de Callosa: es veu des de bona part de la vall.",
+    "en": "The transept was built between 1765 and 1786. From outside, its blue-tiled dome is Callosa's landmark, visible from much of the valley."
+   }
+  },
+  {
+   "titulo": {
+    "es": "El órgano barroco",
+    "va": "L'orgue barroc",
+    "en": "The Baroque organ"
+   },
+   "imagen": "imagenes/organo.webp",
+   "texto": {
+    "es": "En el coro se conserva un órgano barroco de 1754. Llegó en 1845 desde un convento de Cocentaina y es una de las joyas del patrimonio musical de Callosa.",
+    "va": "Al cor es conserva un orgue barroc de 1754. Va arribar en 1845 des d'un convent de Cocentaina i és una de les joies del patrimoni musical de Callosa.",
+    "en": "The choir houses a Baroque organ from 1754. It came from a convent in Cocentaina in 1845 and is one of Callosa's musical treasures."
+   }
+  },
+  {
+   "titulo": {
+    "es": "El campanario",
+    "va": "El campanar",
+    "en": "The bell tower"
+   },
+   "imagen": "",
+   "texto": {
+    "es": "En 1807 el inventario parroquial anota en el campanario dos campanas grandes y un reloj. Entre la plata de entonces había una custodia, una cruz con reliquia del Lignum Crucis y tres cálices.",
+    "va": "El 1807 l'inventari parroquial anota al campanar dues campanes grans i un rellotge. Entre la plata d'aleshores hi havia una custòdia, una creu amb relíquia del Lignum Crucis i tres calzes.",
+    "en": "In 1807 the parish inventory lists two large bells and a clock in the tower. The silver of the time included a monstrance, a cross with a relic of the True Cross and three chalices."
+   }
+  },
+  {
+   "titulo": {
+    "es": "Capilla de la Virgen de las Injurias",
+    "va": "Capella de la Mare de Déu de les Injúries",
+    "en": "Chapel of Our Lady of the Injuries"
+   },
+   "imagen": "imagenes/capilla_virgeninjurias.webp",
+   "texto": {
+    "es": "Fuera del templo parroquial, la capilla dedicada a la Virgen de las Injurias es otro de los lugares de culto de la parroquia, con misa a lo largo de la semana.",
+    "va": "Fora del temple parroquial, la capella dedicada a la Mare de Déu de les Injúries és un altre dels llocs de culte de la parròquia, amb missa al llarg de la setmana.",
+    "en": "Outside the parish church, the chapel of Our Lady of the Injuries is another of the parish's places of worship, with Mass during the week."
+   }
+  },
+  {
+   "titulo": {
+    "es": "Capilla del Asilo",
+    "va": "Capella de l'Asil",
+    "en": "Care Home Chapel"
+   },
+   "imagen": "imagenes/capilla_asilo.webp",
+   "texto": {
+    "es": "La capilla del Asilo completa los lugares donde se celebra la misa en Callosa.",
+    "va": "La capella de l'Asil completa els llocs on se celebra la missa a Callosa.",
+    "en": "The Care Home chapel completes the places where Mass is celebrated in Callosa."
+   }
+  }
+ ]
+}

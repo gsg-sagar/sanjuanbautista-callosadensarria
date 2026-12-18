@@ -1,0 +1,147 @@
+{
+ "intenciones": [
+  {
+   "mes": "2026-12",
+   "titulo": {
+    "es": "Por las familias monoparentales",
+    "va": "Per les famílies monoparentals",
+    "en": "For single-parent families"
+   },
+   "texto": {
+    "es": "Para que las familias en las que falta el padre o la madre encuentren apoyo y acompañamiento en la Iglesia."
+   }
+  },
+  {
+   "mes": "2027-01",
+   "titulo": {
+    "es": "Por el descubrimiento de la fuerza de la oración",
+    "va": "Pel descobriment de la força de l'oració",
+    "en": "For discovering the power of prayer"
+   },
+   "texto": {
+    "es": "Para que en la Iglesia descubramos la oración como encuentro con el Señor que transforma el corazón y el mundo."
+   }
+  },
+  {
+   "mes": "2027-02",
+   "titulo": {
+    "es": "Por el cuidado de quienes cuidan",
+    "va": "Per la cura dels qui cuiden",
+    "en": "For the care of caregivers"
+   },
+   "texto": {
+    "es": "Para que quienes cuidan de otros reciban el apoyo que necesitan."
+   }
+  },
+  {
+   "mes": "2027-03",
+   "titulo": {
+    "es": "Por el respeto de la dignidad de la vida humana",
+    "va": "Pel respecte de la dignitat de la vida humana",
+    "en": "For respect for the dignity of human life"
+   },
+   "texto": {
+    "es": "Para que, en una cultura centrada en la productividad, sepamos valorar la dignidad de cada persona."
+   }
+  },
+  {
+   "mes": "2027-04",
+   "titulo": {
+    "es": "Por el arte como don que humaniza",
+    "va": "Per l'art com a do que humanitza",
+    "en": "For art as a gift that humanizes"
+   },
+   "texto": {
+    "es": "Para que el arte se reciba como un don que eleva el espíritu y ayuda a descubrir la belleza de Dios."
+   }
+  },
+  {
+   "mes": "2027-05",
+   "titulo": {
+    "es": "Por las oportunidades laborales para todos",
+    "va": "Per les oportunitats laborals per a tots",
+    "en": "For job opportunities for all"
+   },
+   "texto": {
+    "es": "Para que la técnica abra caminos de trabajo digno y las generaciones colaboren por el bien común."
+   }
+  },
+  {
+   "mes": "2027-06",
+   "titulo": {
+    "es": "Por un buen uso de la inteligencia artificial",
+    "va": "Per un bon ús de la intel·ligència artificial",
+    "en": "For the good use of artificial intelligence"
+   },
+   "texto": {
+    "es": "Para que la inteligencia artificial esté al servicio de la dignidad humana y se use con sabiduría."
+   }
+  },
+  {
+   "mes": "2027-07",
+   "titulo": {
+    "es": "Por los abuelos y ancianos",
+    "va": "Pels avis i els ancians",
+    "en": "For grandparents and the elderly"
+   },
+   "texto": {
+    "es": "Para que la Iglesia valore la fe y la sabiduría de los mayores y aprenda de ellos."
+   }
+  },
+  {
+   "mes": "2027-08",
+   "titulo": {
+    "es": "Por la vocación de los jóvenes",
+    "va": "Per la vocació dels joves",
+    "en": "For the vocation of young people"
+   },
+   "texto": {
+    "es": "Para que los jóvenes que buscan su vocación reconozcan en Jesucristo a un compañero de camino."
+   }
+  },
+  {
+   "mes": "2027-09",
+   "titulo": {
+    "es": "Por una conversión ecológica integral",
+    "va": "Per una conversió ecològica integral",
+    "en": "For an integral ecological conversion"
+   },
+   "texto": {
+    "es": "Para que vivamos una nueva relación con la creación, cuidándola con justicia y gratitud."
+   }
+  },
+  {
+   "mes": "2027-10",
+   "titulo": {
+    "es": "Por las comunidades cristianas",
+    "va": "Per les comunitats cristianes",
+    "en": "For Christian communities"
+   },
+   "texto": {
+    "es": "Para que parroquias y grupos cristianos sean centros misioneros que formen nuevos discípulos."
+   }
+  },
+  {
+   "mes": "2027-11",
+   "titulo": {
+    "es": "Por la integración de los migrantes",
+    "va": "Per la integració dels migrants",
+    "en": "For the integration of migrants"
+   },
+   "texto": {
+    "es": "Para que migrantes y desplazados encuentren comunidades que los acojan con dignidad y solidaridad."
+   }
+  },
+  {
+   "mes": "2027-12",
+   "titulo": {
+    "es": "Por la vocación cristiana de la familia",
+    "va": "Per la vocació cristiana de la família",
+    "en": "For the Christian vocation of the family"
+   },
+   "texto": {
+    "es": "Para que las familias cristianas sean testigos del Evangelio y hogares de fe, esperanza y amor."
+   }
+  }
+ ]
+}

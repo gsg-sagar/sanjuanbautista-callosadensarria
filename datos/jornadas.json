@@ -1,0 +1,214 @@
+{
+ "jornadas": [
+  {
+   "fecha": "2027-01-01",
+   "titulo": {
+    "es": "Jornada por la Paz",
+    "va": "Jornada per la Pau",
+    "en": "World Day of Peace"
+   }
+  },
+  {
+   "fecha": "2027-01-06",
+   "titulo": {
+    "es": "Colecta del Catequista Nativo",
+    "va": "Col·lecta del Catequista Natiu",
+    "en": "Native Catechist collection"
+   }
+  },
+  {
+   "fecha": "2027-01-17",
+   "titulo": {
+    "es": "Jornada de la Infancia Misionera",
+    "va": "Jornada de la Infància Missionera",
+    "en": "Missionary Childhood Day"
+   }
+  },
+  {
+   "fecha": "2027-01-18",
+   "fecha_fin": "2027-01-25",
+   "titulo": {
+    "es": "Octavario por la unidad de los cristianos",
+    "va": "Octavari per la unitat dels cristians",
+    "en": "Week of Prayer for Christian Unity"
+   }
+  },
+  {
+   "fecha": "2027-01-24",
+   "titulo": {
+    "es": "Domingo de la Palabra de Dios",
+    "va": "Diumenge de la Paraula de Déu",
+    "en": "Sunday of the Word of God"
+   }
+  },
+  {
+   "fecha": "2027-02-02",
+   "titulo": {
+    "es": "Jornada de la Vida Consagrada",
+    "va": "Jornada de la Vida Consagrada",
+    "en": "World Day for Consecrated Life"
+   }
+  },
+  {
+   "fecha": "2027-02-11",
+   "titulo": {
+    "es": "Jornada Mundial del Enfermo",
+    "va": "Jornada Mundial del Malalt",
+    "en": "World Day of the Sick"
+   }
+  },
+  {
+   "fecha": "2027-02-14",
+   "titulo": {
+    "es": "Campaña contra el hambre (Manos Unidas)",
+    "va": "Campanya contra la fam (Mans Unides)",
+    "en": "Campaign against hunger (Manos Unidas)"
+   }
+  },
+  {
+   "fecha": "2027-03-07",
+   "titulo": {
+    "es": "Día de Hispanoamérica",
+    "va": "Dia d'Hispanoamèrica",
+    "en": "Latin America Day"
+   }
+  },
+  {
+   "fecha": "2027-03-14",
+   "fecha_fin": "2027-03-19",
+   "titulo": {
+    "es": "Día del Seminario",
+    "va": "Dia del Seminari",
+    "en": "Seminary Day"
+   }
+  },
+  {
+   "fecha": "2027-03-26",
+   "titulo": {
+    "es": "Colecta por los Santos Lugares",
+    "va": "Col·lecta pels Sants Llocs",
+    "en": "Holy Land collection"
+   }
+  },
+  {
+   "fecha": "2027-04-05",
+   "titulo": {
+    "es": "Jornada por la Vida",
+    "va": "Jornada per la Vida",
+    "en": "Day for Life"
+   }
+  },
+  {
+   "fecha": "2027-04-18",
+   "titulo": {
+    "es": "Jornada de Oración por las Vocaciones",
+    "va": "Jornada d'Oració per les Vocacions",
+    "en": "World Day of Prayer for Vocations"
+   }
+  },
+  {
+   "fecha": "2027-05-09",
+   "titulo": {
+    "es": "Jornada de las Comunicaciones Sociales",
+    "va": "Jornada de les Comunicacions Socials",
+    "en": "World Communications Day"
+   }
+  },
+  {
+   "fecha": "2027-05-16",
+   "titulo": {
+    "es": "Día de la Acción Católica y del Apostolado Seglar",
+    "va": "Dia de l'Acció Catòlica i de l'Apostolat Seglar",
+    "en": "Catholic Action and Lay Apostolate Day"
+   }
+  },
+  {
+   "fecha": "2027-05-23",
+   "titulo": {
+    "es": "Jornada Pro Orantibus",
+    "va": "Jornada Pro Orantibus",
+    "en": "Pro Orantibus Day"
+   }
+  },
+  {
+   "fecha": "2027-05-30",
+   "titulo": {
+    "es": "Día de la Caridad",
+    "va": "Dia de la Caritat",
+    "en": "Charity Day"
+   }
+  },
+  {
+   "fecha": "2027-06-29",
+   "titulo": {
+    "es": "Óbolo de San Pedro",
+    "va": "Òbol de Sant Pere",
+    "en": "Peter's Pence"
+   }
+  },
+  {
+   "fecha": "2027-07-04",
+   "titulo": {
+    "es": "Jornada de Responsabilidad en el Tráfico",
+    "va": "Jornada de Responsabilitat en el Trànsit",
+    "en": "Road Responsibility Day"
+   }
+  },
+  {
+   "fecha": "2027-07-25",
+   "titulo": {
+    "es": "Jornada Mundial de los Abuelos y Mayores",
+    "va": "Jornada Mundial dels Avis i Majors",
+    "en": "World Day for Grandparents and the Elderly"
+   }
+  },
+  {
+   "fecha": "2027-09-19",
+   "titulo": {
+    "es": "Jornada Mundial del Turismo",
+    "va": "Jornada Mundial del Turisme",
+    "en": "World Tourism Day"
+   }
+  },
+  {
+   "fecha": "2027-09-26",
+   "titulo": {
+    "es": "Jornada Mundial del Migrante y del Refugiado",
+    "va": "Jornada Mundial del Migrant i del Refugiat",
+    "en": "World Day of Migrants and Refugees"
+   }
+  },
+  {
+   "fecha": "2027-10-24",
+   "titulo": {
+    "es": "Domund",
+    "va": "Domund",
+    "en": "World Mission Sunday"
+   }
+  },
+  {
+   "fecha": "2027-11-07",
+   "titulo": {
+    "es": "Día de la Iglesia Diocesana",
+    "va": "Dia de l'Església Diocesana",
+    "en": "Diocesan Church Day"
+   }
+  },
+  {
+   "fecha": "2027-11-14",
+   "titulo": {
+    "es": "Jornada Mundial de los Pobres",
+    "va": "Jornada Mundial dels Pobres",
+    "en": "World Day of the Poor"
+   }
+  },
+  {
+   "fecha": "2027-12-26",
+   "titulo": {
+    "es": "Jornada de la Sagrada Familia",
+    "va": "Jornada de la Sagrada Família",
+    "en": "Holy Family Day"
+   }
+  }
+ ]
+}

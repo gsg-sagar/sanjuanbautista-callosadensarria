@@ -1,0 +1,47 @@
+{
+ "name": "Parroquia San Juan Bautista · Callosa d'en Sarrià",
+ "short_name": "Parroquia Callosa",
+ "description": "Horarios de misa, avisos, lecturas del día, oficio divino y rosario de la Parroquia San Juan Bautista de Callosa d'en Sarrià.",
+ "lang": "es",
+ "start_url": "./?origen=app",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F1F3F6",
+ "theme_color": "#2F3A63",
+ "icons": [
+  {
+   "src": "imagenes/app/icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "imagenes/app/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "imagenes/app/icono-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Horarios de misa",
+   "url": "horarios.html#habitual"
+  },
+  {
+   "name": "Calendario",
+   "url": "horarios.html#semana"
+  },
+  {
+   "name": "Lecturas de hoy",
+   "url": "oracion.html#lecturas"
+  },
+  {
+   "name": "Rosario",
+   "url": "oracion.html#rosario"
+  }
+ ]
+}

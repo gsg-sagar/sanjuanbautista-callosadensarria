@@ -55,7 +55,7 @@ def expandir(html):
     return html
 
 NAV = [("horarios", "horarios.html", "nav.horarios"), ("avisos", "avisos.html", "nav.avisos"),
-       ("calendario", "calendario.html", "nav.calendario"), ("oracion", "oracion.html", "nav.oracion"), ("pastoral", "pastoral.html", "nav.pastoral"),
+       ("oracion", "oracion.html", "nav.oracion"), ("pastoral", "pastoral.html", "nav.pastoral"),
        ("cofradias", "cofradias.html", "nav.cofradias"), ("historia", "historia.html", "nav.historia"),
        ("galeria", "galeria.html", "nav.galeria"), ("contacto", "contacto.html", "nav.contacto"),
        ("donativos", "donativos.html", "nav.donativos")]
@@ -146,7 +146,7 @@ def main():
     from datetime import date
     hoy = date.today().isoformat()
     urls = "\n".join(
-        f"  <url>\n    <loc>{DOMINIO}/{p}</loc>\n    <lastmod>{hoy}</lastmod>\n    <changefreq>{'weekly' if p in ('', 'avisos.html', 'horarios.html', 'calendario.html', 'oracion.html') else 'monthly'}</changefreq>\n    <priority>{'1.0' if p == '' else '0.7'}</priority>\n  </url>"
+        f"  <url>\n    <loc>{DOMINIO}/{p}</loc>\n    <lastmod>{hoy}</lastmod>\n    <changefreq>{'weekly' if p in ('', 'avisos.html', 'horarios.html', 'oracion.html') else 'monthly'}</changefreq>\n    <priority>{'1.0' if p == '' else '0.7'}</priority>\n  </url>"
         for p in paginas)
     (RAIZ / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n', encoding="utf-8")
     print("✓ sitemap.xml")

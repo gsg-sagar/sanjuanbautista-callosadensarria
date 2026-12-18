@@ -1,0 +1,58 @@
+{
+ "fiestas": [
+  {
+   "titulo": {
+    "es": "Fiestas patronales de la Virgen de las Injurias",
+    "va": "Festes patronals de la Mare de Déu de les Injúries",
+    "en": "Patron saint festivities of Our Lady of the Injuries"
+   },
+   "nota": {
+    "es": "Moros y Cristianos",
+    "va": "Moros i Cristians",
+    "en": "Moors and Christians"
+   },
+   "regla": "domingo",
+   "mes": 10,
+   "n": 2,
+   "dias": 4,
+   "desde": -1
+  },
+  {
+   "titulo": {
+    "es": "Fiestas de San Jaime",
+    "va": "Festes de Sant Jaume",
+    "en": "Saint James festivities"
+   },
+   "nota": {
+    "es": "Danses de Sant Jaume",
+    "va": "Danses de Sant Jaume",
+    "en": "Danses de Sant Jaume"
+   },
+   "regla": "fija",
+   "mes": 7,
+   "dia": 25,
+   "dias": 1
+  },
+  {
+   "titulo": {
+    "es": "San Juan Bautista, titular de la parroquia",
+    "va": "Sant Joan Baptista, titular de la parròquia",
+    "en": "Saint John the Baptist, patron of the parish"
+   },
+   "regla": "fija",
+   "mes": 6,
+   "dia": 24,
+   "dias": 1
+  },
+  {
+   "titulo": {
+    "es": "Semana Santa",
+    "va": "Setmana Santa",
+    "en": "Holy Week"
+   },
+   "regla": "pascua",
+   "desde": -7,
+   "dias": 8
+  }
+ ]
+}

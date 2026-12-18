@@ -33,12 +33,26 @@ precarga: imagenes/min/hero-1100.webp
   </div>
 </section>
 
+<section class="esta-semana" id="esta-semana" hidden aria-labelledby="es-t">
+  <div class="wrap">
+    <div class="proximas-tit">
+      <h2 id="es-t" class="rotulo rotulo--cupula" style="margin:0">[[home.semanaTit]]</h2>
+      <a class="enlace-flecha flecha" href="horarios.html#semana" style="align-self:flex-start">[[home.semanaVer]]</a>
+    </div>
+    <ul class="es-lista" id="es-lista"></ul>
+  </div>
+</section>
+
 <section class="lecturas-hoy" aria-labelledby="lec-t">
   <div class="wrap lecturas-fila">
     <div>
       <h2 id="lec-t" class="rotulo rotulo--cupula" style="margin:0">[[home.lecturas]]</h2>
       <p class="lec-dia" id="lec-dia"></p>
     </div>
+    <figure class="versiculo" id="versiculo" hidden>
+      <blockquote id="versiculo-texto"></blockquote>
+      <figcaption id="versiculo-cita"></figcaption>
+    </figure>
     <div class="lecturas-acc">
       <a class="btn flecha" href="oracion.html#lecturas" data-t="home.lecturasBtn">Leer las lecturas de hoy</a>
     </div>

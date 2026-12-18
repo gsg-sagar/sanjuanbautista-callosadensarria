@@ -1,12 +1,9 @@
 /* ==========================================================================
    Parroquia de San Juan Bautista · Callosa d'en Sarrià
    Sistema visual: papel encalado, tinta, azul de la cúpula, piedra.
-   Tipografías propias (sin Google Fonts): Newsreader + Marcellus.
+   Tipografías propias (sin Google Fonts): EB Garamond (títulos) + Source Serif 4 (texto).
    ========================================================================== */
 
-@font-face{font-family:"Newsreader";src:url("../fonts/newsreader-latin-wght-normal.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Newsreader";src:url("../fonts/newsreader-latin-wght-italic.woff2") format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
-@font-face{font-family:"Marcellus";src:url("../fonts/marcellus-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 
 :root{
   --cal:#F4EFE6;          /* cal / papel */
@@ -21,8 +18,8 @@
   --cupula-claro:#DDE0F2;
   --teja:#9C4A2B;
   --lit:#44703F;          /* color litúrgico (lo cambia el script) */
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --rotulo:"Marcellus","Trajan Pro",Georgia,serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --rotulo:"Source Serif 4",Georgia,serif;
   --ancho:72rem;
   --escala:1;
 }
@@ -203,7 +200,7 @@ main{display:block}
 .aviso-fecha{text-align:left;line-height:1;padding-top:.2rem}
 .aviso-fecha .d{display:block;font-size:2.7rem;font-weight:300;letter-spacing:-.03em}
 .aviso-fecha .m{display:block;margin-top:.45rem;font-family:var(--rotulo);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tinta-2)}
-.aviso h3{font-size:1.5rem;margin-bottom:.35em;font-weight:500;letter-spacing:-.005em}
+.aviso h3,.aviso h2.aviso-tit{font-size:1.5rem;margin-bottom:.35em;font-weight:500;letter-spacing:-.005em}
 .aviso p:last-child{margin-bottom:0}
 .aviso img{margin-top:1rem;max-height:22rem;width:auto;border:1px solid var(--linea)}
 .aviso--destacado{background:var(--papel);border:1px solid var(--linea);border-left:5px solid var(--lit);padding:1.6rem 1.6rem 1.6rem 1.4rem;margin-bottom:1.2rem}
@@ -585,3 +582,196 @@ body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opa
  .ora-nav,.horas-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0}
  .ora-nav a,.horas-tabs button{text-align:center;padding:.65rem .4rem}
 }
+
+/* intención del Papa */
+.ora-intencion{grid-column:1 / -1;padding-top:1.4rem;border-top:1px solid var(--linea)}
+.ora-intencion h2.rotulo{margin:0 0 .4rem}
+.ora-intencion h3{margin:.1rem 0 .3rem;font-size:1.25rem}
+.ora-intencion p{margin:.2rem 0;max-width:62ch}
+/* versículo en portada */
+.lecturas-fila .versiculo{flex:1 1 22rem;margin:0;max-width:40rem}
+.versiculo blockquote{margin:0;font-style:italic;font-size:1.08rem;line-height:1.55}
+.versiculo figcaption{margin-top:.3rem;font-size:.85rem;letter-spacing:.06em;color:var(--tinta-2)}
+/* recorrido */
+.rec-pasos{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:1.4rem 0 1.2rem}
+.rec-pasos button{width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--linea);background:transparent;font:inherit;cursor:pointer;color:var(--tinta-2)}
+.rec-pasos button[aria-current="step"]{background:var(--cupula,#2F3A63);border-color:var(--cupula,#2F3A63);color:#fff}
+.rec-ficha{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2rem;align-items:start;min-height:20rem}
+.rec-foto{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--linea)}
+.rec-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.rec-foto--vacia{display:flex;align-items:center;justify-content:center;font-size:4rem;color:var(--tinta-2);opacity:.5;font-family:var(--titulo,inherit)}
+.rec-texto h3{font-size:1.6rem;margin:.4rem 0 .6rem}
+.rec-texto .rotulo{display:none}
+.rec-texto p{line-height:1.7;max-width:46ch}
+.rec-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1.4rem 0 .6rem}
+.rec-cuenta{color:var(--tinta-2);font-size:.9rem}
+@media (max-width:760px){.rec-ficha{grid-template-columns:1fr;gap:1rem}.rec-nav .btn{padding:.6rem .9rem}}
+@media print{.rec-pasos,.rec-nav{display:none}}
+/* bizum */
+.bizum-caja{margin-top:1rem;opacity:.85}
+.bizum-prox{font-size:1.05rem;margin-top:.3rem}
+.etiqueta-prox{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;padding:.35rem .7rem}
+
+/* PWA: instalar y modo blanco y negro */
+.pie-app{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;margin:0 0 2.2rem;padding:1.1rem 1.3rem;border:1px solid rgba(255,255,255,.25)}
+.pie-app p{margin:.25rem 0 0;max-width:44rem}
+.pie-ios{font-style:italic;opacity:.85}
+.btn-bn{display:inline-flex;align-items:center;justify-content:center;width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;cursor:pointer;margin-right:.4rem;opacity:.85}
+.btn-bn svg{width:1.15rem;height:1.15rem}
+.btn-bn[aria-pressed="true"]{opacity:1;background:#fff;color:#000}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.legal{overflow-wrap:anywhere}
+/* ---------- calendario mejorado ---------- */
+.punto{display:inline-block;width:.62rem;height:.62rem;border-radius:50%;margin-right:.45rem;vertical-align:.05em;border:1px solid rgba(0,0,0,.18)}
+.c-morado{background:#6b3f8f}.c-blanco{background:#fff}.c-rojo{background:#b3261e}.c-verde{background:#3f7a3a}.c-rosa{background:#d58aa8}.c-negro{background:#111}
+.cal-filtros{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:0 0 1.6rem}
+.cal-filtros .rotulo{margin-right:.4rem}
+.chip{font:inherit;font-size:.85rem;padding:.38rem .85rem;border-radius:999px;border:1px solid var(--linea);background:transparent;color:var(--tinta-2);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--cupula,#2F3A63);border-color:var(--cupula,#2F3A63);color:#fff}
+.cal.sin-misa .k-misa,.cal.sin-grupo .k-grupo,.cal.sin-evento .k-evento,.cal.sin-liturgia .k-liturgia{display:none!important}
+.dia-cuerpo{min-width:0}
+.dia-et{margin:0 0 .35rem;font-style:italic;color:var(--tinta)}
+.dia-et.k-evento{font-style:normal;font-weight:600}
+.tag{display:inline-block;font-style:normal;font-weight:500;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:.08rem .4rem;border:1px solid var(--piedra);color:var(--tinta-2);margin-right:.25rem;vertical-align:.1em}
+.mes-cab{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0 0 1rem}
+.mes-cab h3{margin:0;font-size:1.5rem;font-weight:500}
+.mes-cab .btn{min-width:3rem}
+.mes-cab .btn:disabled{opacity:.35;cursor:default}
+.mes-rejilla{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:1.6rem}
+.mes-sem{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-2);text-align:center;padding:.3rem 0}
+.mes-dia{display:flex;flex-direction:column;align-items:stretch;gap:.2rem;min-height:6.4rem;padding:.4rem .45rem;border:1px solid var(--linea);background:var(--papel,#fff);font:inherit;text-align:left;cursor:pointer;color:var(--tinta);overflow:hidden}
+.mes-dia:hover{border-color:var(--piedra)}
+.mes-dia.pasado{opacity:.55}
+.mes-dia.hoy{border-color:var(--cupula,#2F3A63);box-shadow:inset 0 0 0 1px var(--cupula,#2F3A63)}
+.mes-dia.sel{background:var(--cupula-claro,#e3e7ee)}
+.mes-n{font-weight:600;font-size:.95rem;display:flex;align-items:center}
+.mes-et{font-size:.74rem;line-height:1.2;color:var(--tinta);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mes-et.k-evento{font-weight:600}
+.mes-et.esp{color:#8a2b2b}
+.mes-pie{margin-top:auto;display:flex;align-items:center;gap:.3rem;font-size:.7rem;color:var(--tinta-2)}
+.pto{display:inline-block;width:.42rem;height:.42rem;border-radius:50%}
+.pto.k-grupo{background:var(--piedra)}.pto.k-evento{background:var(--cupula,#2F3A63)}
+.mes-detalle{border-top:3px double var(--tinta)}
+.ano-lit{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:1.4rem 2.4rem}
+.ano-mes h3{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 .3rem;font-weight:600;color:var(--tinta-2)}
+.ano-mes .fechas-lit li{padding:.38rem 0;font-size:.95rem}
+.ano-mes .fechas-lit .f{white-space:nowrap}
+.esta-semana{padding:1.6rem 0;border-bottom:1px solid var(--linea)}
+.es-lista{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.35rem}
+.es-lista li{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:1rem;padding:.35rem 0;border-top:1px solid var(--linea)}
+.es-dia{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2);padding-top:.15rem}
+.es-t small{color:var(--tinta-2);margin-left:.35rem}
+@media (max-width:40rem){
+ .mes-rejilla{gap:2px}
+ .mes-dia{min-height:3.4rem;padding:.3rem;align-items:center}
+ .mes-et{display:none}
+ .mes-n{flex-direction:column;gap:.15rem;font-size:.9rem}
+ .mes-n .punto{margin:0}
+ .mes-pie .k-misa{display:none}
+ .mes-pie{justify-content:center;min-height:.5rem}
+ .es-lista li{grid-template-columns:1fr;gap:.1rem}
+}
+@media print{.cal-filtros,.mes-cab .btn,#mes-detalle{display:none}.mes-dia{min-height:5rem}}
+
+/* Modo oscuro (negro de verdad), solo en la app instalada */
+html[data-bn][data-bn][data-bn]{--cal:#000;--cal-2:#0b0b0b;--papel:#111;--tinta:#f2f2f2;--tinta-2:#b5b5b5;--piedra:#555;--linea:#2c2c2c;--cupula:#a9b7ee;--cupula-2:#cdd5f7;--cupula-claro:#1b2136;color-scheme:dark}
+html[data-bn][data-bn][data-bn] body{background:#000;color:#f2f2f2}
+html[data-bn][data-bn][data-bn] .utilidades,html[data-bn][data-bn][data-bn] .seccion--tinta,html[data-bn][data-bn][data-bn] .btn--solido,html[data-bn][data-bn][data-bn] .chip[aria-pressed="true"],html[data-bn][data-bn][data-bn] .rec-pasos button[aria-current="step"],html[data-bn][data-bn][data-bn] .orc-hoy{background:#1b2340;color:#fff;border-color:#1b2340}
+html[data-bn][data-bn][data-bn] .btn--solido:hover{background:#2a3560}
+html[data-bn][data-bn][data-bn] .seccion--tinta h2,html[data-bn][data-bn][data-bn] .seccion--tinta h3,html[data-bn][data-bn][data-bn] .seccion--tinta a{color:#fff}
+html[data-bn][data-bn][data-bn] .btn--claro{border-color:#fff;color:#fff}
+html[data-bn][data-bn][data-bn] .pie{background:#0a0a0a;color:#d8d8d8;border-top:1px solid #222}
+html[data-bn][data-bn][data-bn] .pie a{color:#d8d8d8}
+html[data-bn][data-bn][data-bn] .mes-dia{background:#0d0d0d}
+html[data-bn][data-bn][data-bn] .mes-dia.sel{background:#1b2136}
+html[data-bn][data-bn][data-bn] .sello,html[data-bn][data-bn][data-bn] .campo input,html[data-bn][data-bn][data-bn] .campo select,html[data-bn][data-bn][data-bn] .campo textarea{background:#111;color:#f2f2f2}
+html[data-bn][data-bn][data-bn] .rubrica,html[data-bn][data-bn][data-bn] .hora-texto .rubrica,html[data-bn][data-bn][data-bn] .mes-et.esp{color:#ff8a80}
+html[data-bn][data-bn][data-bn] .c-blanco{border-color:#888}
+html[data-bn][data-bn][data-bn] .btn-bn[aria-pressed="true"]{background:#fff;color:#000}
+html[data-bn][data-bn][data-bn] img{opacity:.92}
+html[data-bn][data-bn][data-bn] .utilidades .rotulo,html[data-bn][data-bn][data-bn] .idiomas button{color:#e4e7f7}
+html[data-bn][data-bn][data-bn] .red{color:#fff;border-color:rgba(255,255,255,.4)}
+html[data-bn][data-bn][data-bn] .seccion--tinta .lead,html[data-bn][data-bn][data-bn] .seccion--tinta .rotulo,html[data-bn][data-bn][data-bn] .seccion--tinta p{color:#d3d9f4}
+/* ===== Tipografía y cabecera definitivas (antes en fuentes-prueba.css): títulos EB Garamond, texto Source Serif 4, fondo gris azulado, franja azul. «html:root» mantiene la misma prioridad que tenían las reglas de prueba ===== */
+/* Tipografías alternativas (prueba). Se activan con ?fuente=b|c|d */
+@font-face{font-family:"EB Garamond";src:url("../fonts/eb-garamond-latin-wght-normal.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url("../fonts/eb-garamond-latin-wght-italic.woff2") format("woff2");font-weight:400 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("../fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("../fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+/* Texto de lectura más firme en la opción B */
+/* Cabecera más compacta */
+.cabecera{padding:.8rem 0 .75rem}
+.cabecera svg{width:1.9rem;margin:0 auto .25rem}
+.cabecera .nombre{font-size:clamp(1.55rem,3.4vw,2.3rem)}
+.cabecera .cab-lugar{margin-top:.3rem}
+/* Fondos alternativos (prueba): ?fondo=a|b|c|d */
+html:root{--cal:#F1F3F6;--cal-2:#E3E7EE;--papel:#FAFBFD;--linea:#D0D6E0;--piedra:#A7B0C0;--tinta:#14171F;--tinta-2:#3E4554}
+/* === Legibilidad B: texto firme, jerarquía conservada === */
+/* Cabecera: logo a la izquierda, nombre y lugar centrados a su lado */
+.cabecera a{display:inline-grid;grid-template-columns:auto auto;column-gap:clamp(.8rem,2vw,1.4rem);align-items:center}
+.cabecera svg{grid-row:1 / 3;grid-column:1;width:clamp(2.4rem,4.6vw,3.3rem);margin:0}
+.cabecera .nombre{grid-column:2;grid-row:1;align-self:end;text-align:center}
+.cabecera .cab-lugar{grid-column:2;grid-row:2;align-self:start;text-align:center;margin-top:.25rem}
+@media (max-width:40rem){.cabecera svg{width:2.2rem}.cabecera .nombre{font-size:1.45rem}}
+/* Cabecera con más aire */
+.cabecera{padding:clamp(1.4rem,3vw,2.1rem) 0 clamp(1.3rem,2.6vw,1.9rem)}
+.cabecera a{column-gap:clamp(1.1rem,2.6vw,1.9rem)}
+.cabecera svg{width:clamp(2.6rem,5vw,3.6rem)}
+.cabecera .nombre{font-size:clamp(1.7rem,3.7vw,2.55rem);line-height:1.15}
+.cabecera .cab-lugar{margin-top:.6rem;letter-spacing:.2em}
+.navbar a{padding-top:1.05rem;padding-bottom:1.05rem}
+.utilidades .wrap{min-height:3rem}
+@media (max-width:40rem){.cabecera{padding:1.1rem 0 1rem}.cabecera .nombre{font-size:1.5rem}.cabecera svg{width:2.4rem}.navbar a{padding-top:.85rem;padding-bottom:.85rem}}
+/* === Divisiones de la cabecera (prueba): ?cab=a|b|c|d === */
+/* B: limpia, una sola línea fina bajo el menú */
+/* C: franja azul arriba, sin banda ni dobles líneas */
+html:root .banda{display:none}
+html:root .utilidades{background:var(--cupula);color:#fff;border-bottom:0}
+html:root .utilidades .rotulo,html:root .idiomas button,html:root .letra button{color:#E4E7F7}
+html:root .idiomas button[aria-pressed="true"]{color:#fff;border-bottom-color:#fff}
+html:root .letra{border-left-color:rgba(255,255,255,.3)}
+html:root .red{color:#fff;border-color:rgba(255,255,255,.4)}
+html:root .red:hover,html:root .red:focus-visible{background:#fff;color:var(--cupula);border-color:#fff}
+html:root .navbar{border-top:0;border-bottom:1px solid var(--linea)}
+/* D: menú como banda de color suave, sin líneas */
+/* === E: títulos en EB Garamond, texto y rótulos en Source Serif 4 (nítida en pantalla) === */
+html:root{--serif:"Source Serif 4",Georgia,serif;--rotulo:"Source Serif 4",Georgia,serif;--titulo:"EB Garamond",Georgia,serif}
+html:root body{font-size:1.05rem;font-weight:420;line-height:1.65}
+html:root h1,html:root h2,html:root .cabecera .nombre,html:root .titular-pagina,html:root .portada h1,html:root .prosa .capital::first-letter{font-family:var(--titulo);font-weight:500}
+html:root .portada h1 em{font-family:var(--titulo);font-weight:500}
+html:root h3,html:root .altares dt,html:root .sacerdote b{font-weight:600}
+html:root .rotulo,html:root .navbar a,html:root .btn,html:root .enlace-flecha,html:root .idiomas button,html:root .sub-h,html:root .ficha h2,html:root .categoria > h2,html:root .cronologia h2{font-weight:600;letter-spacing:.11em;font-size:.74rem}
+html:root .navbar a{font-size:.78rem}
+html:root .prox-hora,html:root .aviso-fecha .d,html:root .visita-anio b,html:root .cronologia b{font-weight:500}
+html:root{--tinta-2:#363330}
+html:root:root{--tinta-2:#2D3340;--tinta:#10131B}
+/* === Cabecera más compacta, proporciones equilibradas === */
+.cabecera{padding:clamp(.85rem,1.8vw,1.2rem) 0 clamp(.8rem,1.6vw,1.1rem)}
+.cabecera a{column-gap:clamp(.8rem,1.8vw,1.2rem)}
+.cabecera img.escudo{height:clamp(3rem,5vw,3.7rem);margin:0}
+.cabecera .nombre{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.1}
+.cabecera .cab-lugar{margin-top:.35rem;letter-spacing:.16em;font-size:.72rem}
+.navbar a{padding-top:.8rem;padding-bottom:.8rem}
+@media (max-width:40rem){.cabecera{padding:.8rem 0 .7rem}.cabecera img.escudo{height:2.7rem}.cabecera .nombre{font-size:1.3rem}.navbar a{padding-top:.75rem;padding-bottom:.75rem}}
+@media print{html:root:root{--cal:#fff;--cal-2:#fff;--papel:#fff}}
+.lugar-foto--vacia{display:grid;place-items:center;background:var(--cal-2)}
+.lugar-foto--vacia img{width:42%!important;height:auto!important;object-fit:contain!important;opacity:.85}
+/* accesibilidad: contraste de días pasados sin transparencia */
+.mes-dia.pasado{opacity:1;background:var(--cal-2)}
+.mes-dia.pasado .mes-n,.mes-dia.pasado .mes-et{color:var(--tinta-2)}
+.mes-pie{color:var(--tinta-2)}
+.dia li.pasado{opacity:.72}
+:focus-visible{outline:3px solid var(--cupula);outline-offset:2px}
+html[data-bn][data-bn][data-bn] .mes-dia.pasado{background:#080808}
+html[data-bn][data-bn][data-bn][data-lit="morado"]{--lit:#c0a6ec}
+html[data-bn][data-bn][data-bn][data-lit="blanco"]{--lit:#e2c56f}
+html[data-bn][data-bn][data-bn][data-lit="verde"]{--lit:#93c98b}
+html[data-bn][data-bn][data-bn][data-lit="rojo"]{--lit:#f09a9a}
+
+/* Horarios y calendario en una página */
+body[data-panel="habitual"] .cal-filtros,body[data-panel="ano"] .cal-filtros{display:none}
+.ora-panel > h2{margin:0 0 1rem}
+.mes-cab h2{margin:0;font-size:1.5rem;font-weight:500}
+#habitual .herramienta-pagina{float:right;margin:0 0 1rem 1rem}
+@media (max-width:40rem){#habitual .herramienta-pagina{float:none;margin:0 0 1rem}}
+@media print{body[data-pagina="horarios"] .ora-panel:not(#habitual){display:none!important}body[data-pagina="horarios"] #habitual{display:block!important}}

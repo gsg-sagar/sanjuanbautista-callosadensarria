@@ -8,9 +8,9 @@ const limpia = o => o ? Object.fromEntries(Object.entries(o).filter(([k,v]) => !
 let n = 0, tot = 0, falt = [];
 for (let d = new Date(desde); d <= hasta; d = new Date(d.getTime() + 864e5)){
   const b = new Breviarium(new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12));
-  const [L, V, C] = await Promise.all([b.getLaudes().catch(()=>null), b.getVesperae().catch(()=>null), b.getCompletorium().catch(()=>null)]);
+  const [L, V, C, I] = await Promise.all([b.getLaudes().catch(()=>null), b.getVesperae().catch(()=>null), b.getCompletorium().catch(()=>null), b.getLiturgyInformation().catch(()=>null)]);
   const pick = a => Array.isArray(a) ? a[0] : a;
-  const obj = { fecha: d.toISOString().slice(0,10), laudes: limpia(pick(L)), visperas: limpia(pick(V)), completas: limpia(pick(C)) };
+  const obj = { fecha: d.toISOString().slice(0,10), info: I ? { celebracion: I.celebration, rango: I.rank, color: I.color } : null, laudes: limpia(pick(L)), visperas: limpia(pick(V)), completas: limpia(pick(C)) };
   if (!obj.laudes || !obj.visperas || !obj.completas) falt.push(obj.fecha + ':' + ['laudes','visperas','completas'].filter(k=>!obj[k]).join('/'));
   const mes = obj.fecha.slice(0, 7), ruta = `${out}/${mes}.json`;
   const M = fs.existsSync(ruta) ? JSON.parse(fs.readFileSync(ruta, 'utf8')) : {};

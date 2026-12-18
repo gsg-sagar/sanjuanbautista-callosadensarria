@@ -545,3 +545,43 @@ body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opa
 .hora-texto .preces{padding-left:1.1rem;margin:.4rem 0}
 .hora-texto .preces li{margin:.45rem 0}
 .hora-texto .preces li p{margin:0}
+
+/* Oración: santo, palabra, rosario */
+.ora-hoy{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem 3rem;margin:0 0 2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--linea)}
+.ora-hoy h2.rotulo{margin:0 0 .6rem}
+.ora-hoy h3{margin:.2rem 0 .5rem;font-size:1.35rem}
+.ora-celebra{font-style:italic;margin:0 0 .4rem}
+.ora-palabra blockquote{margin:0;padding:0 0 0 1rem;border-left:3px solid var(--cupula,#2F3A63);font-size:1.1rem;line-height:1.65}
+.ora-palabra blockquote p{margin:.3rem 0}
+.palabra-cita{margin:.5rem 0 0;font-weight:600}
+@media (max-width:760px){.ora-hoy{grid-template-columns:1fr}}
+.rosario{margin:3rem 0 0;padding-top:2rem;border-top:1px solid var(--linea)}
+.rosario h2{margin:0 0 .6rem}
+.ros-hoy{font-style:italic;margin:.2rem 0 .8rem}
+.ros-misterios{list-style:none;padding:0;margin:0 0 1rem;counter-reset:m}
+.ros-misterios li{padding:.7rem 0;border-top:1px solid var(--linea);display:grid;gap:.15rem}
+.ros-ord{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-2)}
+.ros-meta{font-size:.9rem;color:var(--tinta-2)}
+.ros-pasos{max-width:68ch;line-height:1.65;padding-left:1.2rem;margin:0 0 1rem}
+.rosario h3.rotulo{margin:1.6rem 0 .3rem}
+.letanias{list-style:none;padding:0;margin:0;line-height:1.6}
+.letanias li{margin:.12rem 0}
+.rosario .rubrica,.ora-palabra .rubrica{color:#9b2f2f;font-weight:600}
+
+/* Oración: pestañas */
+.ora-nav{display:flex;flex-wrap:wrap;gap:.3rem;margin:0 0 2rem;border-bottom:1px solid var(--linea);scroll-margin-top:5rem}
+.ora-nav a{padding:.75rem 1.1rem;text-decoration:none;color:var(--tinta-2);letter-spacing:.08em;text-transform:uppercase;font-size:.86rem;border-bottom:2px solid transparent;margin-bottom:-1px}
+.ora-nav a:hover{color:var(--tinta)}
+.ora-nav a[aria-current="page"]{color:var(--tinta);border-bottom-color:var(--cupula,#2F3A63);font-weight:600}
+.ora-panel{margin:0;padding:0;border:0}
+.ora-panel[hidden]{display:none}
+.oficio.ora-panel,.rosario.ora-panel{margin-top:0;padding-top:0;border-top:0}
+.oraciones h3.rotulo{margin:1.6rem 0 .3rem}
+.orc-hoy{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;background:var(--cupula,#2F3A63);color:#fff;padding:.12rem .45rem;margin-left:.5rem;border-radius:2px;vertical-align:middle;font-weight:500}
+.oraciones .rubrica{color:#9b2f2f;font-weight:600}
+@media (max-width:560px){.ora-nav{gap:0}.ora-nav a{padding:.6rem .7rem;font-size:.78rem;letter-spacing:.04em}}
+@media print{.ora-nav{display:none}.ora-panel[hidden]{display:block}}
+@media (max-width:560px){
+ .ora-nav,.horas-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0}
+ .ora-nav a,.horas-tabs button{text-align:center;padding:.65rem .4rem}
+}

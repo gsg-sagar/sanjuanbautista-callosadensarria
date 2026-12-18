@@ -85,13 +85,34 @@
 </section>
 <section class="seccion" style="padding-top:2rem">
   <div class="wrap">
-    <section class="lecturas-pag" id="lecturas">
+    <section class="ora-hoy" id="hoy" aria-label="Hoy">
+      <div class="ora-santo" id="ora-santo" hidden>
+        <h2 class="rotulo rotulo--cupula" data-t="ora.santo">Santo del día</h2>
+        <p class="ora-celebra" id="ora-celebra" hidden></p>
+        <h3 id="santo-nombre"></h3>
+        <p id="santo-resena"></p>
+        <p class="lec-fuente"><a id="santo-enlace" href="#" target="_blank" rel="noopener" data-t="ora.leerMas">Leer su vida</a> · <span id="santo-otros"></span> <span data-t="ora.santoFuente">Reseña: Evangelizo (martirologio).</span></p>
+      </div>
+      <div class="ora-palabra" id="ora-palabra" hidden>
+        <h2 class="rotulo rotulo--cupula" data-t="ora.palabra">Palabra para hoy</h2>
+        <blockquote id="palabra-texto"></blockquote>
+        <p class="palabra-cita" id="palabra-cita"></p>
+        <p class="lec-fuente" data-t="ora.palabraFuente">Lectura breve de Laudes de hoy.</p>
+      </div>
+    </section>
+    <nav class="ora-nav" aria-label="Secciones de oración">
+      <a href="#lecturas" data-panel="lecturas" data-t="ora.tab.lecturas">Lecturas de hoy</a>
+      <a href="#oficio" data-panel="oficio" data-t="ora.tab.oficio">Oficio divino</a>
+      <a href="#rosario" data-panel="rosario" data-t="ora.tab.rosario">Rosario</a>
+      <a href="#oraciones" data-panel="oraciones" data-t="ora.tab.oraciones">Oraciones</a>
+    </nav>
+    <section class="lecturas-pag ora-panel" id="lecturas">
       <h2 data-t="ora.lecturas">Lecturas de la misa de hoy</h2>
       <p class="lec-dia" id="lec-dia"></p>
       <div id="lec-cuerpo" class="lec-cuerpo" hidden></div>
       <p class="oficio-enlaces"><a class="enlace-flecha flecha" id="lec-enlace" href="https://www.vaticannews.va/es/evangelio-de-hoy.html" target="_blank" rel="noopener" data-t="ora.vn">Ver también en Vatican News</a></p>
     </section>
-    <section class="oficio" id="oficio">
+    <section class="oficio ora-panel" id="oficio">
       <h2 data-t="hor.oficio.titulo">Oficio divino · Liturgia de las Horas</h2>
       <p class="navi-lead" data-t="hor.oficio.lead">Además de la misa, la Iglesia reza cada día la Liturgia de las Horas: salmos, himnos y lecturas que santifican la jornada. Las dos horas principales son Laudes, al empezar el día, y Vísperas, al caer la tarde.</p>
       <p class="oficio-horas" data-t="hor.oficio.horas_h"><b>Laudes</b> (mañana) · <b>Hora intermedia</b> (Tercia, Sexta, Nona) · <b>Vísperas</b> (tarde) · <b>Completas</b> (noche) · <b>Oficio de lectura</b></p>
@@ -109,6 +130,28 @@
       <h3 class="rotulo" data-t="hor.oficio.rezar">Para rezarlas en casa</h3>
       <p class="oficio-enlaces"><a class="btn flecha" href="https://www.eltestigofiel.org/index.php?idu=lt_liturgia" target="_blank" rel="noopener" data-t="hh.otras">Oficio de lectura, Tercia, Sexta y Nona (El Testigo Fiel)</a> <a class="enlace-flecha flecha" href="https://www.usccb.org/es/prayer-and-worship/liturgy-of-the-hours" target="_blank" rel="noopener" data-t="hor.oficio.enl1">Qué es la Liturgia de las Horas (USCCB)</a> <a class="enlace-flecha flecha" href="https://www.aciprensa.com/recurso/476/laudes-y-visperas" target="_blank" rel="noopener" data-t="hor.oficio.enl2">Laudes y Vísperas (ACI Prensa)</a></p>
       <p class="lec-fuente" data-t="hor.oficio.nota">Laudes, Vísperas y Completas se muestran aquí en castellano. Para el resto de horas te enlazamos a El Testigo Fiel.</p>
+    </section>
+    <section class="rosario ora-panel" id="rosario">
+      <h2 data-t="ros.titulo">Santo Rosario</h2>
+      <p class="navi-lead" data-t="ros.lead">Cinco misterios de la vida de Jesús y de María, meditados con la oración vocal. Cada día de la semana tiene los suyos.</p>
+      <div class="horas-tabs" role="tablist" id="ros-tabs">
+        <button type="button" role="tab" data-serie="gozosos" data-t="ros.gozosos">Misterios gozosos</button>
+        <button type="button" role="tab" data-serie="luminosos" data-t="ros.luminosos">Misterios luminosos</button>
+        <button type="button" role="tab" data-serie="dolorosos" data-t="ros.dolorosos">Misterios dolorosos</button>
+        <button type="button" role="tab" data-serie="gloriosos" data-t="ros.gloriosos">Misterios gloriosos</button>
+      </div>
+      <p class="ros-hoy" id="ros-hoy"></p>
+      <ol class="ros-misterios" id="ros-misterios"></ol>
+      <p class="lec-fuente" data-t="ros.nota">Los domingos de Adviento y Navidad se suelen rezar los misterios gozosos, y los de Cuaresma, los dolorosos.</p>
+      <details class="lec-item"><summary data-t="ros.como">Cómo se reza</summary><ol class="ros-pasos" data-t="ros.pasos_h"><li>Por la señal y acto de contrición.</li><li>Credo, un Padre nuestro, tres Avemarías (por la fe, la esperanza y la caridad) y un Gloria (opcional).</li><li>En cada misterio: se anuncia y se medita un momento; un Padre nuestro, diez Avemarías y un Gloria. Se añade «Oh Jesús mío» y «María, Madre de gracia».</li><li>Al terminar los cinco: Salve, letanías lauretanas y oración final.</li><li>Por las intenciones del Papa: un Padre nuestro, un Avemaría y un Gloria.</li></ol></details>
+      <div id="ros-oraciones"></div>
+      <p class="lec-fuente" id="ros-solo-es"></p>
+    </section>
+    <section class="oraciones ora-panel" id="oraciones">
+      <h2 data-t="orc.titulo">Oraciones</h2>
+      <p class="navi-lead" data-t="orc.lead">Las oraciones de siempre, para rezar solo, en familia o en comunidad.</p>
+      <div id="orc-lista"></div>
+      <p class="lec-fuente" id="orc-solo-es"></p>
     </section>
   </div>
 </section>

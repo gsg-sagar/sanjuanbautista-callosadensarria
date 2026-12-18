@@ -1398,5 +1398,160 @@
   "es": "Oficio de lectura, Tercia, Sexta y Nona (El Testigo Fiel)",
   "va": "Ofici de lectura, Tèrcia, Sexta i Nona (El Testigo Fiel)",
   "en": "Office of Readings and Daytime prayer (El Testigo Fiel)"
+ },
+ "ora.hoy": {
+  "es": "Hoy",
+  "va": "Avui",
+  "en": "Today"
+ },
+ "ora.celebramos": {
+  "es": "Hoy celebramos",
+  "va": "Avui celebrem",
+  "en": "Today we celebrate"
+ },
+ "ora.santo": {
+  "es": "Santo del día",
+  "va": "Sant del dia",
+  "en": "Saint of the day"
+ },
+ "ora.otros": {
+  "es": "También hoy:",
+  "va": "També avui:",
+  "en": "Also today:"
+ },
+ "ora.leerMas": {
+  "es": "Leer su vida",
+  "va": "Llegir la seua vida",
+  "en": "Read more"
+ },
+ "ora.santoFuente": {
+  "es": "Reseña: Evangelizo (martirologio).",
+  "va": "Ressenya: Evangelizo (martirologi).",
+  "en": "Note: Evangelizo (martyrology)."
+ },
+ "ora.palabra": {
+  "es": "Palabra para hoy",
+  "va": "Paraula per a avui",
+  "en": "Word for today"
+ },
+ "ora.palabraFuente": {
+  "es": "Lectura breve de Laudes de hoy.",
+  "va": "Lectura breu de Laudes d'avui.",
+  "en": "Short reading from today's Lauds."
+ },
+ "ros.titulo": {
+  "es": "Santo Rosario",
+  "va": "Sant Rosari",
+  "en": "Holy Rosary"
+ },
+ "ros.lead": {
+  "es": "Cinco misterios de la vida de Jesús y de María, meditados con la oración vocal. Cada día de la semana tiene los suyos.",
+  "va": "Cinc misteris de la vida de Jesús i de Maria, meditats amb l'oració vocal. Cada dia de la setmana té els seus.",
+  "en": "Five mysteries from the life of Jesus and Mary, meditated with vocal prayer. Each weekday has its own."
+ },
+ "ros.hoyToca": {
+  "es": "Hoy se rezan los",
+  "va": "Avui es resen els",
+  "en": "Today we pray the"
+ },
+ "ros.misterio": {
+  "es": "misterio",
+  "va": "misteri",
+  "en": "mystery"
+ },
+ "ros.fruto": {
+  "es": "Fruto",
+  "va": "Fruit",
+  "en": "Fruit"
+ },
+ "ros.como": {
+  "es": "Cómo se reza",
+  "va": "Com es resa",
+  "en": "How to pray it"
+ },
+ "ros.oraciones": {
+  "es": "Oraciones",
+  "va": "Oracions",
+  "en": "Prayers"
+ },
+ "ros.letanias": {
+  "es": "Letanías lauretanas",
+  "va": "Lletanies lauretanes",
+  "en": "Litany of Loreto"
+ },
+ "ros.nota": {
+  "es": "Los domingos de Adviento y Navidad se suelen rezar los misterios gozosos, y los de Cuaresma, los dolorosos.",
+  "va": "Els diumenges d'Advent i Nadal se solen resar els misteris de goig, i els de Quaresma, els de dolor.",
+  "en": "On Sundays of Advent and Christmas the joyful mysteries are usually prayed, and in Lent the sorrowful ones."
+ },
+ "ros.pasos_h": {
+  "es": "<li>Por la señal y acto de contrición.</li><li>Credo, un Padre nuestro, tres Avemarías (por la fe, la esperanza y la caridad) y un Gloria (opcional).</li><li>En cada misterio: se anuncia y se medita un momento; un Padre nuestro, diez Avemarías y un Gloria. Se añade «Oh Jesús mío» y «María, Madre de gracia».</li><li>Al terminar los cinco: Salve, letanías lauretanas y oración final.</li><li>Por las intenciones del Papa: un Padre nuestro, un Avemaría y un Gloria.</li>",
+  "va": "<li>Pel senyal i acte de contrició.</li><li>Credo, un Parenostre, tres Avemaries (per la fe, l'esperança i la caritat) i un Glòria (opcional).</li><li>En cada misteri: s'anuncia i es medita un moment; un Parenostre, deu Avemaries i un Glòria. S'afig «Oh Jesús meu» i «Maria, Mare de gràcia».</li><li>En acabar els cinc: Salve, lletanies lauretanes i oració final.</li><li>Per les intencions del Papa: un Parenostre, un Avemaria i un Glòria.</li>",
+  "en": "<li>Sign of the cross and act of contrition.</li><li>Creed, one Our Father, three Hail Marys (for faith, hope and charity) and a Glory Be (optional).</li><li>For each mystery: announce it and pause to meditate; one Our Father, ten Hail Marys and a Glory Be, followed by the Fatima prayer.</li><li>After the five: Hail Holy Queen, Litany of Loreto and closing prayer.</li><li>For the Pope's intentions: one Our Father, one Hail Mary and one Glory Be.</li>"
+ },
+ "ros.soloEs": {
+  "es": "",
+  "va": "Oracions en castellà.",
+  "en": "Prayers in Spanish."
+ },
+ "ros.gozosos": {
+  "es": "Misterios gozosos",
+  "va": "Misteris de goig",
+  "en": "Joyful mysteries"
+ },
+ "ros.luminosos": {
+  "es": "Misterios luminosos",
+  "va": "Misteris de llum",
+  "en": "Luminous mysteries"
+ },
+ "ros.dolorosos": {
+  "es": "Misterios dolorosos",
+  "va": "Misteris de dolor",
+  "en": "Sorrowful mysteries"
+ },
+ "ros.gloriosos": {
+  "es": "Misterios gloriosos",
+  "va": "Misteris de glòria",
+  "en": "Glorious mysteries"
+ },
+ "ora.tab.lecturas": {
+  "es": "Lecturas de hoy",
+  "va": "Lectures d'avui",
+  "en": "Today's readings"
+ },
+ "ora.tab.oficio": {
+  "es": "Oficio divino",
+  "va": "Ofici diví",
+  "en": "Divine Office"
+ },
+ "ora.tab.rosario": {
+  "es": "Rosario",
+  "va": "Rosari",
+  "en": "Rosary"
+ },
+ "ora.tab.oraciones": {
+  "es": "Oraciones",
+  "va": "Oracions",
+  "en": "Prayers"
+ },
+ "ora.secciones": {
+  "es": "Secciones de oración",
+  "va": "Seccions d'oració",
+  "en": "Prayer sections"
+ },
+ "orc.titulo": {
+  "es": "Oraciones",
+  "va": "Oracions",
+  "en": "Prayers"
+ },
+ "orc.lead": {
+  "es": "Las oraciones de siempre, para rezar solo, en familia o en comunidad.",
+  "va": "Les oracions de sempre, per a resar a soles, en família o en comunitat.",
+  "en": "Traditional prayers, to pray alone, with family or in community."
+ },
+ "orc.hoy": {
+  "es": "Para hoy",
+  "va": "Per a avui",
+  "en": "For today"
  }
 }

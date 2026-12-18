@@ -338,6 +338,100 @@ async function horasHoy(){
   $('#horas-fuente', box).textContent = (t('hh.soloEs') ? t('hh.soloEs') + ' ' : '') + t('hh.fuente');
   box.hidden = false;
 }
+/* ---------- módulo: santo y palabra del día (página Oración) ---------- */
+async function santoPalabra(){
+  const caja = $('#hoy'); if (!caja) return;
+  const hoy = dia0(ahoraMadrid()), f = iso(hoy);
+  let D = null;
+  try { const r = await fetch(`datos/horas/${f.slice(0, 7)}.json`, { cache: 'no-cache' }); if (r.ok) D = (await r.json())[f] || null; } catch(e){}
+  const info = D && D.info;
+  if (info && !['WEEKDAY', 'SUNDAY'].includes(info.rango) && info.celebracion){
+    const c = $('#ora-celebra'); c.textContent = t('ora.celebramos') + ': ' + info.celebracion; c.hidden = false; $('#ora-santo').hidden = false;
+  }
+  const L = D && D.laudes;
+  if (L && L.lectura_biblica){
+    $('#palabra-texto').innerHTML = fmtHora(L.lectura_biblica);
+    $('#palabra-cita').textContent = L.lectura_biblica_cita || '';
+    $('#ora-palabra').hidden = false;
+  }
+  try{
+    const lista = await evzPedir(f.replace(/-/g, ''), { type: 'saint', lang: 'SP' });
+    const santos = [...new DOMParser().parseFromString(lista, 'text/html').querySelectorAll('a')]
+      .map(a => ({ id: (a.getAttribute('href').match(/id=([0-9a-f-]+)/) || [])[1], nombre: a.textContent.trim() })).filter(s => s.id && s.nombre);
+    if (!santos.length) return;
+    const url = 'https://feed.evangelizo.org/v2/display_saint.php?id=' + santos[0].id + '&language=SP';
+    const r = await fetch(url); if (!r.ok) throw new Error(r.status);
+    const doc = new DOMParser().parseFromString(await r.text(), 'text/html');
+    const ps = [...doc.querySelectorAll('p')].map(p => p.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean);
+    let res = ps[1] || '';
+    if (res.length > 420) res = res.slice(0, 420).replace(/\s+\S*$/, '') + '…';
+    $('#santo-nombre').textContent = ps[0] || santos[0].nombre;
+    $('#santo-resena').textContent = res;
+    $('#santo-enlace').href = url;
+    $('#santo-otros').textContent = santos.length > 1 ? t('ora.otros') + ' ' + santos.slice(1, 5).map(s => s.nombre).join(', ') + '.' : '';
+    $('#ora-santo').hidden = false;
+  }catch(e){}
+}
+
+/* ---------- módulo: santo rosario ---------- */
+function serieDelDia(d){
+  const dow = d.getUTCDay(), tl = tiempoLiturgico(d);
+  if (dow === 0) return (tl === 'adviento' || tl === 'navidad') ? 'gozosos' : tl === 'cuaresma' ? 'dolorosos' : 'gloriosos';
+  return ['gloriosos', 'gozosos', 'dolorosos', 'gloriosos', 'luminosos', 'dolorosos', 'gozosos'][dow];
+}
+async function rosarioPagina(){
+  const sec = $('#rosario'); if (!sec) return;
+  const R = await cargar('rosario'); if (!R || !R.series) return;
+  const hoySerie = serieDelDia(dia0(ahoraMadrid()));
+  const ord = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto'];
+  const tabs = $$('#ros-tabs button');
+  const mostrar = k => {
+    const S = R.series[k];
+    tabs.forEach(b => b.setAttribute('aria-selected', String(b.dataset.serie === k)));
+    $('#ros-hoy').textContent = (k === hoySerie ? t('ros.hoyToca') + ' ' + t('ros.' + k).toLowerCase() : t('ros.' + k)) + ' (' + S.dias + ').';
+    $('#ros-misterios').innerHTML = S.misterios.map((m, i) => `<li><span class="ros-ord">${ord[i]} ${esc(t('ros.misterio'))}</span><b>${esc(m.nombre)}</b><span class="ros-meta">${esc(m.cita)} · ${esc(t('ros.fruto'))}: ${esc(m.fruto)}</span></li>`).join('');
+  };
+  tabs.forEach(b => b.addEventListener('click', () => mostrar(b.dataset.serie)));
+  mostrar(hoySerie);
+  const O = R.oraciones, orden = ['senal', 'contricion', 'credo', 'padrenuestro', 'avemaria', 'gloria', 'fatima', 'maria', 'salve'];
+  const par = s => s.split('\n').map(x => esc(x).replace(/^(℣\.|℟\.)/, '<span class="rubrica">$1</span>')).join('<br>');
+  const Lt = R.letanias, fila = x => { const [a, b] = x.split('|'); return `<li>${esc(a)} <em>${esc(b)}</em></li>`; };
+  const letanias = `<ul class="letanias">${Lt.inicio.map(fila).join('')}${Lt.invocaciones.map(i => `<li>${esc(i)}, <em>${esc(Lt.respuesta)}</em></li>`).join('')}${Lt.final.map(fila).join('')}</ul>`;
+  $('#ros-oraciones').innerHTML = `<h3 class="rotulo">${esc(t('ros.oraciones'))}</h3>` +
+    orden.map(k => `<details class="lec-item"><summary>${esc(O[k][0])}</summary><div class="lec-texto"><p>${par(O[k][1])}</p></div></details>`).join('') +
+    `<details class="lec-item"><summary>${esc(t('ros.letanias'))}</summary><div class="lec-texto">${letanias}</div></details>` +
+    ['amparo', 'oracionFinal'].map(k => `<details class="lec-item"><summary>${esc(O[k][0])}</summary><div class="lec-texto"><p>${par(O[k][1])}</p></div></details>`).join('');
+  $('#ros-solo-es').textContent = t('ros.soloEs');
+}
+/* ---------- página Oración: pestañas y oraciones diversas ---------- */
+async function oracionPestanas(){
+  const nav = $('.ora-nav'); if (!nav) return;
+  const paneles = $$('.ora-panel'), enlaces = $$('a', nav);
+  const ids = paneles.map(p => p.id);
+  const ver = (id, desplazar) => {
+    if (!ids.includes(id)) id = 'lecturas';
+    paneles.forEach(p => { p.hidden = p.id !== id; });
+    enlaces.forEach(a => a.setAttribute('aria-current', a.dataset.panel === id ? 'page' : 'false'));
+    if (desplazar) nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  enlaces.forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); history.replaceState(null, '', '#' + a.dataset.panel); ver(a.dataset.panel, false);
+  }));
+  window.addEventListener('hashchange', () => ver(location.hash.slice(1), true));
+  ver(location.hash.slice(1), !!location.hash);
+}
+async function oracionesPagina(){
+  const caja = $('#orc-lista'); if (!caja) return;
+  const O = await cargar('oraciones'); if (!O || !O.grupos) return;
+  const tl = tiempoLiturgico(dia0(ahoraMadrid()));
+  const par = s => s.split('\n').map(x => esc(x).replace(/^(℣\.|℟\.)/, '<span class="rubrica">$1</span>')).join('<br>');
+  caja.innerHTML = O.grupos.map(g => `<h3 class="rotulo">${esc(g.titulo)}</h3>` + g.oraciones.map(o => {
+    const hoy = (o.solo_en && o.solo_en === tl) || (o.fuera_de && o.fuera_de !== tl);
+    const marca = (o.solo_en || o.fuera_de) && hoy ? ` <span class="orc-hoy">${esc(t('orc.hoy'))}</span>` : '';
+    return `<details class="lec-item"><summary><span>${esc(o.titulo)}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}<p>${par(o.texto)}</p></div></details>`;
+  }).join('')).join('');
+  $('#orc-solo-es').textContent = t('ros.soloEs');
+}
 /* ---------- módulo: horarios ---------- */
 function filasCultos(items){
   const g = new Map();
@@ -630,7 +724,7 @@ async function historiaPagina(){
   $('#mandatos-lista').innerHTML = (H.mandatos || []).map(m => `<li><b>${m.anio}</b><span>${esc(L(m.texto))}</span></li>`).join('');
 }
 
-const MODULOS = [proximas, lecturasHoy, horasHoy, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
+const MODULOS = [proximas, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, oracionPestanas, oracionesPagina, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
 async function pintarDatos(){
   pintarTiempo();
   await Promise.all(MODULOS.map(m => m().catch(err => { console.error(err); })));

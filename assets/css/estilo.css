@@ -498,3 +498,50 @@ dialog.visor::backdrop{background:rgba(15,12,9,.93)}
 .cabecera img.escudo{height:clamp(4rem,7vw,5.4rem)}
 body::before{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .42  0 0 0 0 .38  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
 @media print{body::before{display:none}}
+
+/* lecturas de hoy */
+.lecturas-hoy{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:1.3rem 0}
+.lecturas-fila{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}
+.lec-dia{margin:.35rem 0 0;font-size:clamp(1.15rem,2.2vw,1.45rem);font-family:var(--titulo, inherit)}
+.lecturas-acc{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.lecturas-acc small{color:var(--tinta-2)}
+@media print{.lecturas-hoy{display:none}}
+
+.lec-cuerpo{flex:1 1 100%;margin-top:.8rem}
+.lec-item{border-top:1px solid var(--linea)}
+.lec-item summary{cursor:pointer;padding:.8rem 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.lec-item summary::-webkit-details-marker{display:none}
+.lec-item summary::after{content:"+";font-weight:400}
+.lec-item[open] summary::after{content:"–"}
+.lec-texto{max-width:68ch;padding:0 0 1rem;line-height:1.7}
+.lec-texto p{margin:.4rem 0}
+.lec-fuente{margin:.6rem 0 0;font-size:.85rem;color:var(--tinta-2)}
+
+.oficio{margin:3rem 0 0;padding-top:2rem;border-top:1px solid var(--linea)}
+.oficio h2{margin:0 0 .6rem}
+.oficio h3.rotulo{margin:1.4rem 0 .5rem}
+.oficio-horas{margin:.6rem 0}
+.oficio-lista{list-style:none;padding:0;margin:0}
+.oficio-lista li{padding:.3rem 0}
+.oficio-enlaces{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;margin:.4rem 0}
+@media print{.oficio-enlaces{display:none}}
+.lecturas-pag{margin:0 0 1rem}.lecturas-pag h2{margin:0 0 .4rem}.lecturas-pag .lec-cuerpo{margin-top:1rem}
+
+/* Liturgia de las Horas */
+.horas-hoy{margin:1.6rem 0 1rem}
+.horas-tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin:.3rem 0 1.2rem;border-bottom:1px solid var(--linea)}
+.horas-tabs button{font:inherit;background:none;border:0;border-bottom:2px solid transparent;padding:.55rem .9rem;cursor:pointer;color:var(--tinta-2);letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+.horas-tabs button[aria-selected="true"]{color:var(--tinta);border-bottom-color:currentColor;font-weight:600}
+.hora-texto{max-width:68ch;line-height:1.7}
+.hora-texto .hora-tit{font-size:1.5rem;margin:0 0 .3rem}
+.hora-texto .hora-sub{color:var(--tinta-2);font-style:italic;margin:0 0 1rem}
+.hora-texto section{margin:1.4rem 0 0}
+.hora-texto h4{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .5rem;color:var(--tinta-2)}
+.hora-texto h5{font-size:1rem;margin:.8rem 0 .3rem;font-weight:600}
+.hora-texto p{margin:.4rem 0}
+.hora-texto .salmo{margin:0 0 1.2rem}
+.hora-texto .rubrica{color:#9b2f2f;font-weight:600}
+.hora-texto .antifona{font-style:italic}
+.hora-texto .preces{padding-left:1.1rem;margin:.4rem 0}
+.hora-texto .preces li{margin:.45rem 0}
+.hora-texto .preces li p{margin:0}

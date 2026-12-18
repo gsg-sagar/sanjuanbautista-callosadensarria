@@ -1,0 +1,1 @@
+{ "name": "oficio-parroquia", "private": true, "type": "module", "dependencies": { "breviarium": "3.2.1" } }

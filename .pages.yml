@@ -586,3 +586,31 @@ content:
           - name: web
             label: Web
             type: string
+  - name: oficio
+    label: "🕯️ Oficio divino (horas en la parroquia)"
+    type: file
+    path: datos/oficio.json
+    format: json
+    fields:
+      - name: horas
+        label: Horas que se rezan en la parroquia (si no hay ninguna, el bloque no se muestra)
+        type: object
+        list: true
+        fields:
+          - name: hora
+            label: Hora (ej. 08:30)
+            type: string
+          - name: nombre
+            label: Nombre (ej. Laudes)
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: string}
+              - {name: va, label: Valencià, type: string}
+              - {name: en, label: English, type: string}
+          - name: lugar
+            label: Lugar (opcional)
+            type: object
+            fields:
+              - {name: es, label: Castellano, type: string}
+              - {name: va, label: Valencià, type: string}
+              - {name: en, label: English, type: string}

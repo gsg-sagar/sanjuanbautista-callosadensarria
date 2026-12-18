@@ -80,9 +80,9 @@
   "en": "Callosa d'en Sarrià"
  },
  "site.lema": {
-  "es": "Iglesia arciprestal · desde 1578",
-  "va": "Església arxiprestal · des de 1578",
-  "en": "Archpriest church · since 1578"
+  "es": "Iglesia arciprestal",
+  "va": "Església arxiprestal",
+  "en": "Archpriest church"
  },
  "lit.adviento": {
   "es": "Tiempo de Adviento",
@@ -160,9 +160,9 @@
   "en": "Liturgical year"
  },
  "home.h1_h": {
-  "es": "En el corazón de Callosa, <em>desde 1578</em>",
-  "va": "Al cor de Callosa, <em>des de 1578</em>",
-  "en": "In the heart of Callosa, <em>since 1578</em>"
+  "es": "Una comunidad que celebra, <em>acompaña y sirve</em>",
+  "va": "Una comunitat que celebra, <em>acompanya i serveix</em>",
+  "en": "A community that celebrates, <em>accompanies and serves</em>"
  },
  "home.titulo1": {
   "es": "Parroquia de",
@@ -175,9 +175,9 @@
   "en": "Saint John the Baptist"
  },
  "home.lead": {
-  "es": "Una comunidad viva en el corazón de Callosa d'en Sarrià. Aquí encontrarás los horarios de misa, los avisos y todo lo que ocurre en la vida parroquial.",
-  "va": "Una comunitat viva al cor de Callosa d'en Sarrià. Ací trobaràs els horaris de missa, els avisos i tot el que passa en la vida parroquial.",
-  "en": "A living community in the heart of Callosa d'en Sarrià. Find Mass times, notices and everything happening in parish life."
+  "es": "Somos la comunidad cristiana de Callosa d'en Sarrià. Aquí encontrarás los horarios de misa, los avisos y todo lo que ocurre en la vida parroquial.",
+  "va": "Som la comunitat cristiana de Callosa d'en Sarrià. Ací trobaràs els horaris de missa, els avisos i tot el que passa en la vida parroquial.",
+  "en": "We are the Christian community of Callosa d'en Sarrià. Here you will find Mass times, notices and everything happening in parish life."
  },
  "home.btnHorarios": {
   "es": "Horarios de misa",
@@ -988,5 +988,415 @@
   "es": "Ver el horario completo",
   "va": "Veure l'horari complet",
   "en": "See the full schedule"
+ },
+ "lit.of1": {
+  "es": "Primera",
+  "va": "Primera",
+  "en": "First"
+ },
+ "lit.om1": {
+  "es": "Primer",
+  "va": "Primer",
+  "en": "First"
+ },
+ "lit.of2": {
+  "es": "Segunda",
+  "va": "Segona",
+  "en": "Second"
+ },
+ "lit.om2": {
+  "es": "Segundo",
+  "va": "Segon",
+  "en": "Second"
+ },
+ "lit.of3": {
+  "es": "Tercera",
+  "va": "Tercera",
+  "en": "Third"
+ },
+ "lit.om3": {
+  "es": "Tercer",
+  "va": "Tercer",
+  "en": "Third"
+ },
+ "lit.of4": {
+  "es": "Cuarta",
+  "va": "Quarta",
+  "en": "Fourth"
+ },
+ "lit.om4": {
+  "es": "Cuarto",
+  "va": "Quart",
+  "en": "Fourth"
+ },
+ "lit.of5": {
+  "es": "Quinta",
+  "va": "Cinquena",
+  "en": "Fifth"
+ },
+ "lit.om5": {
+  "es": "Quinto",
+  "va": "Cinqué",
+  "en": "Fifth"
+ },
+ "lit.of6": {
+  "es": "Sexta",
+  "va": "Sisena",
+  "en": "Sixth"
+ },
+ "lit.om6": {
+  "es": "Sexto",
+  "va": "Sisé",
+  "en": "Sixth"
+ },
+ "lit.of7": {
+  "es": "Séptima",
+  "va": "Setena",
+  "en": "Seventh"
+ },
+ "lit.om7": {
+  "es": "Séptimo",
+  "va": "Setè",
+  "en": "Seventh"
+ },
+ "lit.semAdv": {
+  "es": "{o} semana de Adviento",
+  "va": "{o} setmana d'Advent",
+  "en": "{o} week of Advent"
+ },
+ "lit.domAdv": {
+  "es": "{o} domingo de Adviento",
+  "va": "{o} diumenge d'Advent",
+  "en": "{o} Sunday of Advent"
+ },
+ "lit.semCua": {
+  "es": "{o} semana de Cuaresma",
+  "va": "{o} setmana de Quaresma",
+  "en": "{o} week of Lent"
+ },
+ "lit.domCua": {
+  "es": "{o} domingo de Cuaresma",
+  "va": "{o} diumenge de Quaresma",
+  "en": "{o} Sunday of Lent"
+ },
+ "lit.semPas": {
+  "es": "{o} semana de Pascua",
+  "va": "{o} setmana de Pasqua",
+  "en": "{o} week of Easter"
+ },
+ "lit.domPas": {
+  "es": "{o} domingo de Pascua",
+  "va": "{o} diumenge de Pasqua",
+  "en": "{o} Sunday of Easter"
+ },
+ "lit.semOrd": {
+  "es": "Semana {n} del Tiempo ordinario",
+  "va": "Setmana {n} del Temps ordinari",
+  "en": "Week {n} of Ordinary Time"
+ },
+ "lit.domOrd": {
+  "es": "Domingo {n} del Tiempo ordinario",
+  "va": "Diumenge {n} del Temps ordinari",
+  "en": "Sunday {n} of Ordinary Time"
+ },
+ "lit.gaudete": {
+  "es": "Gaudete",
+  "va": "Gaudete",
+  "en": "Gaudete"
+ },
+ "lit.laetare": {
+  "es": "Laetare",
+  "va": "Laetare",
+  "en": "Laetare"
+ },
+ "lit.octavaNavidad": {
+  "es": "Octava de Navidad",
+  "va": "Octava de Nadal",
+  "en": "Octave of Christmas"
+ },
+ "lit.sagradaFamilia": {
+  "es": "La Sagrada Familia",
+  "va": "La Sagrada Família",
+  "en": "The Holy Family"
+ },
+ "lit.santaMaria": {
+  "es": "Santa María, Madre de Dios",
+  "va": "Santa Maria, Mare de Déu",
+  "en": "Mary, Mother of God"
+ },
+ "lit.domNavidad2": {
+  "es": "II domingo de Navidad",
+  "va": "II diumenge de Nadal",
+  "en": "Second Sunday of Christmas"
+ },
+ "lit.bautismo": {
+  "es": "Bautismo del Señor",
+  "va": "Baptisme del Senyor",
+  "en": "Baptism of the Lord"
+ },
+ "lit.postCeniza": {
+  "es": "Después del Miércoles de Ceniza",
+  "va": "Després del Dimecres de Cendra",
+  "en": "After Ash Wednesday"
+ },
+ "lit.lunesSanto": {
+  "es": "Lunes Santo",
+  "va": "Dilluns Sant",
+  "en": "Holy Monday"
+ },
+ "lit.martesSanto": {
+  "es": "Martes Santo",
+  "va": "Dimarts Sant",
+  "en": "Holy Tuesday"
+ },
+ "lit.miercolesSanto": {
+  "es": "Miércoles Santo",
+  "va": "Dimecres Sant",
+  "en": "Holy Wednesday"
+ },
+ "lit.sabadoSanto": {
+  "es": "Sábado Santo",
+  "va": "Dissabte Sant",
+  "en": "Holy Saturday"
+ },
+ "lit.octavaPascua": {
+  "es": "Octava de Pascua",
+  "va": "Octava de Pasqua",
+  "en": "Octave of Easter"
+ },
+ "lit.trinidad": {
+  "es": "Santísima Trinidad",
+  "va": "Santíssima Trinitat",
+  "en": "Holy Trinity"
+ },
+ "lit.cristoRey": {
+  "es": "Jesucristo, Rey del Universo",
+  "va": "Jesucrist, Rei de l'Univers",
+  "en": "Christ the King"
+ },
+ "home.lecturas": {
+  "es": "Lecturas de hoy",
+  "va": "Lectures d'avui",
+  "en": "Today's readings"
+ },
+ "home.lecturasBtn": {
+  "es": "Leer las lecturas de hoy",
+  "va": "Llegir les lectures d'avui",
+  "en": "Read today's readings"
+ },
+ "home.lecturasNota": {
+  "es": "",
+  "va": "",
+  "en": ""
+ },
+ "lec.primera": {
+  "es": "Primera lectura",
+  "va": "Primera lectura",
+  "en": "First reading"
+ },
+ "lec.salmo": {
+  "es": "Salmo responsorial",
+  "va": "Salm responsorial",
+  "en": "Responsorial psalm"
+ },
+ "lec.segunda": {
+  "es": "Segunda lectura",
+  "va": "Segona lectura",
+  "en": "Second reading"
+ },
+ "lec.evangelio": {
+  "es": "Evangelio",
+  "va": "Evangeli",
+  "en": "Gospel"
+ },
+ "lec.cargando": {
+  "es": "Cargando las lecturas…",
+  "va": "Carregant les lectures…",
+  "en": "Loading the readings…"
+ },
+ "lec.vaCastellano": {
+  "es": "",
+  "va": "Lectures en castellà.",
+  "en": ""
+ },
+ "lec.fuente": {
+  "es": "{c} Vía Evangelizo.",
+  "va": "{c} Via Evangelizo.",
+  "en": "{c} Via Evangelizo."
+ },
+ "hor.oficio.titulo": {
+  "es": "Oficio divino · Liturgia de las Horas",
+  "va": "Ofici diví · Litúrgia de les Hores",
+  "en": "Divine Office · Liturgy of the Hours"
+ },
+ "hor.oficio.lead": {
+  "es": "Además de la misa, la Iglesia reza cada día la Liturgia de las Horas: salmos, himnos y lecturas que santifican la jornada. Las dos horas principales son Laudes, al empezar el día, y Vísperas, al caer la tarde.",
+  "va": "A més de la missa, l'Església resa cada dia la Litúrgia de les Hores: salms, himnes i lectures que santifiquen la jornada. Les dues hores principals són Laudes, a l'inici del dia, i Vespres, a la vesprada.",
+  "en": "Besides Mass, the Church prays the Liturgy of the Hours every day: psalms, hymns and readings that sanctify the day. The two main hours are Lauds, at the start of the day, and Vespers, at dusk."
+ },
+ "hor.oficio.horas_h": {
+  "es": "<b>Laudes</b> (mañana) · <b>Hora intermedia</b> (Tercia, Sexta, Nona) · <b>Vísperas</b> (tarde) · <b>Completas</b> (noche) · <b>Oficio de lectura</b>",
+  "va": "<b>Laudes</b> (matí) · <b>Hora intermèdia</b> (Tèrcia, Sexta, Nona) · <b>Vespres</b> (vesprada) · <b>Completes</b> (nit) · <b>Ofici de lectura</b>",
+  "en": "<b>Lauds</b> (morning) · <b>Daytime prayer</b> (Terce, Sext, None) · <b>Vespers</b> (evening) · <b>Compline</b> (night) · <b>Office of Readings</b>"
+ },
+ "hor.oficio.parroquia": {
+  "es": "En la parroquia",
+  "va": "A la parròquia",
+  "en": "At the parish"
+ },
+ "hor.oficio.rezar": {
+  "es": "Para rezarlas en casa",
+  "va": "Per resar-les a casa",
+  "en": "To pray them at home"
+ },
+ "hor.oficio.nota": {
+  "es": "Laudes, Vísperas y Completas se muestran aquí en castellano. Para el resto de horas te enlazamos a El Testigo Fiel.",
+  "va": "Laudes, Vespres i Completes es mostren ací en castellà. Per a la resta d'hores t'enllacem a El Testigo Fiel.",
+  "en": "Lauds, Vespers and Compline are shown here in Spanish. For the other hours we link to El Testigo Fiel."
+ },
+ "hor.oficio.enl1": {
+  "es": "Qué es la Liturgia de las Horas (USCCB)",
+  "va": "Què és la Litúrgia de les Hores (USCCB)",
+  "en": "What is the Liturgy of the Hours (USCCB)"
+ },
+ "hor.oficio.enl2": {
+  "es": "Laudes y Vísperas (ACI Prensa)",
+  "va": "Laudes i Vespres (ACI Prensa)",
+  "en": "Lauds and Vespers (ACI Prensa)"
+ },
+ "nav.oracion": {
+  "es": "Oración",
+  "va": "Oració",
+  "en": "Prayer"
+ },
+ "ora.titulo": {
+  "es": "Oración de cada día",
+  "va": "Oració de cada dia",
+  "en": "Daily prayer"
+ },
+ "ora.lead": {
+  "es": "La Palabra del día y la oración de la Iglesia, para rezar en casa o seguir lo que se celebra en la parroquia.",
+  "va": "La Paraula del dia i l'oració de l'Església, per a resar a casa o seguir el que se celebra a la parròquia.",
+  "en": "The Word of the day and the prayer of the Church, to pray at home or follow what is celebrated in the parish."
+ },
+ "ora.lecturas": {
+  "es": "Lecturas de la misa de hoy",
+  "va": "Lectures de la missa d'avui",
+  "en": "Today's Mass readings"
+ },
+ "ora.vn": {
+  "es": "Ver también en Vatican News",
+  "va": "Vegeu-ho també a Vatican News",
+  "en": "Also on Vatican News"
+ },
+ "ora.avisoTrad": {
+  "es": "Traducción: Libro del Pueblo de Dios (puede diferir de la proclamada en misa).",
+  "va": "Traducció: Libro del Pueblo de Dios (pot diferir de la proclamada a missa).",
+  "en": "Translation: Libro del Pueblo de Dios / USCCB (may differ from the one proclaimed at Mass)."
+ },
+ "hor.oficio.enl3": {
+  "es": "Rezar las horas de hoy (El Testigo Fiel)",
+  "va": "Resar les hores d'avui (El Testigo Fiel)",
+  "en": "Pray today's hours (El Testigo Fiel)"
+ },
+ "hh.titulo": {
+  "es": "Rezar hoy",
+  "va": "Resar avui",
+  "en": "Pray today"
+ },
+ "hh.laudes": {
+  "es": "Laudes",
+  "va": "Laudes",
+  "en": "Lauds"
+ },
+ "hh.visperas": {
+  "es": "Vísperas",
+  "va": "Vespres",
+  "en": "Vespers"
+ },
+ "hh.completas": {
+  "es": "Completas",
+  "va": "Completes",
+  "en": "Compline"
+ },
+ "hh.himno": {
+  "es": "Himno",
+  "va": "Himne",
+  "en": "Hymn"
+ },
+ "hh.salmodia": {
+  "es": "Salmodia",
+  "va": "Salmòdia",
+  "en": "Psalmody"
+ },
+ "hh.ant": {
+  "es": "Ant.",
+  "va": "Ant.",
+  "en": "Ant."
+ },
+ "hh.lectura": {
+  "es": "Lectura breve",
+  "va": "Lectura breu",
+  "en": "Short reading"
+ },
+ "hh.responsorio": {
+  "es": "Responsorio breve",
+  "va": "Responsori breu",
+  "en": "Short responsory"
+ },
+ "hh.benedictus": {
+  "es": "Cántico evangélico (Benedictus)",
+  "va": "Càntic evangèlic (Benedictus)",
+  "en": "Gospel canticle (Benedictus)"
+ },
+ "hh.magnificat": {
+  "es": "Cántico evangélico (Magníficat)",
+  "va": "Càntic evangèlic (Magnificat)",
+  "en": "Gospel canticle (Magnificat)"
+ },
+ "hh.nunc": {
+  "es": "Cántico evangélico (Nunc dimittis)",
+  "va": "Càntic evangèlic (Nunc dimittis)",
+  "en": "Gospel canticle (Nunc dimittis)"
+ },
+ "hh.preces": {
+  "es": "Preces",
+  "va": "Precs",
+  "en": "Intercessions"
+ },
+ "hh.padrenuestro": {
+  "es": "Padre nuestro",
+  "va": "Pare nostre",
+  "en": "Our Father"
+ },
+ "hh.oracion": {
+  "es": "Oración",
+  "va": "Oració",
+  "en": "Prayer"
+ },
+ "hh.conclusion": {
+  "es": "Conclusión",
+  "va": "Conclusió",
+  "en": "Conclusion"
+ },
+ "hh.soloEs": {
+  "es": "",
+  "va": "Text en castellà.",
+  "en": "Text in Spanish."
+ },
+ "hh.fuente": {
+  "es": "Textos: Breviarium (breviarium.es), proyecto de código abierto con el calendario litúrgico de España.",
+  "va": "Textos: Breviarium (breviarium.es), projecte de codi obert amb el calendari litúrgic d'Espanya.",
+  "en": "Texts: Breviarium (breviarium.es), open-source project using the liturgical calendar of Spain."
+ },
+ "hh.noHay": {
+  "es": "Hoy no tenemos el texto de esta hora. Puedes rezarla en El Testigo Fiel.",
+  "va": "Avui no tenim el text d'aquesta hora. Pots resar-la a El Testigo Fiel.",
+  "en": "We don't have today's text for this hour. You can pray it on El Testigo Fiel."
+ },
+ "hh.otras": {
+  "es": "Oficio de lectura, Tercia, Sexta y Nona (El Testigo Fiel)",
+  "va": "Ofici de lectura, Tèrcia, Sexta i Nona (El Testigo Fiel)",
+  "en": "Office of Readings and Daytime prayer (El Testigo Fiel)"
  }
 }

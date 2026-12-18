@@ -1,0 +1,40 @@
+<!--
+pagina: oracion
+titulo: Oración de cada día: lecturas de la misa y Liturgia de las Horas
+descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas) para rezar con la Parroquia San Juan Bautista de Callosa d'en Sarrià.
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[ora.titulo]]</h1>
+    <p class="lead">[[ora.lead]]</p>
+  </div>
+</section>
+<section class="seccion" style="padding-top:2rem">
+  <div class="wrap">
+    <section class="lecturas-pag" id="lecturas">
+      <h2>[[ora.lecturas]]</h2>
+      <p class="lec-dia" id="lec-dia"></p>
+      <div id="lec-cuerpo" class="lec-cuerpo" hidden></div>
+      <p class="oficio-enlaces"><a class="enlace-flecha flecha" id="lec-enlace" href="https://www.vaticannews.va/es/evangelio-de-hoy.html" target="_blank" rel="noopener">[[ora.vn]]</a></p>
+    </section>
+    <section class="oficio" id="oficio">
+      <h2>[[hor.oficio.titulo]]</h2>
+      <p class="navi-lead">[[hor.oficio.lead]]</p>
+      <p class="oficio-horas">[[hor.oficio.horas_h]]</p>
+      <div class="horas-hoy" id="horas-hoy" hidden>
+        <h3 class="rotulo">[[hh.titulo]]</h3>
+        <div class="horas-tabs" role="tablist">
+          <button type="button" role="tab" data-hora="laudes">[[hh.laudes]]</button>
+          <button type="button" role="tab" data-hora="visperas">[[hh.visperas]]</button>
+          <button type="button" role="tab" data-hora="completas">[[hh.completas]]</button>
+        </div>
+        <article class="hora-texto" id="hora-texto" aria-live="polite"></article>
+        <p class="lec-fuente" id="horas-fuente"></p>
+      </div>
+      <div id="oficio-parroquia" hidden><h3 class="rotulo">[[hor.oficio.parroquia]]</h3><ul class="oficio-lista"></ul></div>
+      <h3 class="rotulo">[[hor.oficio.rezar]]</h3>
+      <p class="oficio-enlaces"><a class="btn flecha" href="https://www.eltestigofiel.org/index.php?idu=lt_liturgia" target="_blank" rel="noopener">[[hh.otras]]</a> <a class="enlace-flecha flecha" href="https://www.usccb.org/es/prayer-and-worship/liturgy-of-the-hours" target="_blank" rel="noopener">[[hor.oficio.enl1]]</a> <a class="enlace-flecha flecha" href="https://www.aciprensa.com/recurso/476/laudes-y-visperas" target="_blank" rel="noopener">[[hor.oficio.enl2]]</a></p>
+      <p class="lec-fuente">[[hor.oficio.nota]]</p>
+    </section>
+  </div>
+</section>

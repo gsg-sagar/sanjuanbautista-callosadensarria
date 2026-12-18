@@ -76,6 +76,55 @@ function tiempoLiturgico(d){
   if (x >= P && x <= pent) return 'pascua';
   return 'ordinario';
 }
+
+/* ---------- detalle del tiempo litúrgico (semana, domingos especiales) ---------- */
+const rell = (k, o) => t(k).replace('{o}', o).replace('{n}', o);
+function domingoDe(x){ return x - new Date(x).getUTCDay() * DIA; }
+function detalleLiturgico(d){
+  const y = d.getUTCFullYear(), x = Date.UTC(y, d.getUTCMonth(), d.getUTCDate()), dow = new Date(x).getUTCDay();
+  const tl = tiempoLiturgico(d), P = pascua(y), ceniza = P - 46 * DIA, pent = P + 49 * DIA, adv = adviento1(y);
+  const ene6 = Date.UTC(y, 0, 6), dow6 = new Date(ene6).getUTCDay(), bautismo = ene6 + (dow6 === 0 ? 7 : 7 - dow6) * DIA;
+  const fem = n => t('lit.of' + n), mas = n => t('lit.om' + n), dia = ms => new Date(ms).getUTCDate(), mes = ms => new Date(ms).getUTCMonth();
+  if (tl === 'adviento'){
+    const n = Math.floor((x - adv) / (7 * DIA)) + 1;
+    return (dow === 0 ? rell('lit.domAdv', mas(n)) : rell('lit.semAdv', fem(n))) + (n === 3 ? ' · ' + t('lit.gaudete') : '');
+  }
+  if (tl === 'navidad'){
+    if (mes(x) === 11){
+      if (dia(x) === 25) return t('lit.natividad');
+      const nav25 = new Date(Date.UTC(y, 11, 25)).getUTCDay();
+      if (dow === 0 || (nav25 === 0 && dia(x) === 30)) return t('lit.sagradaFamilia');
+      return t('lit.octavaNavidad');
+    }
+    if (dia(x) === 1) return t('lit.santaMaria');
+    if (x === ene6) return t('lit.epifania');
+    if (x === bautismo) return t('lit.bautismo');
+    if (dow === 0 && x < ene6) return t('lit.domNavidad2');
+    return t('lit.navidad');
+  }
+  if (tl === 'cuaresma'){
+    if (x === ceniza) return t('lit.ceniza');
+    const dom1 = ceniza + 4 * DIA;
+    if (x < dom1) return t('lit.postCeniza');
+    if (x >= P - 7 * DIA){
+      return [t('lit.ramos'), t('lit.lunesSanto'), t('lit.martesSanto'), t('lit.miercolesSanto'), t('lit.jueves'), t('lit.viernes'), t('lit.sabadoSanto')][Math.round((x - (P - 7 * DIA)) / DIA)];
+    }
+    const n = Math.floor((x - dom1) / (7 * DIA)) + 1;
+    return dow === 0 ? rell('lit.domCua', mas(n)) + (n === 4 ? ' · ' + t('lit.laetare') : '') : rell('lit.semCua', fem(n));
+  }
+  if (tl === 'pascua'){
+    if (x === P) return t('lit.pascuaDia');
+    if (x === pent) return t('lit.pentecostes');
+    const k = Math.floor((x - P) / (7 * DIA));
+    if (dow === 0) return rell('lit.domPas', mas(k + 1));
+    return k === 0 ? t('lit.octavaPascua') : rell('lit.semPas', fem(k + 1));
+  }
+  // tiempo ordinario
+  if (x === pent + 7 * DIA) return t('lit.trinidad');
+  if (x === adv - 7 * DIA) return t('lit.cristoRey');
+  const n = x < ceniza ? 1 + (domingoDe(x) - domingoDe(bautismo)) / (7 * DIA) : 34 - ((adv - 7 * DIA) - domingoDe(x)) / (7 * DIA);
+  return rell(dow === 0 ? 'lit.domOrd' : 'lit.semOrd', n);
+}
 const COLOR = { adviento:'morado', cuaresma:'morado', navidad:'blanco', pascua:'blanco', ordinario:'verde' };
 function fechasLiturgicas(desde){
   const out = [];
@@ -92,7 +141,7 @@ function pintarTiempo(){
   const hoy = ahoraMadrid(), tl = tiempoLiturgico(hoy);
   document.documentElement.dataset.lit = COLOR[tl];
   const el = $('#dia-lit');
-  if (el) el.innerHTML = `${esc(t('lit.' + tl))}<span class="fecha-lit"> · ${esc(cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' })))}</span>`;
+  if (el) el.innerHTML = `${esc(detalleLiturgico(hoy))}<span class="fecha-lit"> · ${esc(cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' })))}</span>`;
 }
 
 /* ---------- horarios: ocurrencias concretas con cambios aplicados ---------- */
@@ -168,6 +217,14 @@ async function avisosPortada(){
 }
 
 /* ---------- módulo: horario especial de Navidad ---------- */
+async function oficioPagina(){
+  const box = $('#oficio-parroquia'); if (!box) return;
+  const O = await cargar('oficio'), ul = $('.oficio-lista', box);
+  const h = (O.horas || []).filter(x => x.hora || L(x.nombre));
+  if (!h.length) return;
+  ul.innerHTML = h.map(x => `<li><b>${esc(x.hora || '')}</b> · ${esc(L(x.nombre))}${L(x.lugar) ? ` <span class="navi-lugar">${esc(L(x.lugar))}</span>` : ''}</li>`).join('');
+  box.hidden = false;
+}
 async function navidadPagina(){
   const sec = $('#navidad'); if (!sec) return;
   const N = await cargar('navidad');
@@ -185,6 +242,101 @@ async function navidadPagina(){
   }).join('');
   sec.innerHTML = `<h2>${esc(L(N.titulo))}</h2><p class="navi-lead">${esc(t('hor.navi.lead'))}</p><ul class="navi-lista">${filas}</ul>`;
   sec.hidden = false;
+}
+/* ---------- módulo: lecturas de hoy (texto vía Evangelizo; respaldo: enlace a Vatican News) ---------- */
+const EVZ = 'https://feed.evangelizo.org/v2/reader.php';
+function evzTexto(html){
+  const cred = (html.match(/(Extra[ií]do de la Biblia[^\n<]*|Copyright[^\n<]*)/) || [''])[0].trim();
+  const cuerpo = html.replace(/\s*<br \/>\s*(Extra[ií]do de la Biblia|Copyright)[\s\S]*$/, '').replace(/<br\s*\/?>/gi, '\n');
+  const d = new DOMParser().parseFromString(cuerpo, 'text/html');
+  return { texto: (d.body.textContent || '').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim(), cred };
+}
+async function evzPedir(f, params){
+  const r = await fetch(EVZ + '?' + new URLSearchParams({ date: f, ...params }).toString());
+  if (!r.ok) throw new Error(r.status);
+  return r.text();
+}
+async function lecturasHoy(){
+  const dia = $('#lec-dia'), a = $('#lec-enlace'), cuerpo = $('#lec-cuerpo'); if (!dia) return;
+  const hoy = dia0(ahoraMadrid()), f = iso(hoy).replace(/-/g, '');
+  dia.textContent = detalleLiturgico(hoy);
+  if (a) a.href = 'https://www.vaticannews.va/es/evangelio-de-hoy/' + iso(hoy).replace(/-/g, '/') + '.html';
+  if (!cuerpo) return;
+  const idm = lang === 'en' ? 'AM' : 'SP';
+  const partes = [['FR', 'lec.primera'], ['PS', 'lec.salmo'], ['SR', 'lec.segunda'], ['GSP', 'lec.evangelio']];
+  try{
+    const res = await Promise.all(partes.map(([c]) => evzPedir(f, { type: 'reading', lang: idm, content: c }).catch(() => '')));
+    let cred = '', n = 0; const frag = document.createDocumentFragment();
+    res.forEach((h, i) => {
+      if (!h) return;
+      const x = evzTexto(h); if (x.texto.length < 20) return;
+      cred = cred || x.cred; n++;
+      const det = document.createElement('details'); det.className = 'lec-item'; if (i === 3) det.open = true;
+      const sm = document.createElement('summary'); sm.textContent = t(partes[i][1]); det.appendChild(sm);
+      const div = document.createElement('div'); div.className = 'lec-texto';
+      x.texto.split(/\n{2,}/).forEach(par => { const q = document.createElement('p'); q.textContent = par; div.appendChild(q); });
+      det.appendChild(div); frag.appendChild(det);
+    });
+    if (!n) throw new Error('vacío');
+    cuerpo.replaceChildren(frag);
+    const pie = document.createElement('p'); pie.className = 'lec-fuente';
+    pie.textContent = (lang === 'va' ? t('lec.vaCastellano') + ' ' : '') + t('ora.avisoTrad') + ' ' + t('lec.fuente').replace('{c}', cred.replace(/\.?$/, '.'));
+    cuerpo.appendChild(pie);
+    cuerpo.hidden = false;
+  }catch(e){ cuerpo.hidden = true; }
+}
+/* ---------- módulo: Liturgia de las Horas de hoy (datos/horas/AAAA-MM-DD.json, generados con Breviarium) ---------- */
+function fmtHora(txt){
+  let h = esc(txt || '');
+  h = h.replace(/&lt;span class=(?:&#39;|')title-color(?:&#39;|')&gt;([\s\S]*?)&lt;\/span&gt;/g, '<span class="rubrica">$1</span>');
+  h = h.replace(/\$([^$]*)\$/g, '<span class="rubrica">$1</span>');
+  h = h.replace(/(^|[\s(«"¡¿])_([^_]+?)_(?=$|[\s.,;:!?)»"])/gm, '$1<em>$2</em>');
+  return h.split(/\n\s*\n/).map(p => `<p>${p.trim().replace(/\n/g, '<br>')}</p>`).join('');
+}
+const fmtLista = arr => {
+  const items = arr.filter(x => x && x.trim());
+  if (items.some(x => /^\s*-\s/.test(x))) return '<ul class="preces">' + items.map(x => `<li>${fmtHora(x.replace(/^\s*-\s*/, ''))}</li>`).join('') + '</ul>';
+  return items.map(x => `<p class="resp">${fmtHora(x).replace(/^<p>|<\/p>$/g, '')}</p>`).join('');
+};
+function htmlHora(hora, H, hoy){
+  const sec = (tit, cuerpo) => cuerpo ? `<section><h4>${esc(tit)}</h4>${cuerpo}</section>` : '';
+  const txt = v => Array.isArray(v) ? fmtLista(v) : (v ? fmtHora(v) : '');
+  const inicio = `<p class="resp"><span class="rubrica">℣.</span> Dios mío, ven en mi auxilio.<br><span class="rubrica">℟.</span> Señor, date prisa en socorrerme.</p>`;
+  const salmos = ['primer', 'segundo', 'tercer'].map((n, i) => H[n + '_salmo_texto'] ? `<div class="salmo">${H[n + '_salmo_antifona'] ? `<p class="antifona"><span class="rubrica">${esc(t('hh.ant'))} ${i + 1}.</span> ${fmtHora(H[n + '_salmo_antifona']).replace(/^<p>|<\/p>$/g, '')}</p>` : ''}${H[n + '_salmo_cita'] ? `<h5>${esc(H[n + '_salmo_cita'])}</h5>` : ''}${txt(H[n + '_salmo_texto'])}</div>` : '').join('');
+  if (hora === 'completas'){
+    const pascual = tiempoLiturgico(hoy) === 'pascua';
+    return (H.oracion ? `<p class="hora-sub">${esc(H.oracion.replace(/\s+/g, ' '))}</p>` : '') + inicio +
+      sec(t('hh.himno'), txt(H.himno)) + sec(t('hh.salmodia'), salmos) +
+      sec(t('hh.lectura') + (H.lectura_biblica_cita ? ' · ' + H.lectura_biblica_cita : ''), txt(H.lectura_biblica_texto)) +
+      sec(t('hh.responsorio'), txt(pascual && H.responsorio_pascua ? H.responsorio_pascua : H.responsorio)) +
+      sec(t('hh.nunc'), txt(H.cantico_evangelico_antifona)) + sec(t('hh.oracion'), txt(H.final));
+  }
+  const preces = (H.preces_intro ? fmtHora(H.preces_intro) : '') + (H.preces_respuesta ? `<p class="antifona">${fmtHora(H.preces_respuesta).replace(/^<p>|<\/p>$/g, '')}</p>` : '') + (H.preces_contenido ? txt(H.preces_contenido) : '');
+  return inicio + sec(t('hh.himno'), txt(H.himno)) + sec(t('hh.salmodia'), salmos) +
+    sec(t('hh.lectura') + (H.lectura_biblica_cita ? ' · ' + H.lectura_biblica_cita : ''), txt(H.lectura_biblica)) +
+    sec(t('hh.responsorio'), txt(H.responsorios)) +
+    sec(t(hora === 'laudes' ? 'hh.benedictus' : 'hh.magnificat'), H.cantico_evangelico_antifona ? `<p class="antifona"><span class="rubrica">${esc(t('hh.ant'))}</span> ${fmtHora(H.cantico_evangelico_antifona).replace(/^<p>|<\/p>$/g, '')}</p>` : '') +
+    sec(t('hh.preces'), preces) + sec(t('hh.padrenuestro'), txt(H.invitacion_padrenuestro)) + sec(t('hh.oracion'), txt(H.oracion_final)) +
+    sec(t('hh.conclusion'), `<p class="resp"><span class="rubrica">℣.</span> El Señor nos bendiga, nos guarde de todo mal y nos lleve a la vida eterna.<br><span class="rubrica">℟.</span> Amén.</p>`);
+}
+async function horasHoy(){
+  const box = $('#horas-hoy'); if (!box) return;
+  const ahora = ahoraMadrid(), hoy = dia0(ahora);
+  let D = null;
+  try { const r = await fetch(`datos/horas/${iso(hoy).slice(0, 7)}.json`, { cache: 'no-cache' }); if (r.ok) D = (await r.json())[iso(hoy)] || null; } catch(e){}
+  if (!D) return;
+  const art = $('#hora-texto', box), tabs = $$('.horas-tabs button', box);
+  const testigo = 'https://www.eltestigofiel.org/index.php?idu=lt_liturgia';
+  const mostrar = hora => {
+    tabs.forEach(b => b.setAttribute('aria-selected', String(b.dataset.hora === hora)));
+    art.innerHTML = D[hora] ? `<h4 class="hora-tit">${esc(t('hh.' + hora))}</h4>` + htmlHora(hora, D[hora], hoy)
+      : `<p>${esc(t('hh.noHay'))} <a href="${testigo}" target="_blank" rel="noopener">El Testigo Fiel</a></p>`;
+  };
+  tabs.forEach(b => b.addEventListener('click', () => mostrar(b.dataset.hora)));
+  const h = ahora.getUTCHours();
+  mostrar(h < 12 ? 'laudes' : h < 21 ? 'visperas' : 'completas');
+  $('#horas-fuente', box).textContent = (t('hh.soloEs') ? t('hh.soloEs') + ' ' : '') + t('hh.fuente');
+  box.hidden = false;
 }
 /* ---------- módulo: horarios ---------- */
 function filasCultos(items){
@@ -478,7 +630,7 @@ async function historiaPagina(){
   $('#mandatos-lista').innerHTML = (H.mandatos || []).map(m => `<li><b>${m.anio}</b><span>${esc(L(m.texto))}</span></li>`).join('');
 }
 
-const MODULOS = [proximas, avisosPortada, avisosPagina, horariosPagina, navidadPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
+const MODULOS = [proximas, lecturasHoy, horasHoy, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
 async function pintarDatos(){
   pintarTiempo();
   await Promise.all(MODULOS.map(m => m().catch(err => { console.error(err); })));

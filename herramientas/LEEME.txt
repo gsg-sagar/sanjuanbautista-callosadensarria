@@ -5,8 +5,10 @@ HERRAMIENTAS (no forman parte de la web publicada)
                            Antes trae lo que se haya editado desde el panel (Pages CMS).
 3-REGENERAR-PAGINAS.bat    Solo si cambia el menu, el pie o la estructura de una pagina.
 
+LIMPIAR-ARCHIVOS-ANTIGUOS.bat  Solo una vez: borra duplicados antiguos tras la reorganizacion.
 servidor_local.py   Servidor que usan los .bat (sin cache, con puerto libre automatico).
 construir\          Plantillas y programa que generan las paginas .html.
-documentacion\      AYUDA.md (como se edita todo) y PUBLICAR.md (como se publica).
+documentacion\      GUIA-PARROCO.pdf (para el parroco), CONFIGURAR-PANEL.md (montar el panel),
+                     AYUDA.md (como se edita todo) y PUBLICAR.md (como se publica).
 material\           Originales de trabajo (carteles, fotos fuente). No se publican.
 prototipo-anterior\ Copia de la web anterior por si hiciera falta volver atras.

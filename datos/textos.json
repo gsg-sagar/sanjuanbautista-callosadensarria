@@ -1545,9 +1545,9 @@
   "en": "Prayers"
  },
  "orc.lead": {
-  "es": "Las oraciones de siempre, para rezar solo, en familia o en comunidad.",
-  "va": "Les oracions de sempre, per a resar a soles, en família o en comunitat.",
-  "en": "Traditional prayers, to pray alone, with family or in community."
+  "es": "Las oraciones de siempre, para rezar solo, en familia o en comunidad. Muchas tienen también su versión en latín, con lectura en voz alta.",
+  "va": "Les oracions de sempre, per a resar a soles, en família o en comunitat. Moltes tenen també la versió en llatí, amb lectura en veu alta.",
+  "en": "Traditional prayers, to pray alone, with family or in community. Many also include the Latin version, with read-aloud."
  },
  "orc.hoy": {
   "es": "Para hoy",
@@ -1803,5 +1803,145 @@
   "es": "El calendario está ahora en «Horarios y calendario».",
   "va": "El calendari està ara a «Horaris i calendari».",
   "en": "The calendar is now under “Times & calendar”."
+ },
+ "ora.tab.latin": {
+  "es": "En latín",
+  "va": "En llatí",
+  "en": "In Latin"
+ },
+ "lat.titulo": {
+  "es": "Oraciones en latín",
+  "va": "Oracions en llatí",
+  "en": "Prayers in Latin"
+ },
+ "lat.lead": {
+  "es": "Las oraciones de siempre en la lengua de la Iglesia, junto a su versión en castellano. Puedes escucharlas y copiarlas.",
+  "va": "Les oracions de sempre en la llengua de l'Església, al costat de la versió en castellà. Pots escoltar-les i copiar-les.",
+  "en": "Traditional prayers in the language of the Church, alongside their Spanish version. You can listen to and copy them."
+ },
+ "lat.es": {
+  "es": "Castellano",
+  "va": "Castellà",
+  "en": "Spanish"
+ },
+ "lat.la": {
+  "es": "Latín",
+  "va": "Llatí",
+  "en": "Latin"
+ },
+ "lat.escuchar": {
+  "es": "Escuchar",
+  "va": "Escoltar",
+  "en": "Listen"
+ },
+ "lat.parar": {
+  "es": "Parar",
+  "va": "Parar",
+  "en": "Stop"
+ },
+ "lat.copiar": {
+  "es": "Copiar",
+  "va": "Copiar",
+  "en": "Copy"
+ },
+ "lat.copiado": {
+  "es": "Copiado",
+  "va": "Copiat",
+  "en": "Copied"
+ },
+ "lat.fuente": {
+  "es": "Textos: Oraciones Latín-Castellano. La lectura en voz alta usa la voz de tu dispositivo (para el latín, una voz italiana).",
+  "va": "Textos: Oraciones Latín-Castellano. La lectura en veu alta usa la veu del teu dispositiu (per al llatí, una veu italiana).",
+  "en": "Texts: Oraciones Latín-Castellano. Read-aloud uses your device's voice (an Italian voice for Latin)."
+ },
+ "ros.guiado": {
+  "es": "Rezar paso a paso",
+  "va": "Resar pas a pas",
+  "en": "Pray step by step"
+ },
+ "ros.guiadoLead": {
+  "es": "Sigue cada oración y pulsa el círculo al terminarla; en cada decena, pulsa una cuenta por avemaría. La parte en cursiva es la respuesta de todos.",
+  "va": "Seguix cada oració i prem el cercle en acabar-la; en cada desena, prem un compte per avemaria. La part en cursiva és la resposta de tots.",
+  "en": "Follow each prayer and tap the circle when you finish it; in each decade, tap one bead per Hail Mary. The part in italics is everyone's response."
+ },
+ "ros.cerrarGuiado": {
+  "es": "Ver solo los misterios",
+  "va": "Veure només els misteris",
+  "en": "Show only the mysteries"
+ },
+ "ros.paso": {
+  "es": "Paso",
+  "va": "Pas",
+  "en": "Step"
+ },
+ "ros.de": {
+  "es": "de",
+  "va": "de",
+  "en": "of"
+ },
+ "ros.reiniciar": {
+  "es": "Empezar de nuevo",
+  "va": "Començar de nou",
+  "en": "Start again"
+ },
+ "ros.hecho": {
+  "es": "Marcar como rezada",
+  "va": "Marcar com a resada",
+  "en": "Mark as prayed"
+ },
+ "ros.avemarias": {
+  "es": "Diez avemarías",
+  "va": "Deu avemaries",
+  "en": "Ten Hail Marys"
+ },
+ "ros.avemariaN": {
+  "es": "Avemaría",
+  "va": "Avemaria",
+  "en": "Hail Mary"
+ },
+ "ros.inicio": {
+  "es": "Inicio",
+  "va": "Inici",
+  "en": "Beginning"
+ },
+ "ros.medita": {
+  "es": "Se anuncia el misterio y se medita un momento en silencio.",
+  "va": "S'anuncia el misteri i es medita un moment en silenci.",
+  "en": "Announce the mystery and meditate a moment in silence."
+ },
+ "ros.papa": {
+  "es": "Por las intenciones del Papa",
+  "va": "Per les intencions del Papa",
+  "en": "For the Pope's intentions"
+ },
+ "ros.terminado": {
+  "es": "Rosario terminado. ¡Que la Virgen te acompañe!",
+  "va": "Rosari acabat. Que la Mare de Déu t'acompanye!",
+  "en": "Rosary completed. May Our Lady be with you!"
+ },
+ "ros.radio": {
+  "es": "Reza en directo con Radio María: 03:00 · 06:30 · 09:25 · 19:00",
+  "va": "Resa en directe amb Ràdio Maria: 03:00 · 06:30 · 09:25 · 19:00",
+  "en": "Pray live with Radio María: 03:00 · 06:30 · 09:25 · 19:00"
+ },
+ "ros.radioBtn": {
+  "es": "Oír en directo",
+  "va": "Escoltar en directe",
+  "en": "Listen live"
+ },
+ "ros.metodo": {
+  "es": "Método paso a paso inspirado en el Rosario interactivo de Radio María España.",
+  "va": "Mètode pas a pas inspirat en el Rosari interactiu de Ràdio Maria Espanya.",
+  "en": "Step-by-step method inspired by Radio María Spain's interactive Rosary."
+ },
+ "lat.ver": {
+  "es": "Ver en latín",
+  "va": "Veure en llatí",
+  "en": "Show in Latin"
+ },
+ "lat.ocultar": {
+  "es": "Ocultar el latín",
+  "va": "Amagar el llatí",
+  "en": "Hide Latin"
  }
 }

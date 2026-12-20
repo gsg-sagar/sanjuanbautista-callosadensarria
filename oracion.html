@@ -2,6 +2,7 @@
 <html lang="es" data-lit="verde">
 <head>
 <meta charset="utf-8">
+<script>(function(){try{var d=document.documentElement,l=localStorage.getItem('lit');if(l)d.setAttribute('data-lit',l);if(localStorage.getItem('bn')==='1'&&(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))d.setAttribute('data-bn','');}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oración de cada día: lecturas de la misa y Liturgia de las Horas · Parroquia San Juan Bautista, Callosa d'en Sarrià</title>
 <meta name="description" content="Lecturas de la misa del día y Oficio divino (Liturgia de las Horas) para rezar con la Parroquia San Juan Bautista de Callosa d'en Sarrià.">
@@ -149,6 +150,16 @@
       </div>
       <p class="ros-hoy" id="ros-hoy"></p>
       <ol class="ros-misterios" id="ros-misterios"></ol>
+      <div class="ros-acciones">
+        <button type="button" class="btn btn--solido" id="ros-guiar" aria-expanded="false" data-t="ros.guiado">Rezar paso a paso</button>
+        <a class="enlace-flecha flecha" href="https://radiomaria.es/directo/" target="_blank" rel="noopener"><span data-t="ros.radio">Reza en directo con Radio María: 03:00 · 06:30 · 09:25 · 19:00</span></a>
+      </div>
+      <div class="ros-guiado" id="ros-guiado" hidden>
+        <p class="navi-lead" data-t="ros.guiadoLead">Sigue cada oración y pulsa el círculo al terminarla; en cada decena, pulsa una cuenta por avemaría. La parte en cursiva es la respuesta de todos.</p>
+        <div class="ros-progreso" id="ros-progreso"><span id="ros-cuenta"></span><span class="ros-barra"><i id="ros-barra"></i></span><button type="button" class="btn" id="ros-reset" data-t="ros.reiniciar">Empezar de nuevo</button></div>
+        <ol class="ros-pasos-g" id="ros-pasos-g"></ol>
+        <p class="lec-fuente"><span data-t="ros.metodo">Método paso a paso inspirado en el Rosario interactivo de Radio María España.</span></p>
+      </div>
       <p class="lec-fuente" data-t="ros.nota">Los domingos de Adviento y Navidad se suelen rezar los misterios gozosos, y los de Cuaresma, los dolorosos.</p>
       <details class="lec-item"><summary data-t="ros.como">Cómo se reza</summary><ol class="ros-pasos" data-t="ros.pasos_h"><li>Por la señal y acto de contrición.</li><li>Credo, un Padre nuestro, tres Avemarías (por la fe, la esperanza y la caridad) y un Gloria (opcional).</li><li>En cada misterio: se anuncia y se medita un momento; un Padre nuestro, diez Avemarías y un Gloria. Se añade «Oh Jesús mío» y «María, Madre de gracia».</li><li>Al terminar los cinco: Salve, letanías lauretanas y oración final.</li><li>Por las intenciones del Papa: un Padre nuestro, un Avemaría y un Gloria.</li></ol></details>
       <div id="ros-oraciones"></div>
@@ -156,9 +167,10 @@
     </section>
     <section class="oraciones ora-panel" id="oraciones">
       <h2 data-t="orc.titulo">Oraciones</h2>
-      <p class="navi-lead" data-t="orc.lead">Las oraciones de siempre, para rezar solo, en familia o en comunidad.</p>
+      <p class="navi-lead" data-t="orc.lead">Las oraciones de siempre, para rezar solo, en familia o en comunidad. Muchas tienen también su versión en latín, con lectura en voz alta.</p>
       <div id="orc-lista"></div>
       <p class="lec-fuente" id="orc-solo-es"></p>
+      <p class="lec-fuente"><span data-t="lat.fuente">Textos: Oraciones Latín-Castellano. La lectura en voz alta usa la voz de tu dispositivo (para el latín, una voz italiana).</span></p>
     </section>
   </div>
 </section>

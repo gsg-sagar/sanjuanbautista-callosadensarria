@@ -1,0 +1,149 @@
+{
+ "fuente": "Oraciones Latín-Castellano",
+ "oraciones": [
+  {
+   "id": "pater-noster",
+   "titulo": "Padre Nuestro",
+   "latin": "Pater Noster",
+   "es": "Padre nuestro, que estás en el cielo,\n\nsantificado sea tu nombre;\n\nvenga a nosotros tu reino;\n\nhágase tu voluntad en la tierra como en el cielo.\n\nDanos hoy nuestro pan de cada día;\n\nperdona nuestras ofensas,\n\ncomo también nosotros perdonamos\n\na los que nos ofenden;\n\nno nos dejes caer en la tentación,\n\ny líbranos del mal. Amén.",
+   "la": "Pater noster, qui es in caelis,\n\nsanctificetur nomen tuum;\n\nadveniat regnum tuum;\n\nfiat voluntas tua, sicut in caelo, et in terra.\n\nPanem nostrum quotidianum da nobis hodie;\n\net dimitte nobis debita nostra,\n\nsicut et nos dimittimus\n\ndebitoribus nostris;\n\net ne nos inducas in tentationem,\n\nsed libera nos a malo. Amen.",
+   "nota": "Cf. Mt 6, 9–13 · Lc 11, 2–4"
+  },
+  {
+   "id": "ave-maria",
+   "titulo": "Ave María",
+   "latin": "Ave Maria",
+   "es": "Dios te salve, María,\n\nllena eres de gracia,\n\nel Señor es contigo;\n\nbendita tú eres entre todas las mujeres,\n\ny bendito es el fruto de tu vientre, Jesús.\n\nSanta María, Madre de Dios,\n\nruega por nosotros, pecadores,\n\nahora y en la hora de nuestra muerte. Amén.",
+   "la": "Ave, Maria, gratia plena,\n\nDominus tecum;\n\nbenedicta tu in mulieribus,\n\net benedictus fructus ventris tui, Iesus.\n\nSancta Maria, Mater Dei,\n\nora pro nobis peccatoribus,\n\nnunc et in hora mortis nostrae. Amen.",
+   "nota": "Cf. Lc 1, 28. 42"
+  },
+  {
+   "id": "credo",
+   "titulo": "Credo",
+   "latin": "Symbolum Fidei",
+   "es": "Creo en Dios, Padre todopoderoso,\n\nCreador del cielo y de la tierra.\n\nCreo en Jesucristo, su único Hijo, nuestro Señor,\n\nque fue concebido por obra y gracia del Espíritu Santo,\n\nnació de santa María Virgen,\n\npadeció bajo el poder de Poncio Pilato,\n\nfue crucificado, muerto y sepultado,\n\ndescendió a los infiernos,\n\nal tercer día resucitó de entre los muertos,\n\nsubió a los cielos\n\ny está sentado a la derecha de Dios, Padre todopoderoso.\n\nDesde allí ha de venir a juzgar a vivos y muertos.\n\nCreo en el Espíritu Santo,\n\nla santa Iglesia católica,\n\nla comunión de los santos,\n\nel perdón de los pecados,\n\nla resurrección de la carne\n\ny la vida eterna. Amén.",
+   "la": "Credo in Deum Patrem omnipotentem,\n\nCreatorem caeli et terrae.\n\nEt in Iesum Christum, Filium eius unicum, Dominum nostrum,\n\nqui conceptus est de Spiritu Sancto,\n\nnatus ex Maria Virgine,\n\npassus sub Pontio Pilato,\n\ncrucifixus, mortuus et sepultus,\n\ndescendit ad inferos,\n\ntertia die resurrexit a mortuis,\n\nascendit ad caelos,\n\nsedet ad dexteram Dei Patris omnipotentis,\n\ninde venturus est iudicare vivos et mortuos.\n\nCredo in Spiritum Sanctum,\n\nsanctam Ecclesiam catholicam,\n\nsanctorum communionem,\n\nremissionem peccatorum,\n\ncarnis resurrectionem,\n\nvitam aeternam. Amen.",
+   "nota": "Profesión de Fe de la Iglesia"
+  },
+  {
+   "id": "gloria",
+   "titulo": "Gloria",
+   "latin": "Gloria in Excelsis",
+   "es": "Gloria al Padre, y al Hijo, y al Espíritu Santo.\n\nComo era en el principio, ahora y siempre,\n\npor los siglos de los siglos. Amén.",
+   "la": "Gloria Patri, et Filio, et Spiritui Sancto.\n\nSicut erat in principio, et nunc, et semper,\n\net in saecula saeculorum. Amen.",
+   "nota": "Doxología Menor"
+  },
+  {
+   "id": "salve-regina",
+   "titulo": "Salve, Reina",
+   "latin": "Salve Regina",
+   "es": "Dios te salve, Reina y Madre de misericordia,\n\nvida, dulzura y esperanza nuestra;\n\nDios te salve.\n\nA ti llamamos los desterrados hijos de Eva;\n\na ti suspiramos, gimiendo y llorando\n\nen este valle de lágrimas.\n\nEa, pues, Señora, abogada nuestra,\n\nvuelve a nosotros esos tus ojos misericordiosos;\n\ny después de este destierro,\n\nmuéstranos a Jesús, fruto bendito de tu vientre.\n\n¡Oh clementísima, oh piadosa,\n\noh dulce Virgen María! Amén.",
+   "la": "Salve, Regina, Mater misericordiae,\n\nvita, dulcedo et spes nostra, salve.\n\nAd te clamamus, exsules filii Hevae;\n\nad te suspiramus, gementes et flentes\n\nin hac lacrimarum valle.\n\nEia ergo, advocata nostra,\n\nillos tuos misericordes oculos ad nos converte;\n\net Iesum, benedictum fructum ventris tui,\n\nnobis post hoc exsilium ostende.\n\nO clemens, o pia,\n\no dulcis Virgo Maria! Amen.",
+   "nota": "Atribuida a Hermanus Contractus, s. XI"
+  },
+  {
+   "id": "angelus",
+   "titulo": "Ángelus",
+   "latin": "Angelus Domini",
+   "es": "El Ángel del Señor anunció a María,\n\ny concibió por obra del Espíritu Santo.\n\n\nDios te salve, María⬦ (Ave María)\n\n\nHe aquí la esclava del Señor,\n\nhágase en mí según tu palabra.\n\n\nDios te salve, María⬦ (Ave María)\n\n\nY el Verbo se hizo carne,\n\ny habitó entre nosotros.\n\n\nDios te salve, María⬦ (Ave María)\n\n\nRuega por nosotros, santa Madre de Dios,\n\npara que seamos dignos de las promesas de Cristo.",
+   "la": "Angelus Domini nuntiavit Mariae,\n\net concepit de Spiritu Sancto.\n\n\nAve, Maria⬦ (Ave Maria)\n\n\nEcce ancilla Domini,\n\nfiat mihi secundum verbum tuum.\n\n\nAve, Maria⬦ (Ave Maria)\n\n\nEt Verbum caro factum est,\n\net habitavit in nobis.\n\n\nAve, Maria⬦ (Ave Maria)\n\n\nOra pro nobis, sancta Dei Genitrix,\n\nut digni efficiamur promissionibus Christi.",
+   "nota": "Rezo de las horas canónicas · Cf. Lc 1, 26–38"
+  },
+  {
+   "id": "confiteor",
+   "titulo": "Yo Confieso",
+   "latin": "Confiteor",
+   "es": "Yo confieso ante Dios todopoderoso\n\ny ante vosotros, hermanos,\n\nque he pecado mucho\n\nde pensamiento, palabra, obra y omisión.\n\nPor mi culpa, por mi culpa,\n\npor mi grande culpa.\n\nPor eso ruego a santa María, siempre Virgen,\n\na los ángeles, a los santos\n\ny a vosotros, hermanos,\n\nque intercedáis por mí\n\nante Dios, nuestro Señor. Amén.",
+   "la": "Confiteor Deo omnipotenti\n\net vobis, fratres,\n\nquia peccavi nimis\n\ncogitatione, verbo, opere et omissione.\n\nMea culpa, mea culpa,\n\nmea maxima culpa.\n\nIdeo precor beatam Mariam semper Virginem,\n\nomnes Angelos et Sanctos,\n\net vos, fratres,\n\norare pro me\n\nad Dominum Deum nostrum. Amen.",
+   "nota": "Acto penitencial de la Misa"
+  },
+  {
+   "id": "anima-christi",
+   "titulo": "Alma de Cristo",
+   "latin": "Anima Christi",
+   "es": "Alma de Cristo, santifícame.\n\nCuerpo de Cristo, sálvame.\n\nSangre de Cristo, embriágame.\n\nAgua del costado de Cristo, lávame.\n\nPasión de Cristo, confórtame.\n\n¡Oh, buen Jesús!, óyeme.\n\nDentro de tus llagas, escóndeme.\n\nNo permitas que me aparte de Ti.\n\nDel enemigo malo, defiéndeme.\n\nEn la hora de mi muerte, llámame.\n\nY mándame ir a Ti.\n\nPara que con tus santos te alabe.\n\nPor los siglos de los siglos. Amén.",
+   "la": "Anima Christi, sanctifica me.\n\nCorpus Christi, salva me.\n\nSanguis Christi, inebria me.\n\nAqua lateris Christi, lava me.\n\nPassio Christi, conforta me.\n\nO bone Iesu, exaudi me.\n\nIntra tua vulnera absconde me.\n\nNe permittas me separari a te.\n\nAb hoste maligno defende me.\n\nIn hora mortis meae voca me.\n\nEt iube me venire ad te,\n\nut cum Sanctis tuis laudem te\n\nin saecula saeculorum. Amen.",
+   "nota": "Siglo XIV · A menudo rezada tras la Comunión"
+  },
+  {
+   "id": "sub-tuum",
+   "titulo": "Bajo tu amparo",
+   "latin": "Sub Tuum Praesidium",
+   "es": "Bajo tu amparo nos acogemos,\n\nsanta Madre de Dios;\n\nno deseches las súplicas\n\nque te dirigimos en nuestras necesidades,\n\nantes bien, líbranos de todo peligro,\n\n¡oh siempre Virgen, gloriosa y bendita!",
+   "la": "Sub tuum praesidium confugimus,\n\nsancta Dei Genitrix;\n\nnostras deprecationes ne despicias\n\nin necessitatibus nostris,\n\nsed a periculis cunctis\n\nlibera nos semper,\n\nVirgo gloriosa et benedicta.",
+   "nota": "La oración mariana más antigua conocida (siglo III)"
+  },
+  {
+   "id": "memorare",
+   "titulo": "Acordaos",
+   "latin": "Memorare",
+   "es": "Acuérdate, ¡oh piadosísima Virgen María!,\n\nque jamás se ha oído decir\n\nque ninguno de los que han acudido a tu protección,\n\nimplorando tu asistencia y reclamando tu socorro,\n\nhaya sido desamparado.\n\nAnimado por esta confianza, a ti acudo, Madre,\n\nVirgen de las vírgenes, y gimiendo bajo el peso de mis pecados\n\nme atrevo a comparecer ante ti.\n\nMadre de Dios, no deseches mis súplicas,\n\nantes bien, escúchalas y acógelas benignamente. Amén.",
+   "la": "Memorare, O piissima Virgo Maria,\n\nnon esse auditum a saeculo,\n\nquemquam ad tua currentem praesidia,\n\ntua implorantem auxilia, tua petentem suffragia,\n\nesse derelictum.\n\nEgo tali animatus confidentia,\n\nad te, Virgo Virginum, Mater, curro,\n\nad te venio, coram te gemens peccator assisto.\n\nNoli, Mater Verbi, verba mea despicere;\n\nsed audi propitia et exaudi. Amen.",
+   "nota": "Atribuida a San Bernardo de Claraval"
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat",
+   "latin": "Canticum Beatae Mariae Virginis",
+   "es": "Proclama mi alma la grandeza del Señor,\n\nse alegra mi espíritu en Dios, mi salvador;\n\nporque ha mirado la humillación de su esclava.\n\nDesde ahora me felicitarán todas las generaciones,\n\nporque el Poderoso ha hecho obras grandes por mí:\n\nsu nombre es santo,\n\ny su misericordia llega a sus fieles de generación en generación.\n\nÉl hace proezas con su brazo:\n\ndispersa a los soberbios de corazón,\n\nderriba del trono a los poderosos y enaltece a los humildes,\n\na los hambrientos los colma de bienes y a los ricos los despide vacíos.\n\nAuxilia a Israel, su siervo, acordándose de la misericordia · como lo había prometido a nuestros padres · en favor de Abrahán y su descendencia por siempre.",
+   "la": "Magnificat anima mea Dominum,\n\net exsultavit spiritus meus in Deo salutari meo,\n\nquia respexit humilitatem ancillae suae.\n\nEcce enim ex hoc beatam me dicent omnes generationes,\n\nquia fecit mihi magna, qui potens est,\n\net sanctum nomen eius,\n\net misericordia eius in progenies et progenies\n\ntimentibus eum.\n\nFecit potentiam in brachio suo,\n\ndispersit superbos mente cordis sui;\n\ndeposuit potentes de sede\n\net exaltavit humiles;\n\nesurientes implevit bonis\n\net divites dimisit inanes.\n\nSuscepit Israel puerum suum,\n\nrecordatus misericordiae suae,\n\nsicut locutus est ad patres nostros,\n\nAbraham et semini eius in saecula.",
+   "nota": "Cf. Lc 1, 46-55"
+  },
+  {
+   "id": "veni-creator",
+   "titulo": "Ven Espíritu Creador",
+   "latin": "Veni Creator Spiritus",
+   "es": "Ven, Espíritu Creador,\n\nvisita las almas de tus fieles\n\ny llena de la divina gracia los corazones,\n\nque Tú mismo creaste.\n\nTú eres nuestro Consolador,\n\ndon de Dios Altísimo,\n\nfuente viva, fuego, caridad\n\ny espiritual unción.",
+   "la": "Veni, Creator Spiritus,\n\nmentes tuorum visita,\n\nimple superna gratia,\n\nquae tu creasti, pectora.\n\nQui diceris Paraclitus,\n\naltissimi donum Dei,\n\nfons vivus, ignis, caritas,\n\net spiritalis unctio.",
+   "nota": "Himno de Vísperas en Pentecostés (Rábano Mauro, s. IX)"
+  },
+  {
+   "id": "requiem",
+   "titulo": "Descanso Eterno",
+   "latin": "Requiem Aeternam",
+   "es": "Dales, Señor, el descanso eterno,\n\ny brille para ellos la luz perpetua.\n\nQue descansen en paz. Amén.",
+   "la": "Requiem aeternam dona eis, Domine,\n\net lux perpetua luceat eis.\n\nRequiescant in pace. Amen.",
+   "nota": "Oración por los difuntos"
+  },
+  {
+   "id": "signum-crucis",
+   "titulo": "Señal de la Cruz",
+   "latin": "Signum Crucis",
+   "es": "Por la señal de la Santa Cruz,\n\nde nuestros enemigos\n\nlíbranos, Señor, Dios nuestro.\n\nEn el nombre del Padre,\n\ny del Hijo,\n\ny del Espíritu Santo. Amén.",
+   "la": "Per signum Sanctae Crucis,\n\nde inimicis nostris\n\nlibera nos, Domine, Deus noster.\n\nIn nomine Patris,\n\net Filii,\n\net Spiritus Sancti. Amen.",
+   "nota": "Gesto litúrgico fundamental"
+  },
+  {
+   "id": "acto-contricion",
+   "titulo": "Acto de Contrición",
+   "latin": "Actus Contritionis",
+   "es": "Señor mío Jesucristo,\n\nDios y Hombre verdadero,\n\nme pesa de todo corazón de haber pecado,\n\nporque con el pecado ofendí a un Dios tan bueno\n\ny tan grande como Vos.\n\nAntes morir que pecar,\n\ny propósito firme de no volver a pecar,\n\nde confesarme y de cumplir la penitencia.\n\nAmén.",
+   "la": "Domine mi Iesu Christe,\n\nDeus et Homo vere,\n\nme toto corde paenitet peccasse,\n\nquia peccando offendi Deum tam bonum\n\net tam magnum.\n\nPotius mori quam peccare\n\nfirmiterque propono amplius non peccare,\n\nconfiteri et paenitentiam implere.\n\nAmen.",
+   "nota": "Sacramento de la Reconciliación"
+  },
+  {
+   "id": "angel-guarda",
+   "titulo": "Ángel de la Guarda",
+   "latin": "Angele Dei",
+   "es": "Ángel de Dios,\n\nque eres mi custodio,\n\npues la bondad divina\n\nme ha encomendado a ti,\n\nilúmíname, guárdame,\n\ndeféndeme y gobiérname. Amén.",
+   "la": "Angele Dei,\n\nqui custos es mei,\n\nme, tibi commissum\n\npietate superna,\n\nillumina, custodi,\n\nrege et guberna. Amen.",
+   "nota": "Oración infantil clásica"
+  },
+  {
+   "id": "regina-caeli",
+   "titulo": "Reina del Cielo",
+   "latin": "Regina Caeli",
+   "es": "Reina del cielo, alégrate, aleluya,\n\nporque el que mereciste llevar en tu seno, aleluya,\n\nha resucitado, según predijo, aleluya.\n\nRuega a Dios por nosotros, aleluya.\n\n\nGoézate y alégrate, Virgen María, aleluya,\n\nporque ha resucitado verdaderamente el Señor, aleluya.",
+   "la": "Regina caeli, laetare, alleluia,\n\nquia quem meruisti portare, alleluia,\n\nresurrexit, sicut dixit, alleluia.\n\nOra pro nobis Deum, alleluia.\n\n\nGaude et laetare, Virgo Maria, alleluia,\n\nquia surrexit Dominus vere, alleluia.",
+   "nota": "Antífona mariana del Tiempo Pascual"
+  },
+  {
+   "id": "tantum-ergo",
+   "titulo": "Tantum Ergo",
+   "latin": "Hymnus Eucharisticus",
+   "es": "Adoremos, pues, postrados\n\ntan augusto sacramento;\n\ny el antiguo documento\n\nceda al nuevo ritual;\n\npreste la fe su obsequio\n\ndonde no bastan los sentidos.\n\n\nAl Padre y al Hijo\n\nsea loor y gloria,\n\ny también al Espíritu Santo;\n\na la Trinidad eterna,\n\nhonor, alabanza y poder. Amén.",
+   "la": "Tantum ergo Sacramentum\n\nveneremur cernui,\n\net antiquum documentum\n\nnovo cedat ritui;\n\npraestet fides supplementum\n\nsensuum defectui.\n\n\nGenitori Genitoque\n\nlaus et iubilatio,\n\nsalus, honor, virtus quoque\n\nsit et benedictio;\n\nprocedenti ab utroque\n\ncompar sit laudatio. Amen.",
+   "nota": "Santo Tomás de Aquino · Himno eucarístico del Corpus Christi"
+  }
+ ]
+}

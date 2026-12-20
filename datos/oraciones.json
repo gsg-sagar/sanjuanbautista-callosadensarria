@@ -5,31 +5,38 @@
    "oraciones": [
     {
      "titulo": "Por la señal",
-     "texto": "Por la señal de la santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+     "texto": "Por la señal de la santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+     "latin": "signum-crucis"
     },
     {
      "titulo": "Padre nuestro",
-     "texto": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+     "texto": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.",
+     "latin": "pater-noster"
     },
     {
      "titulo": "Avemaría",
-     "texto": "Dios te salve, María, llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+     "texto": "Dios te salve, María, llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.",
+     "latin": "ave-maria"
     },
     {
      "titulo": "Gloria",
-     "texto": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+     "texto": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.",
+     "latin": "gloria"
     },
     {
      "titulo": "Credo",
-     "texto": "Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+     "texto": "Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén.",
+     "latin": "credo"
     },
     {
      "titulo": "Yo confieso",
-     "texto": "Yo confieso ante Dios todopoderoso y ante vosotros, hermanos, que he pecado mucho de pensamiento, palabra, obra y omisión. Por mi culpa, por mi culpa, por mi gran culpa. Por eso ruego a santa María, siempre Virgen, a los ángeles, a los santos y a vosotros, hermanos, que intercedáis por mí ante Dios, nuestro Señor. Amén."
+     "texto": "Yo confieso ante Dios todopoderoso y ante vosotros, hermanos, que he pecado mucho de pensamiento, palabra, obra y omisión. Por mi culpa, por mi culpa, por mi gran culpa. Por eso ruego a santa María, siempre Virgen, a los ángeles, a los santos y a vosotros, hermanos, que intercedáis por mí ante Dios, nuestro Señor. Amén.",
+     "latin": "confiteor"
     },
     {
      "titulo": "Acto de contrición",
-     "texto": "Señor mío Jesucristo, Dios y Hombre verdadero, Creador, Padre y Redentor mío; por ser vos quien sois, bondad infinita, y porque os amo sobre todas las cosas, me pesa de todo corazón haberos ofendido; también me pesa porque podéis castigarme con las penas del infierno. Ayudado de vuestra divina gracia, propongo firmemente nunca más pecar, confesarme y cumplir la penitencia que me fuere impuesta. Amén."
+     "texto": "Señor mío Jesucristo, Dios y Hombre verdadero, Creador, Padre y Redentor mío; por ser vos quien sois, bondad infinita, y porque os amo sobre todas las cosas, me pesa de todo corazón haberos ofendido; también me pesa porque podéis castigarme con las penas del infierno. Ayudado de vuestra divina gracia, propongo firmemente nunca más pecar, confesarme y cumplir la penitencia que me fuere impuesta. Amén.",
+     "latin": "acto-contricion"
     }
    ]
   },
@@ -40,25 +47,35 @@
      "titulo": "Ángelus",
      "texto": "℣. El ángel del Señor anunció a María.\n℟. Y concibió por obra del Espíritu Santo.\nDios te salve, María…\n℣. He aquí la esclava del Señor.\n℟. Hágase en mí según tu palabra.\nDios te salve, María…\n℣. Y el Verbo se hizo carne.\n℟. Y habitó entre nosotros.\nDios te salve, María…\n℣. Ruega por nosotros, santa Madre de Dios.\n℟. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo.\nOremos. Derrama, Señor, tu gracia en nuestros corazones, para que, habiendo conocido por el anuncio del ángel la encarnación de tu Hijo, lleguemos por su pasión y su cruz a la gloria de la resurrección. Por Jesucristo, nuestro Señor. Amén.",
      "fuera_de": "pascua",
-     "nota": "Se reza al mediodía (fuera del tiempo de Pascua)."
+     "nota": "Se reza al mediodía (fuera del tiempo de Pascua).",
+     "latin": "angelus"
     },
     {
      "titulo": "Regina Coeli",
      "texto": "Reina del cielo, alégrate; aleluya.\nPorque el que mereciste llevar en tu seno; aleluya.\nHa resucitado, según predijo; aleluya.\nRuega por nosotros a Dios; aleluya.\n℣. Gózate y alégrate, Virgen María; aleluya.\n℟. Porque en verdad ha resucitado el Señor; aleluya.\nOremos. Oh Dios, que por la resurrección de tu Hijo, nuestro Señor Jesucristo, has llenado el mundo de alegría, concédenos, por intercesión de su Madre, la Virgen María, llegar a alcanzar los gozos eternos. Por Jesucristo, nuestro Señor. Amén.",
      "solo_en": "pascua",
-     "nota": "Sustituye al Ángelus en el tiempo de Pascua."
+     "nota": "Sustituye al Ángelus en el tiempo de Pascua.",
+     "latin": "regina-caeli"
     },
     {
      "titulo": "Salve",
-     "texto": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y, después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!\n℣. Ruega por nosotros, santa Madre de Dios.\n℟. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén."
+     "texto": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y, después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!\n℣. Ruega por nosotros, santa Madre de Dios.\n℟. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén.",
+     "latin": "salve-regina"
     },
     {
      "titulo": "Bajo tu amparo",
-     "texto": "Bajo tu amparo nos acogemos, santa Madre de Dios; no deseches las súplicas que te dirigimos en nuestras necesidades, antes bien, líbranos de todo peligro, ¡oh Virgen gloriosa y bendita!"
+     "texto": "Bajo tu amparo nos acogemos, santa Madre de Dios; no deseches las súplicas que te dirigimos en nuestras necesidades, antes bien, líbranos de todo peligro, ¡oh Virgen gloriosa y bendita!",
+     "latin": "sub-tuum"
     },
     {
      "titulo": "Acordaos",
-     "texto": "Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorando vuestra asistencia y reclamando vuestro socorro, haya sido abandonado de vos. Animado con esta confianza, a vos también acudo, oh Madre, Virgen de las vírgenes, y, aunque gimiendo bajo el peso de mis pecados, me atrevo a comparecer ante vuestra presencia soberana. No desechéis, oh Madre de Dios, mis humildes súplicas; antes bien, escuchadlas y acogedlas benignamente. Amén."
+     "texto": "Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorando vuestra asistencia y reclamando vuestro socorro, haya sido abandonado de vos. Animado con esta confianza, a vos también acudo, oh Madre, Virgen de las vírgenes, y, aunque gimiendo bajo el peso de mis pecados, me atrevo a comparecer ante vuestra presencia soberana. No desechéis, oh Madre de Dios, mis humildes súplicas; antes bien, escuchadlas y acogedlas benignamente. Amén.",
+     "latin": "memorare"
+    },
+    {
+     "titulo": "Magníficat",
+     "texto": "Proclama mi alma la grandeza del Señor,\nse alegra mi espíritu en Dios, mi salvador;\nporque ha mirado la humillación de su esclava.\nDesde ahora me felicitarán todas las generaciones,\nporque el Poderoso ha hecho obras grandes por mí:\nsu nombre es santo,\ny su misericordia llega a sus fieles de generación en generación.\nÉl hace proezas con su brazo:\ndispersa a los soberbios de corazón,\nderriba del trono a los poderosos y enaltece a los humildes,\na los hambrientos los colma de bienes y a los ricos los despide vacíos.\nAuxilia a Israel, su siervo, acordándose de la misericordia · como lo había prometido a nuestros padres · en favor de Abrahán y su descendencia por siempre.",
+     "latin": "magnificat"
     }
    ]
   },
@@ -70,8 +87,14 @@
      "texto": "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor.\n℣. Envía tu Espíritu y serán creados.\n℟. Y renovarás la faz de la tierra.\nOremos. Oh Dios, que has instruido los corazones de tus fieles con la luz del Espíritu Santo, concédenos que, guiados por este mismo Espíritu, obremos rectamente y gocemos siempre de su consuelo. Por Jesucristo, nuestro Señor. Amén."
     },
     {
+     "titulo": "Ven, Espíritu Creador",
+     "texto": "Ven, Espíritu Creador,\nvisita las almas de tus fieles\ny llena de la divina gracia los corazones,\nque Tú mismo creaste.\nTú eres nuestro Consolador,\ndon de Dios Altísimo,\nfuente viva, fuego, caridad\ny espiritual unción.",
+     "latin": "veni-creator"
+    },
+    {
      "titulo": "Alma de Cristo",
-     "texto": "Alma de Cristo, santifícame.\nCuerpo de Cristo, sálvame.\nSangre de Cristo, embriágame.\nAgua del costado de Cristo, lávame.\nPasión de Cristo, confórtame.\n¡Oh buen Jesús, óyeme!\nDentro de tus llagas, escóndeme.\nNo permitas que me aparte de ti.\nDel maligno enemigo, defiéndeme.\nEn la hora de mi muerte, llámame\ny mándame ir a ti,\npara que con tus santos te alabe\npor los siglos de los siglos. Amén."
+     "texto": "Alma de Cristo, santifícame.\nCuerpo de Cristo, sálvame.\nSangre de Cristo, embriágame.\nAgua del costado de Cristo, lávame.\nPasión de Cristo, confórtame.\n¡Oh buen Jesús, óyeme!\nDentro de tus llagas, escóndeme.\nNo permitas que me aparte de ti.\nDel maligno enemigo, defiéndeme.\nEn la hora de mi muerte, llámame\ny mándame ir a ti,\npara que con tus santos te alabe\npor los siglos de los siglos. Amén.",
+     "latin": "anima-christi"
     },
     {
      "titulo": "Comunión espiritual",
@@ -79,7 +102,8 @@
     },
     {
      "titulo": "Ángel de la guarda",
-     "texto": "Ángel de mi guarda, dulce compañía, no me desampares ni de noche ni de día, hasta que me pongas en paz y alegría con todos los santos, Jesús, José y María. Amén."
+     "texto": "Ángel de mi guarda, dulce compañía, no me desampares ni de noche ni de día, hasta que me pongas en paz y alegría con todos los santos, Jesús, José y María. Amén.",
+     "latin": "angel-guarda"
     },
     {
      "titulo": "Bendición de la mesa",
@@ -87,7 +111,13 @@
     },
     {
      "titulo": "Por los difuntos",
-     "texto": "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua. Descansen en paz. Amén."
+     "texto": "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua. Descansen en paz. Amén.",
+     "latin": "requiem"
+    },
+    {
+     "titulo": "Tantum ergo",
+     "texto": "Adoremos, pues, postrados\ntan augusto sacramento;\ny el antiguo documento\nceda al nuevo ritual;\npreste la fe su obsequio\ndonde no bastan los sentidos.\nAl Padre y al Hijo\nsea loor y gloria,\ny también al Espíritu Santo;\na la Trinidad eterna,\nhonor, alabanza y poder. Amén.",
+     "latin": "tantum-ergo"
     }
    ]
   }

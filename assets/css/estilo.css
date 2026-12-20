@@ -775,3 +775,45 @@ body[data-panel="habitual"] .cal-filtros,body[data-panel="ano"] .cal-filtros{dis
 #habitual .herramienta-pagina{float:right;margin:0 0 1rem 1rem}
 @media (max-width:40rem){#habitual .herramienta-pagina{float:none;margin:0 0 1rem}}
 @media print{body[data-pagina="horarios"] .ora-panel:not(#habitual){display:none!important}body[data-pagina="horarios"] #habitual{display:block!important}}
+
+/* Rosario paso a paso */
+.ros-acciones{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin:.4rem 0 1.4rem}
+.ros-progreso{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:1rem;padding:.7rem 0;background:var(--cal);border-bottom:1px solid var(--linea);margin-bottom:1rem}
+.ros-progreso #ros-cuenta{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2);white-space:nowrap}
+.ros-barra{flex:1;height:6px;background:var(--linea);border-radius:3px;overflow:hidden}
+.ros-barra i{display:block;height:100%;width:0;background:var(--cupula);transition:width .3s}
+.ros-progreso .btn{padding:.45rem .8rem;font-size:.75rem}
+.ros-pasos-g{list-style:none;margin:0;padding:0;max-width:44rem}
+.ros-grupo{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cupula);font-weight:600;margin:2rem 0 .4rem;padding-left:3rem}
+.paso-g{display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.8rem;padding:.8rem 0;border-top:1px solid var(--linea)}
+.paso-g h3{margin:.15rem 0 .35rem;font-size:1.08rem}
+.paso-g p{margin:.2rem 0;line-height:1.6}
+.paso-g .resp-todos{color:var(--tinta-2)}
+.paso-g.misterio h3{font-size:1.3rem}
+.paso-g.hecho .paso-txt{opacity:.62}
+.icono-g{width:1.9rem;height:1.9rem;border-radius:50%;border:2px solid var(--cupula);background:transparent;cursor:pointer;margin-top:.1rem;padding:0;position:relative}
+span.icono-g{cursor:default;border-style:dotted}
+.paso-g.hecho .icono-g{background:var(--cupula)}
+.paso-g.hecho .icono-g::after{content:"";position:absolute;left:.55rem;top:.28rem;width:.45rem;height:.85rem;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cuentas{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 .2rem}
+.cuenta{width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid var(--cupula);background:transparent;color:var(--tinta-2);font:inherit;font-size:.85rem;cursor:pointer}
+.cuenta.on{background:var(--cupula);color:#fff}
+.ros-fin{margin:1.6rem 0;padding:1rem 1.2rem;border:1px solid var(--cupula);font-style:italic}
+html[data-bn][data-bn][data-bn] .cuenta.on,html[data-bn][data-bn][data-bn] .paso-g.hecho .icono-g{background:#a9b7ee;color:#000}
+html[data-bn][data-bn][data-bn] .paso-g.hecho .icono-g::after{border-color:#000}
+/* Oraciones en latín */
+.lat summary .lat-tit{font-weight:400;color:var(--tinta-2);margin-left:.4rem}
+.lat-cols{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 2.4rem;padding:.4rem 0 1rem}
+.lat-cab{display:flex;align-items:center;gap:.4rem;margin-bottom:.4rem}
+.lat-cab .rotulo{margin-right:auto}
+.lat-btn{width:2.1rem;height:2.1rem;display:inline-grid;place-items:center;border:1px solid var(--linea);border-radius:50%;background:transparent;color:var(--tinta);cursor:pointer}
+.lat-btn:hover{border-color:var(--cupula)}
+.lat-btn.sonando,.lat-btn.ok{background:var(--cupula);border-color:var(--cupula);color:#fff}
+.lat-col p{line-height:1.65;margin:.3rem 0}
+.lat-col[lang="la"] p{font-style:italic}
+@media (max-width:44rem){.lat-cols{grid-template-columns:1fr}}
+/* latín dentro de Oraciones */
+.lat-ver{display:inline-flex;align-items:center;gap:.4em;margin:.4rem 0 .2rem;padding:.35em .9em;font:inherit;font-size:.9rem;color:var(--tinta);background:transparent;border:1px solid currentColor;border-radius:999px;cursor:pointer;opacity:.85}
+.lat-ver:hover,.lat-ver[aria-expanded="true"]{opacity:1}
+.lat-ver:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.lec-texto .lat-cols{margin-top:1rem}

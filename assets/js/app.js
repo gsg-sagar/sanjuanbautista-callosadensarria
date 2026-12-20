@@ -139,7 +139,7 @@ function fechasLiturgicas(desde){
 }
 function pintarTiempo(){
   const hoy = ahoraMadrid(), tl = tiempoLiturgico(hoy);
-  document.documentElement.dataset.lit = COLOR[tl];
+  document.documentElement.dataset.lit = COLOR[tl]; store.set('lit', COLOR[tl]);
   const el = $('#dia-lit');
   if (el) el.innerHTML = `${esc(detalleLiturgico(hoy))}<span class="fecha-lit"> · ${esc(cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' })))}</span>`;
 }
@@ -383,6 +383,7 @@ function serieDelDia(d){
   if (dow === 0) return (tl === 'adviento' || tl === 'navidad') ? 'gozosos' : tl === 'cuaresma' ? 'dolorosos' : 'gloriosos';
   return ['gloriosos', 'gozosos', 'dolorosos', 'gloriosos', 'luminosos', 'dolorosos', 'gozosos'][dow];
 }
+let ROS_SERIE = null, ROS_GUIADO = null;
 async function rosarioPagina(){
   const sec = $('#rosario'); if (!sec) return;
   const R = await cargar('rosario'); if (!R || !R.series) return;
@@ -390,7 +391,7 @@ async function rosarioPagina(){
   const ord = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto'];
   const tabs = $$('#ros-tabs button');
   const mostrar = k => {
-    const S = R.series[k];
+    const S = R.series[k]; ROS_SERIE = k; if (ROS_GUIADO) ROS_GUIADO(k);
     tabs.forEach(b => b.setAttribute('aria-selected', String(b.dataset.serie === k)));
     $('#ros-hoy').textContent = (k === hoySerie ? t('ros.hoyToca') + ' ' + t('ros.' + k).toLowerCase() : t('ros.' + k)) + ' (' + S.dias + ').';
     $('#ros-misterios').innerHTML = S.misterios.map((m, i) => `<li><span class="ros-ord">${ord[i]} ${esc(t('ros.misterio'))}</span><b>${esc(m.nombre)}</b><span class="ros-meta">${esc(m.cita)} · ${esc(t('ros.fruto'))}: ${esc(m.fruto)}</span></li>`).join('');
@@ -431,15 +432,55 @@ async function oracionPestanas(){
 }
 async function oracionesPagina(){
   const caja = $('#orc-lista'); if (!caja) return;
-  const O = await cargar('oraciones'); if (!O || !O.grupos) return;
+  const [O, D] = await Promise.all([cargar('oraciones'), cargar('latin').catch(() => null)]); if (!O || !O.grupos) return;
+  const LAT = {}; ((D && D.oraciones) || []).forEach(x => LAT[x.id] = x);
   const tl = tiempoLiturgico(dia0(ahoraMadrid()));
   const par = s => s.split('\n').map(x => esc(x).replace(/^(℣\.|℟\.)/, '<span class="rubrica">$1</span>')).join('<br>');
+  const parL = s => s.split(/\n\s*\n/).map(b => `<p>${esc(b).replace(/\n/g, '<br>')}</p>`).join('');
+  const ico = '<svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>';
+  const icoC = '<svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+  const habla = 'speechSynthesis' in window;
+  const col = (o, lg) => `<div class="lat-col"${lg === 'la' ? ' lang="la"' : ''}><div class="lat-cab"><span class="rotulo">${esc(t('lat.' + lg))}</span>
+      ${habla ? `<button type="button" class="lat-btn" data-voz="${lg}" data-id="${esc(o.id)}" aria-label="${esc(t('lat.escuchar'))}: ${esc(t('lat.' + lg))}">${ico}</button>` : ''}
+      <button type="button" class="lat-btn" data-copia="${lg}" data-id="${esc(o.id)}" aria-label="${esc(t('lat.copiar'))}: ${esc(t('lat.' + lg))}">${icoC}</button></div>${parL(o[lg])}</div>`;
   caja.innerHTML = O.grupos.map(g => `<h3 class="rotulo">${esc(g.titulo)}</h3>` + g.oraciones.map(o => {
     const hoy = (o.solo_en && o.solo_en === tl) || (o.fuera_de && o.fuera_de !== tl);
     const marca = (o.solo_en || o.fuera_de) && hoy ? ` <span class="orc-hoy">${esc(t('orc.hoy'))}</span>` : '';
-    return `<details class="lec-item"><summary><span>${esc(o.titulo)}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}<p>${par(o.texto)}</p></div></details>`;
+    const la = o.latin && LAT[o.latin];
+    const tit = la ? ` <em class="lat-tit" lang="la">${esc(la.latin)}</em>` : '';
+    const extra = la ? `<button type="button" class="lat-ver" aria-expanded="false" aria-controls="latc-${esc(la.id)}">${esc(t('lat.ver'))}</button>
+      <div class="lat-cols" id="latc-${esc(la.id)}" hidden>${col(la, 'es')}${col(la, 'la')}</div>` : '';
+    return `<details class="lec-item${la ? ' lat' : ''}"${la ? ` id="lat-${esc(la.id)}"` : ''}><summary><span>${esc(o.titulo)}${tit}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}<p>${par(o.texto)}</p>${extra}</div></details>`;
   }).join('')).join('');
   $('#orc-solo-es').textContent = t('ros.soloEs');
+  const voz = lg => {
+    const vs = speechSynthesis.getVoices(), pref = lg === 'la' ? ['it-IT', 'it'] : ['es-ES', 'es'];
+    return vs.find(v => v.lang === pref[0]) || vs.find(v => v.lang.toLowerCase().startsWith(pref[1])) || null;
+  };
+  let activo = null;
+  caja.addEventListener('click', async e => {
+    const v = e.target.closest('.lat-ver');
+    if (v){
+      const c = document.getElementById(v.getAttribute('aria-controls')), abre = c.hidden;
+      c.hidden = !abre; v.setAttribute('aria-expanded', abre); v.textContent = t(abre ? 'lat.ocultar' : 'lat.ver');
+      return;
+    }
+    const b = e.target.closest('.lat-btn'); if (!b) return;
+    const o = LAT[b.dataset.id];
+    if (b.dataset.copia){
+      try { await navigator.clipboard.writeText(o[b.dataset.copia]); const prev = b.getAttribute('aria-label'); b.classList.add('ok'); b.setAttribute('aria-label', t('lat.copiado')); setTimeout(() => { b.classList.remove('ok'); b.setAttribute('aria-label', prev); }, 1500); } catch(err){}
+      return;
+    }
+    if (activo === b){ speechSynthesis.cancel(); b.classList.remove('sonando'); activo = null; return; }
+    speechSynthesis.cancel(); if (activo) activo.classList.remove('sonando');
+    const u = new SpeechSynthesisUtterance(o[b.dataset.voz].replace(/\n+/g, ' '));
+    const lg = b.dataset.voz, vz = voz(lg); if (vz) u.voice = vz; u.lang = vz ? vz.lang : (lg === 'la' ? 'it-IT' : 'es-ES'); u.rate = .9;
+    u.onend = u.onerror = () => { b.classList.remove('sonando'); if (activo === b) activo = null; };
+    activo = b; b.classList.add('sonando'); speechSynthesis.speak(u);
+  });
+  if (habla) speechSynthesis.getVoices();
+  const h = location.hash.slice(1), d = h && h.startsWith('lat-') && document.getElementById(h);
+  if (d){ const tab = $('.ora-nav a[data-panel="oraciones"]'); if (tab && document.body.dataset.panel !== 'oraciones') tab.click(); d.open = true; d.scrollIntoView({ block:'start' }); }
 }
 /* ---------- intención del Papa del mes (datos/intenciones.json) ---------- */
 async function intencionPapa(){
@@ -504,6 +545,94 @@ async function appInstalable(){
   btn.addEventListener('click', async () => { if (!aviso) return; aviso.prompt(); await aviso.userChoice.catch(() => null); aviso = null; pie.hidden = true; });
   window.addEventListener('appinstalled', () => { pie.hidden = true; });
 }
+/* ---------- rosario paso a paso (método del Rosario interactivo de Radio María) ---------- */
+function partirGuia(texto, corte){
+  if (texto.includes('\n')){ const [a, ...b] = texto.split('\n'); return [a, b.join('\n')]; }
+  const i = corte ? texto.indexOf(corte) : -1;
+  return i > 0 ? [texto.slice(0, i).trim(), texto.slice(i).trim()] : [texto, ''];
+}
+async function rosarioGuiado(){
+  const caja = $('#ros-guiado'), btn = $('#ros-guiar'); if (!caja || !btn) return;
+  const R = await cargar('rosario'), O = R.oraciones, Lt = R.letanias;
+  const ord = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto'];
+  const CORTE = { padrenuestro:'Danos hoy', avemaria:'Santa María', gloria:'Como era' };
+  const P = k => { const [g, r] = partirGuia(O[k][1], CORTE[k]); return { titulo:O[k][0], g, r }; };
+  const construir = serie => {
+    const S = R.series[serie], pasos = [];
+    pasos.push({ grupo:t('ros.inicio'), ...P('senal') }, P('contricion'), P('apertura1'), P('apertura2'), P('gloria'));
+    S.misterios.forEach((m, i) => {
+      pasos.push({ tipo:'misterio', grupo:`${ord[i]} ${t('ros.misterio')}`, titulo:m.nombre, g:t('ros.medita'), meta:`${m.cita} · ${t('ros.fruto')}: ${m.fruto}` });
+      pasos.push(P('padrenuestro'), { tipo:'aves', ...P('avemaria'), titulo:t('ros.avemarias') }, P('gloria'), P('maria'), P('fatima'));
+    });
+    pasos.push({ tipo:'letanias', grupo:t('ros.letanias'), titulo:t('ros.letanias') }, P('oracionFinal'));
+    pasos.push({ grupo:t('ros.papa'), ...P('padrenuestro') }, { ...P('avemaria'), titulo:t('ros.avemariaN') }, P('gloria'));
+    pasos.push(P('salve'), P('jaculatoria'));
+    return pasos;
+  };
+  const clave = serie => 'rosario-' + iso(dia0(ahoraMadrid())) + '-' + serie;
+  let serie = null, pasos = [], estado = [];
+  const guardar = () => store.set(clave(serie), JSON.stringify(estado));
+  const fila = x => { const [a, b] = x.split('|'); return `<li>${esc(a)} <em>${esc(b)}</em></li>`; };
+  const letHtml = () => `<ul class="letanias">${Lt.inicio.map(fila).join('')}${Lt.invocaciones.map(i => `<li>${esc(i)}, <em>${esc(Lt.respuesta)}</em></li>`).join('')}${Lt.final.map(fila).join('')}</ul>`;
+  const texto = p => `<p>${esc(p.g).replace(/\n/g, '<br>')}${p.r ? `<br><em class="resp-todos">${esc(p.r).replace(/\n/g, '<br>')}</em>` : ''}</p>`;
+  const pintar = () => {
+    const ol = $('#ros-pasos-g');
+    ol.innerHTML = pasos.map((p, i) => {
+      const hecho = p.tipo === 'aves' ? estado[i] >= 10 : !!estado[i];
+      const cuerpo = p.tipo === 'letanias' ? letHtml() : texto(p) + (p.meta ? `<p class="ros-meta">${esc(p.meta)}</p>` : '');
+      const cuentas = p.tipo === 'aves' ? `<div class="cuentas" role="group" aria-label="${esc(t('ros.avemarias'))}">${Array.from({ length:10 }, (_, k) =>
+        `<button type="button" class="cuenta${(estado[i] || 0) > k ? ' on' : ''}" data-i="${i}" data-k="${k + 1}" aria-pressed="${(estado[i] || 0) > k}" aria-label="${k + 1}ª ${esc(t('ros.avemariaN'))}">${k + 1}</button>`).join('')}</div>` : '';
+      return `${p.grupo ? `<li class="ros-grupo" aria-hidden="true">${esc(p.grupo)}</li>` : ''}<li class="paso-g${hecho ? ' hecho' : ''}${p.tipo === 'misterio' ? ' misterio' : ''}" id="pg-${i}">
+        ${p.tipo === 'aves' ? '<span class="icono-g" aria-hidden="true"></span>' : `<button type="button" class="icono-g" data-i="${i}" aria-pressed="${hecho}" aria-label="${esc(t('ros.hecho'))}: ${esc(p.titulo)}"></button>`}
+        <div class="paso-txt">${p.g && p.g.replace(/[.,]$/, '') === p.titulo.replace(/[.,]$/, '') ? '' : `<h3>${esc(p.titulo)}</h3>`}${cuerpo}${cuentas}</div></li>`;
+    }).join('') + `<li class="ros-fin" id="ros-fin" hidden>${esc(t('ros.terminado'))}</li>`;
+    progreso();
+  };
+  const hechos = () => pasos.reduce((n, p, i) => n + ((p.tipo === 'aves' ? estado[i] >= 10 : estado[i]) ? 1 : 0), 0);
+  const progreso = () => {
+    const n = hechos(), N = pasos.length;
+    $('#ros-cuenta').textContent = `${t('ros.paso')} ${Math.min(n + 1, N)} ${t('ros.de')} ${N}`;
+    $('#ros-barra').style.width = (100 * n / N) + '%';
+    $('#ros-fin').hidden = n < N;
+  };
+  const siguiente = desde => {
+    for (let j = desde; j < pasos.length; j++){
+      const p = pasos[j], ok = p.tipo === 'aves' ? estado[j] >= 10 : estado[j];
+      if (!ok){ const el = $('#pg-' + j); if (el) el.scrollIntoView({ behavior:'smooth', block:'center' }); return; }
+    }
+    $('#ros-fin').scrollIntoView({ behavior:'smooth', block:'center' });
+  };
+  $('#ros-pasos-g').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const i = +b.dataset.i;
+    if (b.classList.contains('cuenta')){
+      const k = +b.dataset.k; estado[i] = (estado[i] === k) ? k - 1 : k; guardar();
+      const li = $('#pg-' + i);
+      $$('.cuenta', li).forEach((c, x) => { c.classList.toggle('on', x < estado[i]); c.setAttribute('aria-pressed', String(x < estado[i])); });
+      li.classList.toggle('hecho', estado[i] >= 10); progreso();
+      if (estado[i] >= 10) siguiente(i + 1);
+    } else if (b.classList.contains('icono-g')){
+      estado[i] = !estado[i]; guardar();
+      b.closest('li').classList.toggle('hecho', !!estado[i]); b.setAttribute('aria-pressed', String(!!estado[i])); progreso();
+      if (estado[i]) siguiente(i + 1);
+    }
+  });
+  $('#ros-reset').addEventListener('click', () => { estado = []; guardar(); pintar(); $('#ros-pasos-g').scrollIntoView({ behavior:'smooth', block:'start' }); });
+  ROS_GUIADO = s => {
+    if (s === serie) return;
+    serie = s; pasos = construir(s);
+    try { estado = JSON.parse(store.get(clave(s)) || '[]') || []; } catch(e){ estado = []; }
+    pintar();
+  };
+  if (ROS_SERIE) ROS_GUIADO(ROS_SERIE);
+  btn.addEventListener('click', () => {
+    const abrir = caja.hidden; caja.hidden = !abrir; btn.setAttribute('aria-expanded', String(abrir));
+    btn.textContent = abrir ? t('ros.cerrarGuiado') : t('ros.guiado');
+    $('#ros-misterios').hidden = abrir;
+    if (abrir) siguiente(0);
+  });
+}
+/* ---------- oraciones en latín (datos/latin.json) ---------- */
 /* ---------- módulo: horarios ---------- */
 function filasCultos(items){
   const g = new Map();
@@ -951,7 +1080,8 @@ async function historiaPagina(){
   $('#mandatos-lista').innerHTML = (H.mandatos || []).map(m => `<li><b>${m.anio}</b><span>${esc(L(m.texto))}</span></li>`).join('');
 }
 
-const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, oracionPestanas, oracionesPagina, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
+if (location.pathname.endsWith('oracion.html') && location.hash === '#latin') history.replaceState(null, '', '#oraciones');
+const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, rosarioGuiado, oracionPestanas, oracionesPagina, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
 async function pintarDatos(){
   pintarTiempo();
   await Promise.all(MODULOS.map(m => m().catch(err => { console.error(err); })));

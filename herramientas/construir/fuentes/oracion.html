@@ -74,6 +74,16 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       </div>
       <p class="ros-hoy" id="ros-hoy"></p>
       <ol class="ros-misterios" id="ros-misterios"></ol>
+      <div class="ros-acciones">
+        <button type="button" class="btn btn--solido" id="ros-guiar" aria-expanded="false">[[ros.guiado]]</button>
+        <a class="enlace-flecha flecha" href="https://radiomaria.es/directo/" target="_blank" rel="noopener"><span>[[ros.radio]]</span></a>
+      </div>
+      <div class="ros-guiado" id="ros-guiado" hidden>
+        <p class="navi-lead">[[ros.guiadoLead]]</p>
+        <div class="ros-progreso" id="ros-progreso"><span id="ros-cuenta"></span><span class="ros-barra"><i id="ros-barra"></i></span><button type="button" class="btn" id="ros-reset">[[ros.reiniciar]]</button></div>
+        <ol class="ros-pasos-g" id="ros-pasos-g"></ol>
+        <p class="lec-fuente"><span>[[ros.metodo]]</span></p>
+      </div>
       <p class="lec-fuente">[[ros.nota]]</p>
       <details class="lec-item"><summary>[[ros.como]]</summary><ol class="ros-pasos">[[ros.pasos_h]]</ol></details>
       <div id="ros-oraciones"></div>
@@ -84,6 +94,7 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       <p class="navi-lead">[[orc.lead]]</p>
       <div id="orc-lista"></div>
       <p class="lec-fuente" id="orc-solo-es"></p>
+      <p class="lec-fuente"><span>[[lat.fuente]]</span></p>
     </section>
   </div>
 </section>

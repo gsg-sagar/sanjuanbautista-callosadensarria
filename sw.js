@@ -1,7 +1,7 @@
 /* Service worker de la web parroquial: permite instalarla como app y consultarla sin conexión.
    Estrategia: páginas, datos, estilos y scripts -> primero la red (siempre lo último) y, si no hay conexión, la copia guardada.
    Imágenes y fuentes -> primero la copia guardada. Cambia VERSION para forzar una limpieza de la caché. */
-const VERSION = 'v7-2026-12-20';
+const VERSION = 'v13-2026-12-20';
 const CACHE = 'parroquia-' + VERSION;
 const BASICOS = [
   './', 'index.html', 'horarios.html', 'avisos.html', 'calendario.html', 'oracion.html', 'pastoral.html',
@@ -10,7 +10,7 @@ const BASICOS = [
   'assets/fonts/eb-garamond-latin-wght-normal.woff2', 'assets/fonts/eb-garamond-latin-wght-italic.woff2',
   'assets/fonts/source-serif-4-latin-wght-normal.woff2', 'assets/fonts/source-serif-4-latin-wght-italic.woff2',
   'datos/textos.json', 'datos/parroquia.json', 'datos/horarios.json', 'datos/avisos.json', 'datos/calendario.json',
-  'datos/rosario.json', 'datos/latin.json', 'datos/oraciones.json', 'datos/liturgia.json', 'datos/jornadas.json', 'datos/fiestas.json', 'datos/pastoral.json', 'datos/intenciones.json', 'datos/oficio.json', 'datos/navidad.json',
+  'datos/rosario.json', 'datos/latin.json', 'datos/novenas.json', 'datos/misa.json', 'datos/viacrucis.json', 'datos/confesion.json', 'datos/oraciones.json', 'datos/liturgia.json', 'datos/jornadas.json', 'datos/fiestas.json', 'datos/pastoral.json', 'datos/intenciones.json', 'datos/oficio.json', 'datos/navidad.json',
   'imagenes/escudo.webp', 'imagenes/min/hero-1100.webp', 'imagenes/app/icono-192.png', 'manifest.webmanifest'
 ];
 self.addEventListener('install', e => {

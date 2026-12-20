@@ -369,7 +369,7 @@ async function santoPalabra(){
     const ps = [...doc.querySelectorAll('p')].map(p => p.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean);
     let res = ps[1] || '';
     if (res.length > 420) res = res.slice(0, 420).replace(/\s+\S*$/, '') + '…';
-    $('#santo-nombre').textContent = ps[0] || santos[0].nombre;
+    $('#santo-nombre').textContent = ps[0] || santos[0].nombre; $('#santo-nombre').hidden = false;
     $('#santo-resena').textContent = res;
     $('#santo-enlace').href = url;
     $('#santo-otros').textContent = santos.length > 1 ? t('ora.otros') + ' ' + santos.slice(1, 5).map(s => s.nombre).join(', ') + '.' : '';
@@ -384,6 +384,103 @@ function serieDelDia(d){
   return ['gloriosos', 'gozosos', 'dolorosos', 'gloriosos', 'luminosos', 'dolorosos', 'gozosos'][dow];
 }
 let ROS_SERIE = null, ROS_GUIADO = null;
+/* ---------- voz: lectura en voz alta con la voz más natural del dispositivo ---------- */
+const VOZ = (() => {
+  const tts = 'speechSynthesis' in window, S = tts ? speechSynthesis : null, ok = tts || 'Audio' in window;
+  // grabaciones generadas con herramientas/5-GENERAR-VOCES.bat (datos/audio.json + carpeta audio/)
+  let AUD = {};
+  fetch('datos/audio.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).then(d => { AUD = (d && d.audios) || {}; }).catch(() => {});
+  const huella = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
+  const grabacion = (id, src) => { const a = id && AUD[id]; return a && a.h === huella(src) ? 'audio/' + a.f : null; };
+  const ICO = '<svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>';
+  const BUENAS = /natural|neural|premium|enhanced|mejorad|siri|online/i;
+  const NOMBRES = { es:/elvira|alvaro|álvaro|ximena|abril|dario|darío|arnau|triana|m[oó]nica|marisol|lucia|lucía|jorge|paulina|google espa/i,
+                    it:/isabella|elsa|diego|giuseppe|federica|alice|luca|paola|google italiano/i };
+  const ROBOT = /espeak|compact|eloquence|grandma|grandpa|rocko|shelley|sandy|flo|reed|eddy/i;
+  const cache = {};
+  const elegir = lg => {
+    if (!tts) return null;
+    if (cache[lg]) return cache[lg];
+    const base = lg === 'la' ? 'it' : 'es', pref = base === 'it' ? 'it-it' : 'es-es';
+    let mejor = null, max = -1e9;
+    S.getVoices().forEach(v => {
+      const l = (v.lang || '').toLowerCase().replace('_', '-');
+      if (!l.startsWith(base)) return;
+      let p = 0;
+      if (l === pref) p += 20;
+      if (BUENAS.test(v.name)) p += 60;
+      if (NOMBRES[base].test(v.name)) p += 30;
+      if (/google/i.test(v.name)) p += 25;
+      if (v.localService === false) p += 10;
+      if (ROBOT.test(v.name)) p -= 80;
+      if (p > max){ max = p; mejor = v; }
+    });
+    if (mejor) cache[lg] = mejor;
+    return mejor;
+  };
+  if (tts){ S.getVoices(); S.addEventListener && S.addEventListener('voiceschanged', () => { for (const k in cache) delete cache[k]; }); }
+  // trozos cortos: suenan con pausas naturales y evitan el corte de Chrome en textos largos
+  const trozos = txt => txt.replace(/^\s*\[.*\]\s*$/gm, '').replace(/[℣℟]\.\s*/g, '').replace(/([.;:!?])\s+/g, '$1\n').split(/\n+/).map(x => x.trim()).filter(Boolean)
+    .flatMap(x => x.length < 220 ? [x] : x.replace(/,\s+/g, ',\n').split('\n'));
+  let actual = null, turno = 0, reproductor = null, elAudio = null;
+  const parar = () => {
+    turno++; if (tts) S.cancel();
+    if (reproductor){ reproductor.pause(); reproductor = null; }
+    if (actual){ actual.boton && actual.boton.classList.remove('sonando'); actual.boton && actual.boton.setAttribute('aria-pressed', 'false'); actual = null; }
+  };
+  const hablar = (txt, lg, boton, alTerminar, id, src) => {
+    if (!txt) return;
+    if (actual && boton && actual.boton === boton){ parar(); return; }
+    parar();
+    const mio = ++turno, fin = () => {
+      if (mio !== turno) return;
+      const b = boton; actual = null; reproductor = null;
+      if (b){ b.classList.remove('sonando'); b.setAttribute('aria-pressed', 'false'); }
+      if (alTerminar) alTerminar();
+    };
+    actual = { boton };
+    if (boton){ boton.classList.add('sonando'); boton.setAttribute('aria-pressed', 'true'); }
+    const habla = () => {
+    if (!tts){ fin(); return; }
+    const v = elegir(lg), partes = trozos(txt);
+    let i = 0;
+    const sig = () => {
+      if (mio !== turno) return;
+      if (i >= partes.length){ fin(); return; }
+      const u = new SpeechSynthesisUtterance(partes[i++]);
+      if (v) u.voice = v; u.lang = v ? v.lang : (lg === 'la' ? 'it-IT' : 'es-ES');
+      u.rate = lg === 'la' ? .86 : .93; u.pitch = 1;
+      u.onend = () => setTimeout(sig, 180);
+      u.onerror = e => { if (e.error !== 'interrupted' && e.error !== 'canceled') setTimeout(sig, 50); };
+      S.speak(u);
+    };
+    sig();
+    };
+    const mp3 = grabacion(id, src == null ? txt : src);
+    if (mp3){
+      const a = reproductor = elAudio || (elAudio = new Audio()); a.src = mp3;
+      a.onended = fin;
+      a.onerror = () => { if (mio === turno){ reproductor = null; habla(); } };
+      a.play().catch(() => { if (mio === turno && reproductor === a){ reproductor = null; habla(); } });
+      return;
+    }
+    habla();
+  };
+  const textos = new Map(); let n = 0;
+  const boton = (txt, lg = 'es', etiqueta = '', aid = '', src) => {
+    if (!ok || !txt) return '';
+    const id = 'v' + (++n); textos.set(id, { txt, aid, src });
+    return `<button type="button" class="lat-btn voz-btn" data-tid="${id}" data-lg="${lg}" aria-pressed="false" aria-label="${esc(t('lat.escuchar'))}${etiqueta ? ': ' + esc(etiqueta) : ''}">${ICO}</button>`;
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.voz-btn[data-tid]'); if (!b) return;
+    const x = textos.get(b.dataset.tid); e.preventDefault(); hablar(x.txt, b.dataset.lg, b, null, x.aid, x.src);
+  });
+  window.addEventListener('pagehide', parar);
+  const slug = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return { ok, hablar, parar, boton, ICO, slug, huella };
+})();
+const letaniasTexto = Lt => [...Lt.inicio.map(x => x.replace('|', ' ')), ...Lt.invocaciones.map(i => i + ', ' + Lt.respuesta + '.'), ...Lt.final.map(x => x.replace('|', ' '))].join('\n');
 async function rosarioPagina(){
   const sec = $('#rosario'); if (!sec) return;
   const R = await cargar('rosario'); if (!R || !R.series) return;
@@ -403,9 +500,9 @@ async function rosarioPagina(){
   const Lt = R.letanias, fila = x => { const [a, b] = x.split('|'); return `<li>${esc(a)} <em>${esc(b)}</em></li>`; };
   const letanias = `<ul class="letanias">${Lt.inicio.map(fila).join('')}${Lt.invocaciones.map(i => `<li>${esc(i)}, <em>${esc(Lt.respuesta)}</em></li>`).join('')}${Lt.final.map(fila).join('')}</ul>`;
   $('#ros-oraciones').innerHTML = `<h3 class="rotulo">${esc(t('ros.oraciones'))}</h3>` +
-    orden.map(k => `<details class="lec-item"><summary>${esc(O[k][0])}</summary><div class="lec-texto"><p>${par(O[k][1])}</p></div></details>`).join('') +
-    `<details class="lec-item"><summary>${esc(t('ros.letanias'))}</summary><div class="lec-texto">${letanias}</div></details>` +
-    ['amparo', 'oracionFinal'].map(k => `<details class="lec-item"><summary>${esc(O[k][0])}</summary><div class="lec-texto"><p>${par(O[k][1])}</p></div></details>`).join('');
+    orden.map(k => `<details class="lec-item"><summary>${esc(O[k][0])}</summary><div class="lec-texto">${VOZ.boton(O[k][1], 'es', O[k][0], 'rg-' + k)}<p>${par(O[k][1])}</p></div></details>`).join('') +
+    `<details class="lec-item"><summary>${esc(t('ros.letanias'))}</summary><div class="lec-texto">${VOZ.boton(letaniasTexto(Lt), 'es', t('ros.letanias'), 'ros-letanias')}${letanias}</div></details>` +
+    ['amparo', 'oracionFinal'].map(k => `<details class="lec-item"><summary>${esc(O[k][0])}</summary><div class="lec-texto">${VOZ.boton(O[k][1], 'es', O[k][0], 'rg-' + k)}<p>${par(O[k][1])}</p></div></details>`).join('');
   $('#ros-solo-es').textContent = t('ros.soloEs');
 }
 /* ---------- página Oración: pestañas y oraciones diversas ---------- */
@@ -435,11 +532,11 @@ async function oracionesPagina(){
   const [O, D] = await Promise.all([cargar('oraciones'), cargar('latin').catch(() => null)]); if (!O || !O.grupos) return;
   const LAT = {}; ((D && D.oraciones) || []).forEach(x => LAT[x.id] = x);
   const tl = tiempoLiturgico(dia0(ahoraMadrid()));
-  const par = s => s.split('\n').map(x => esc(x).replace(/^(℣\.|℟\.)/, '<span class="rubrica">$1</span>')).join('<br>');
+  const par = s => s.split('\n').map(x => /^\[.*\]$/.test(x.trim()) ? `<span class="indicacion">${esc(x.trim().slice(1, -1))}</span>` : esc(x).replace(/^(℣\.|℟\.)/, '<span class="rubrica">$1</span>')).join('<br>');
   const parL = s => s.split(/\n\s*\n/).map(b => `<p>${esc(b).replace(/\n/g, '<br>')}</p>`).join('');
-  const ico = '<svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>';
+  const ico = VOZ.ICO;
   const icoC = '<svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
-  const habla = 'speechSynthesis' in window;
+  const habla = VOZ.ok;
   const col = (o, lg) => `<div class="lat-col"${lg === 'la' ? ' lang="la"' : ''}><div class="lat-cab"><span class="rotulo">${esc(t('lat.' + lg))}</span>
       ${habla ? `<button type="button" class="lat-btn" data-voz="${lg}" data-id="${esc(o.id)}" aria-label="${esc(t('lat.escuchar'))}: ${esc(t('lat.' + lg))}">${ico}</button>` : ''}
       <button type="button" class="lat-btn" data-copia="${lg}" data-id="${esc(o.id)}" aria-label="${esc(t('lat.copiar'))}: ${esc(t('lat.' + lg))}">${icoC}</button></div>${parL(o[lg])}</div>`;
@@ -450,14 +547,9 @@ async function oracionesPagina(){
     const tit = la ? ` <em class="lat-tit" lang="la">${esc(la.latin)}</em>` : '';
     const extra = la ? `<button type="button" class="lat-ver" aria-expanded="false" aria-controls="latc-${esc(la.id)}">${esc(t('lat.ver'))}</button>
       <div class="lat-cols" id="latc-${esc(la.id)}" hidden>${col(la, 'es')}${col(la, 'la')}</div>` : '';
-    return `<details class="lec-item${la ? ' lat' : ''}"${la ? ` id="lat-${esc(la.id)}"` : ''}><summary><span>${esc(o.titulo)}${tit}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}<p>${par(o.texto)}</p>${extra}</div></details>`;
+    return `<details class="lec-item${la ? ' lat' : ''}"${la ? ` id="lat-${esc(la.id)}"` : ''}><summary><span>${esc(o.titulo)}${tit}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}${VOZ.boton(o.texto, 'es', o.titulo, 'orc-' + VOZ.slug(o.titulo))}<p>${par(o.texto)}</p>${extra}</div></details>`;
   }).join('')).join('');
   $('#orc-solo-es').textContent = t('ros.soloEs');
-  const voz = lg => {
-    const vs = speechSynthesis.getVoices(), pref = lg === 'la' ? ['it-IT', 'it'] : ['es-ES', 'es'];
-    return vs.find(v => v.lang === pref[0]) || vs.find(v => v.lang.toLowerCase().startsWith(pref[1])) || null;
-  };
-  let activo = null;
   caja.addEventListener('click', async e => {
     const v = e.target.closest('.lat-ver');
     if (v){
@@ -465,20 +557,14 @@ async function oracionesPagina(){
       c.hidden = !abre; v.setAttribute('aria-expanded', abre); v.textContent = t(abre ? 'lat.ocultar' : 'lat.ver');
       return;
     }
-    const b = e.target.closest('.lat-btn'); if (!b) return;
+    const b = e.target.closest('.lat-btn'); if (!b || b.classList.contains('voz-btn')) return;
     const o = LAT[b.dataset.id];
     if (b.dataset.copia){
       try { await navigator.clipboard.writeText(o[b.dataset.copia]); const prev = b.getAttribute('aria-label'); b.classList.add('ok'); b.setAttribute('aria-label', t('lat.copiado')); setTimeout(() => { b.classList.remove('ok'); b.setAttribute('aria-label', prev); }, 1500); } catch(err){}
       return;
     }
-    if (activo === b){ speechSynthesis.cancel(); b.classList.remove('sonando'); activo = null; return; }
-    speechSynthesis.cancel(); if (activo) activo.classList.remove('sonando');
-    const u = new SpeechSynthesisUtterance(o[b.dataset.voz].replace(/\n+/g, ' '));
-    const lg = b.dataset.voz, vz = voz(lg); if (vz) u.voice = vz; u.lang = vz ? vz.lang : (lg === 'la' ? 'it-IT' : 'es-ES'); u.rate = .9;
-    u.onend = u.onerror = () => { b.classList.remove('sonando'); if (activo === b) activo = null; };
-    activo = b; b.classList.add('sonando'); speechSynthesis.speak(u);
+    VOZ.hablar(o[b.dataset.voz], b.dataset.voz, b, null, `lat-${o.id}-${b.dataset.voz}`);
   });
-  if (habla) speechSynthesis.getVoices();
   const h = location.hash.slice(1), d = h && h.startsWith('lat-') && document.getElementById(h);
   if (d){ const tab = $('.ora-nav a[data-panel="oraciones"]'); if (tab && document.body.dataset.panel !== 'oraciones') tab.click(); d.open = true; d.scrollIntoView({ block:'start' }); }
 }
@@ -553,18 +639,20 @@ function partirGuia(texto, corte){
 }
 async function rosarioGuiado(){
   const caja = $('#ros-guiado'), btn = $('#ros-guiar'); if (!caja || !btn) return;
+  const nav = $('.navbar'), altoNav = () => document.documentElement.style.setProperty('--alto-nav', (nav ? nav.offsetHeight : 0) + 'px');
+  altoNav(); addEventListener('resize', altoNav);
   const R = await cargar('rosario'), O = R.oraciones, Lt = R.letanias;
   const ord = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto'];
   const CORTE = { padrenuestro:'Danos hoy', avemaria:'Santa María', gloria:'Como era' };
-  const P = k => { const [g, r] = partirGuia(O[k][1], CORTE[k]); return { titulo:O[k][0], g, r }; };
+  const P = k => { const [g, r] = partirGuia(O[k][1], CORTE[k]); return { titulo:O[k][0], g, r, aid:'rg-' + k, src:O[k][1] }; };
   const construir = serie => {
     const S = R.series[serie], pasos = [];
     pasos.push({ grupo:t('ros.inicio'), ...P('senal') }, P('contricion'), P('apertura1'), P('apertura2'), P('gloria'));
     S.misterios.forEach((m, i) => {
-      pasos.push({ tipo:'misterio', grupo:`${ord[i]} ${t('ros.misterio')}`, titulo:m.nombre, g:t('ros.medita'), meta:`${m.cita} · ${t('ros.fruto')}: ${m.fruto}` });
+      pasos.push({ tipo:'misterio', grupo:`${ord[i]} ${t('ros.misterio')}`, titulo:m.nombre, g:t('ros.medita'), meta:`${m.cita} · ${t('ros.fruto')}: ${m.fruto}`, fruto:m.fruto, aid:`rg-mist-${serie}-${i + 1}`, src:m.nombre + '|' + m.fruto });
       pasos.push(P('padrenuestro'), { tipo:'aves', ...P('avemaria'), titulo:t('ros.avemarias') }, P('gloria'), P('maria'), P('fatima'));
     });
-    pasos.push({ tipo:'letanias', grupo:t('ros.letanias'), titulo:t('ros.letanias') }, P('oracionFinal'));
+    pasos.push({ tipo:'letanias', grupo:t('ros.letanias'), titulo:t('ros.letanias'), aid:'ros-letanias', src:letaniasTexto(Lt) }, P('oracionFinal'));
     pasos.push({ grupo:t('ros.papa'), ...P('padrenuestro') }, { ...P('avemaria'), titulo:t('ros.avemariaN') }, P('gloria'));
     pasos.push(P('salve'), P('jaculatoria'));
     return pasos;
@@ -584,7 +672,7 @@ async function rosarioGuiado(){
         `<button type="button" class="cuenta${(estado[i] || 0) > k ? ' on' : ''}" data-i="${i}" data-k="${k + 1}" aria-pressed="${(estado[i] || 0) > k}" aria-label="${k + 1}ª ${esc(t('ros.avemariaN'))}">${k + 1}</button>`).join('')}</div>` : '';
       return `${p.grupo ? `<li class="ros-grupo" aria-hidden="true">${esc(p.grupo)}</li>` : ''}<li class="paso-g${hecho ? ' hecho' : ''}${p.tipo === 'misterio' ? ' misterio' : ''}" id="pg-${i}">
         ${p.tipo === 'aves' ? '<span class="icono-g" aria-hidden="true"></span>' : `<button type="button" class="icono-g" data-i="${i}" aria-pressed="${hecho}" aria-label="${esc(t('ros.hecho'))}: ${esc(p.titulo)}"></button>`}
-        <div class="paso-txt">${p.g && p.g.replace(/[.,]$/, '') === p.titulo.replace(/[.,]$/, '') ? '' : `<h3>${esc(p.titulo)}</h3>`}${cuerpo}${cuentas}</div></li>`;
+        <div class="paso-txt">${VOZ.ok ? `<button type="button" class="lat-btn voz-paso" data-i="${i}" aria-pressed="false" aria-label="${esc(t('lat.escuchar'))}: ${esc(p.titulo)}">${VOZ.ICO}</button>` : ''}${p.g && p.g.replace(/[.,]$/, '') === p.titulo.replace(/[.,]$/, '') ? '' : `<h3>${esc(p.titulo)}</h3>`}${cuerpo}${cuentas}</div></li>`;
     }).join('') + `<li class="ros-fin" id="ros-fin" hidden>${esc(t('ros.terminado'))}</li>`;
     progreso();
   };
@@ -602,24 +690,119 @@ async function rosarioGuiado(){
     }
     $('#ros-fin').scrollIntoView({ behavior:'smooth', block:'center' });
   };
+  const marcar = (i, val) => {
+    const p = pasos[i], li = $('#pg-' + i); estado[i] = val; guardar();
+    if (p.tipo === 'aves') $$('.cuenta', li).forEach((c, x) => { c.classList.toggle('on', x < val); c.setAttribute('aria-pressed', String(x < val)); });
+    else { const b = $('.icono-g', li); b.setAttribute('aria-pressed', String(!!val)); }
+    li.classList.toggle('hecho', p.tipo === 'aves' ? val >= 10 : !!val); progreso();
+  };
+  const leer = p => p.tipo === 'letanias' ? letaniasTexto(Lt)
+    : p.tipo === 'misterio' ? `${p.grupo}: ${p.titulo}. ${t('ros.fruto')}: ${p.fruto}.`
+    : [p.g, p.r].filter(Boolean).join('\n');
+  // rezar escuchando: lee desde el primer paso pendiente y va marcando
+  const play = $('#ros-play'); let sonando = false;
+  const pendiente = () => pasos.findIndex((p, j) => !(p.tipo === 'aves' ? estado[j] >= 10 : estado[j]));
+  const pararTodo = () => { sonando = false; VOZ.parar(); if (play){ play.textContent = t('ros.escucharTodo'); play.setAttribute('aria-pressed', 'false'); } $$('.paso-g.leyendo').forEach(x => x.classList.remove('leyendo')); };
+  const continuar = () => {
+    if (!sonando) return;
+    const i = pendiente(); $$('.paso-g.leyendo').forEach(x => x.classList.remove('leyendo'));
+    if (i < 0){ pararTodo(); $('#ros-fin').scrollIntoView({ behavior:'smooth', block:'center' }); return; }
+    const p = pasos[i], li = $('#pg-' + i); li.classList.add('leyendo'); li.scrollIntoView({ behavior:'smooth', block:'center' });
+    VOZ.hablar(leer(p), 'es', null, () => {
+      if (!sonando) return;
+      if (p.tipo === 'aves') marcar(i, (estado[i] || 0) + 1); else marcar(i, true);
+      setTimeout(continuar, 450);
+    }, p.aid, p.src);
+  };
+  if (play){
+    if (!VOZ.ok) play.hidden = true;
+    play.addEventListener('click', () => {
+      if (sonando){ pararTodo(); return; }
+      pararCoro(); sonando = true; play.textContent = t('ros.pararAudio'); play.setAttribute('aria-pressed', 'true'); continuar();
+    });
+  }
+  // ---- rezar a dos coros: el usuario dice su parte y la web contesta la otra ----
+  const cB = $('#coro-barra'), cPanel = $('#coro-panel'), cAbrir = $('#coro-abrir');
+  const lineasLetanias = () => [...Lt.inicio.map(x => x.split('|')), ...Lt.invocaciones.map(i => [i + ',', Lt.respuesta + '.']), ...Lt.final.map(x => x.split('|'))];
+  const seg = (q, txt, aid, src) => { txt = String(txt || '').trim(); return { q, txt, aid:aid || 'co-' + q + '-' + VOZ.huella(txt), src:src || txt }; };
+  const segmentos = (p, i) => {
+    if (p.tipo === 'misterio') return [seg('a', leer(p), p.aid, p.src), { fin:true }];
+    if (p.tipo === 'letanias') return [...lineasLetanias().flatMap(([a, b]) => [seg('g', a.trim()), seg('r', b.trim())]), { fin:true }];
+    if (p.tipo === 'aves'){ const out = []; for (let k = (estado[i] || 0); k < 10; k++) out.push(seg('g', p.g), seg('r', p.r), { cuenta:k + 1 }); return out; }
+    return [...(p.g ? [seg('g', p.g)] : []), ...(p.r ? [seg('r', p.r)] : []), { fin:true }];
+  };
+  let coro = null;
+  const prefs = (() => { try { return JSON.parse(store.get('coro') || '{}') || {}; } catch(e){ return {}; } })();
+  if (cPanel){
+    if (prefs.rol) { const r = $(`input[name="coro-rol"][value="${prefs.rol}"]`); if (r) r.checked = true; }
+    if (prefs.modo) { const r = $(`input[name="coro-modo"][value="${prefs.modo}"]`); if (r) r.checked = true; }
+    if (prefs.vel) $('#coro-vel').value = prefs.vel;
+    cAbrir.addEventListener('click', () => { const ab = cPanel.hidden; cPanel.hidden = !ab; cAbrir.setAttribute('aria-expanded', String(ab)); if (ab) cPanel.scrollIntoView({ behavior:'smooth', block:'center' }); });
+  }
+  const SEG_PALABRA = { despacio:.56, normal:.44, rapido:.34 };
+  const pararCoro = () => {
+    if (!coro) return;
+    clearTimeout(coro.reloj); coro.id++; coro = null; VOZ.parar();
+    cB.hidden = true; $('#coro-relleno').style.transition = 'none'; $('#coro-relleno').style.width = '0';
+    $$('.paso-g.leyendo').forEach(x => x.classList.remove('leyendo'));
+  };
+  const turnoCoro = id => {
+    if (!coro || coro.id !== id) return;
+    const c = coro;
+    if (!c.cola.length){
+      if (c.i >= 0) $('#pg-' + c.i).classList.remove('leyendo');
+      c.i = pendiente();
+      if (c.i < 0){ $('#coro-estado').textContent = t('coro.fin'); $('#coro-texto').textContent = ''; $('#coro-sigue').hidden = true; progreso(); $('#ros-fin').scrollIntoView({ behavior:'smooth', block:'center' }); return; }
+      const li = $('#pg-' + c.i); li.classList.add('leyendo'); li.scrollIntoView({ behavior:'smooth', block:'center' });
+      c.cola = segmentos(pasos[c.i], c.i);
+    }
+    const s = c.cola.shift(), sig = () => turnoCoro(id);
+    if (s.fin){ marcar(c.i, true); return setTimeout(sig, 350); }
+    if (s.cuenta){ marcar(c.i, s.cuenta); return setTimeout(sig, 250); }
+    const relleno = $('#coro-relleno'), boton = $('#coro-sigue');
+    relleno.style.transition = 'none'; relleno.style.width = '0';
+    if (s.q === 'a' || s.q !== c.mio){
+      $('#coro-estado').textContent = t('coro.escucha'); $('#coro-texto').textContent = s.txt; boton.disabled = true;
+      VOZ.hablar(s.txt, 'es', null, () => { if (coro && coro.id === id) setTimeout(sig, 300); }, s.aid, s.src);
+    } else {
+      $('#coro-estado').textContent = t('coro.teToca'); $('#coro-texto').textContent = s.txt; boton.disabled = false;
+      c.avanzar = () => { clearTimeout(c.reloj); c.avanzar = null; boton.disabled = true; sig(); };
+      if (c.modo === 'pausa'){
+        const ms = Math.max(1500, (s.txt.split(/\s+/).length * SEG_PALABRA[c.vel] + .8) * 1000);
+        requestAnimationFrame(() => { relleno.style.transition = `width ${ms}ms linear`; relleno.style.width = '100%'; });
+        c.reloj = setTimeout(() => c.avanzar && c.avanzar(), ms);
+      }
+      boton.focus({ preventScroll:true });
+    }
+  };
+  if (cB){
+    $('#coro-sigue').addEventListener('click', () => { if (coro && coro.avanzar) coro.avanzar(); });
+    $('#coro-parar').addEventListener('click', pararCoro);
+    $('#coro-empezar').addEventListener('click', () => {
+      const rol = $('input[name="coro-rol"]:checked').value, modo = $('input[name="coro-modo"]:checked').value, vel = $('#coro-vel').value;
+      store.set('coro', JSON.stringify({ rol, modo, vel }));
+      if (sonando) pararTodo(); pararCoro();
+      coro = { id:Date.now(), mio:rol === 'guia' ? 'g' : 'r', modo, vel, cola:[], i:-1, reloj:null, avanzar:null };
+      cPanel.hidden = true; cAbrir.setAttribute('aria-expanded', 'false');
+      cB.hidden = false; $('#coro-sigue').hidden = false; turnoCoro(coro.id);
+    });
+  }
   $('#ros-pasos-g').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     const i = +b.dataset.i;
+    if (b.classList.contains('voz-paso')){ if (sonando) pararTodo(); VOZ.hablar(leer(pasos[i]), 'es', b, null, pasos[i].aid, pasos[i].src); return; }
     if (b.classList.contains('cuenta')){
-      const k = +b.dataset.k; estado[i] = (estado[i] === k) ? k - 1 : k; guardar();
-      const li = $('#pg-' + i);
-      $$('.cuenta', li).forEach((c, x) => { c.classList.toggle('on', x < estado[i]); c.setAttribute('aria-pressed', String(x < estado[i])); });
-      li.classList.toggle('hecho', estado[i] >= 10); progreso();
-      if (estado[i] >= 10) siguiente(i + 1);
+      const k = +b.dataset.k; marcar(i, (estado[i] === k) ? k - 1 : k);
+      if (estado[i] >= 10 && !sonando) siguiente(i + 1);
     } else if (b.classList.contains('icono-g')){
-      estado[i] = !estado[i]; guardar();
-      b.closest('li').classList.toggle('hecho', !!estado[i]); b.setAttribute('aria-pressed', String(!!estado[i])); progreso();
-      if (estado[i]) siguiente(i + 1);
+      marcar(i, !estado[i]);
+      if (estado[i] && !sonando) siguiente(i + 1);
     }
   });
-  $('#ros-reset').addEventListener('click', () => { estado = []; guardar(); pintar(); $('#ros-pasos-g').scrollIntoView({ behavior:'smooth', block:'start' }); });
+  $('#ros-reset').addEventListener('click', () => { pararTodo(); pararCoro(); estado = []; guardar(); pintar(); $('#ros-pasos-g').scrollIntoView({ behavior:'smooth', block:'start' }); });
   ROS_GUIADO = s => {
     if (s === serie) return;
+    pararTodo(); pararCoro();
     serie = s; pasos = construir(s);
     try { estado = JSON.parse(store.get(clave(s)) || '[]') || []; } catch(e){ estado = []; }
     pintar();
@@ -628,11 +811,191 @@ async function rosarioGuiado(){
   btn.addEventListener('click', () => {
     const abrir = caja.hidden; caja.hidden = !abrir; btn.setAttribute('aria-expanded', String(abrir));
     btn.textContent = abrir ? t('ros.cerrarGuiado') : t('ros.guiado');
+    if (!abrir){ pararTodo(); pararCoro(); }
     $('#ros-misterios').hidden = abrir;
     if (abrir) siguiente(0);
   });
 }
 /* ---------- oraciones en latín (datos/latin.json) ---------- */
+/* ---------- pestañas que solo aparecen en su tiempo (Vía Crucis en Cuaresma, novenas en su fecha) ---------- */
+const ORDINAL_F = ['Primera', 'Segunda', 'Tercera', 'Cuarta', 'Quinta', 'Sexta', 'Séptima', 'Octava', 'Novena', 'Décima', 'Undécima', 'Duodécima', 'Decimotercera', 'Decimocuarta', 'Decimoquinta'];
+function inicioRegla(x, y){
+  if (x.regla === 'fija') return Date.UTC(y, x.mes - 1, x.dia) + (x.desde || 0) * DIA;
+  if (x.regla === 'pascua') return pascua(y) + (x.desde || 0) * DIA;
+  if (x.regla === 'domingo'){ const p = Date.UTC(y, x.mes - 1, 1), off = (7 - new Date(p).getUTCDay()) % 7; return p + (off + 7 * ((x.n || 1) - 1) + (x.desde || 0)) * DIA; }
+  return null;
+}
+function novenaDeHoy(N, d){
+  const x = d.getTime(), y = d.getUTCFullYear();
+  for (const nv of (N && N.novenas) || []){
+    for (const yy of [y, y + 1]){
+      const ini = inicioRegla(nv, yy); if (ini === null) continue;
+      const k = Math.round((x - ini) / DIA);
+      if (k >= 0 && k < 9) return { nv, dia:k + 1 };
+    }
+  }
+  return null;
+}
+function enCuaresma(d){ return tiempoLiturgico(d) === 'cuaresma' && d.getTime() < pascua(d.getUTCFullYear()) - DIA; }
+async function temporadaPestanas(){
+  const hoy = dia0(ahoraMadrid());
+  const vc = $('.ora-nav a[data-panel="viacrucis"]'); if (vc) vc.hidden = !enCuaresma(hoy);
+  const nl = $('.ora-nav a[data-panel="novena"]');
+  if (nl){ try { const N = await cargar('novenas'), h = novenaDeHoy(N, hoy); nl.hidden = !h; } catch(e){} }
+}
+/* ---------- lista guiada con "Rezar escuchando" (Vía Crucis) ---------- */
+function rezarEscuchando(boton, items){
+  // items: [{ el, txt, aid, src }]
+  let sonando = false;
+  const parar = () => { sonando = false; VOZ.parar(); boton.textContent = t('ros.escucharTodo'); boton.setAttribute('aria-pressed', 'false'); $$('.leyendo').forEach(x => x.classList.remove('leyendo')); };
+  const ir = i => {
+    $$('.leyendo').forEach(x => x.classList.remove('leyendo'));
+    if (!sonando || i >= items.length){ parar(); return; }
+    const it = items[i]; it.el.classList.add('leyendo'); it.el.scrollIntoView({ behavior:'smooth', block:'start' });
+    VOZ.hablar(it.txt, 'es', null, () => { if (sonando) setTimeout(() => ir(i + 1), 700); }, it.aid, it.src);
+  };
+  if (!VOZ.ok){ boton.hidden = true; return parar; }
+  boton.addEventListener('click', () => {
+    if (sonando){ parar(); return; }
+    sonando = true; boton.textContent = t('ros.pararAudio'); boton.setAttribute('aria-pressed', 'true'); ir(0);
+  });
+  return parar;
+}
+async function viacrucisPagina(){
+  const ol = $('#vc-lista'); if (!ol) return;
+  const V = await cargar('viacrucis'); if (!V || !V.estaciones) return;
+  const A = V.adoracion || [], J = V.jaculatoria || [];
+  const items = [];
+  const bloque = (cls, cab, html, txt, aid, src) => {
+    const li = document.createElement('li'); li.className = cls;
+    li.innerHTML = `<div class="vc-cab">${cab}${VOZ.boton(txt, 'es', '', aid, src)}</div>${html}`;
+    ol.appendChild(li); items.push({ el:li, txt, aid, src });
+  };
+  const vr = (a, b) => a ? `<p class="vc-vr"><span class="rubrica">℣.</span> ${esc(a)}<br><em class="resp-todos"><span class="rubrica">℟.</span> ${esc(b)}</em></p>` : '';
+  ol.innerHTML = '';
+  if (V.inicio && V.inicio.texto) bloque('vc-extremo', `<h3>${esc(V.inicio.titulo)}</h3>`, `<p>${esc(V.inicio.texto)}</p>`, V.inicio.texto, 'vc-inicio', V.inicio.texto);
+  V.estaciones.forEach((e, i) => {
+    const nombre = `${ORDINAL_F[i] || (i + 1) + 'ª'} ${t('vc.estacion')}`;
+    const txt = [`${nombre}: ${e.titulo}.`, A[0], A[1], e.meditacion, e.oracion, J[0], J[1]].filter(Boolean).join('\n');
+    const src = [e.titulo, e.meditacion, e.oracion, A[0], A[1], J[0], J[1]].join('|');
+    bloque('vc-estacion', `<span class="vc-num" aria-hidden="true">${['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV'][i] || i + 1}</span><div><span class="rotulo">${esc(nombre)}</span><h3>${esc(e.titulo)}</h3>${e.cita ? `<span class="ros-meta">${esc(e.cita)}</span>` : ''}</div>`,
+      vr(A[0], A[1]) + `<p>${esc(e.meditacion)}</p><p class="vc-oracion">${esc(e.oracion)}</p>` + vr(J[0], J[1]), txt, `vc-${i + 1}`, src);
+  });
+  if (V.final && V.final.texto) bloque('vc-extremo', `<h3>${esc(V.final.titulo)}</h3>`, `<p>${esc(V.final.texto)}</p>`, V.final.texto, 'vc-final', V.final.texto);
+  $('#vc-cuenta').textContent = t('vc.cuenta').replace('{n}', V.estaciones.length);
+  $('#vc-solo-es').textContent = t('ros.soloEs');
+  rezarEscuchando($('#vc-play'), items);
+}
+async function novenaPagina(){
+  const caja = $('#nov-cuerpo'); if (!caja) return;
+  const N = await cargar('novenas'), hoy = dia0(ahoraMadrid()), h = novenaDeHoy(N, hoy);
+  const lista = (N && N.novenas) || []; if (!lista.length) return;
+  // fuera de fecha (acceso por enlace directo): se muestra la siguiente novena
+  let nv = h && h.nv, diaHoy = h ? h.dia : 0;
+  if (!nv){
+    let min = Infinity;
+    lista.forEach(x => [hoy.getUTCFullYear(), hoy.getUTCFullYear() + 1].forEach(y => { const i = inicioRegla(x, y); if (i !== null && i > hoy.getTime() && i < min){ min = i; nv = x; } }));
+    nv = nv || lista[0];
+  }
+  $('#nov-titulo').textContent = L(nv.titulo);
+  $('#nov-lead').textContent = diaHoy ? t('nov.hoy').replace('{n}', diaHoy) : t('nov.fuera');
+  const dia = (d, n) => {
+    const txt = `${t('nov.dia').replace('{n}', n)}. ${d.tema}.\n${d.reflexion}\n${d.peticion}`;
+    return `<details class="lec-item nov-dia${n === diaHoy ? ' nov-hoy' : ''}" id="novena-dia-${n}"${n === diaHoy ? ' open' : ''}><summary><span>${esc(t('nov.dia').replace('{n}', n))} · ${esc(d.tema)}${n === diaHoy ? ` <span class="orc-hoy">${esc(t('orc.hoy'))}</span>` : ''}</span></summary>
+      <div class="lec-texto">${VOZ.boton(txt, 'es', d.tema, `nov-${nv.id}-${n}`, [d.tema, d.reflexion, d.peticion].join('|'))}<p>${esc(d.reflexion)}</p><p class="vc-oracion">${esc(d.peticion)}</p><p class="ros-meta">${esc(t('nov.ave'))}</p></div></details>`;
+  };
+  caja.innerHTML = `<div class="nov-fija"><h3 class="rotulo">${esc(t('nov.oracion'))}</h3><div class="lec-texto">${VOZ.boton(nv.oracion, 'es', t('nov.oracion'), `nov-${nv.id}-oracion`)}<p>${esc(nv.oracion)}</p></div></div>`
+    + (nv.dias || []).map((d, i) => dia(d, i + 1)).join('')
+    + (nv.final ? `<div class="nov-fija"><h3 class="rotulo">${esc(t('nov.final'))}</h3><p class="vc-oracion">${esc(nv.final)}</p></div>` : '')
+    + `<p class="lec-fuente">${esc(t('ros.soloEs'))}</p>`;
+}
+async function confesionPagina(){
+  const caja = $('#conf-examen'); if (!caja) return;
+  const C = await cargar('confesion'); if (!C) return;
+  $('#conf-aviso').textContent = L(C.aviso);
+  $('#conf-pasos').innerHTML = (C.pasos || []).map(p => `<li><b>${esc(p.titulo)}</b><span>${esc(p.texto)}</span></li>`).join('');
+  $('#conf-dialogo').innerHTML = (C.dialogo || []).map(x => `<li>${esc(x)}</li>`).join('');
+  caja.innerHTML = (C.examen || []).map(g => `<details class="lec-item"><summary>${esc(g.titulo)}</summary><div class="lec-texto"><ul class="conf-preguntas">${(g.preguntas || []).map(q => `<li>${esc(q)}</li>`).join('')}</ul></div></details>`).join('');
+  if (C.contricion) $('#conf-contricion').innerHTML = `${VOZ.boton(C.contricion, 'es', t('conf.contricion'), 'conf-contricion')}<p>${esc(C.contricion)}</p>`;
+  $('#conf-solo-es').textContent = t('ros.soloEs');
+}
+/* ---------- portada: Ángelus / Regina Coeli a mediodía y aviso de novena ---------- */
+function expandirAve(txt, ave){ return txt.replace(/Dios te salve, María…/g, ave); }
+async function momentoPortada(){
+  const sec = $('#momento'); if (!sec) return;
+  const ahora = ahoraMadrid(), hoy = dia0(ahora), min = ahora.getUTCHours() * 60 + ahora.getUTCMinutes();
+  let algo = false;
+  try {
+    const N = await cargar('novenas'), h = novenaDeHoy(N, hoy), a = $('#novena-aviso');
+    if (h){ a.textContent = t('nov.portada').replace('{t}', L(h.nv.titulo)).replace('{n}', h.dia); a.hidden = false; algo = true; }
+  } catch(e){}
+  if (min >= 11 * 60 + 45 && min < 14 * 60){
+    try {
+      const [O, R] = await Promise.all([cargar('oraciones'), cargar('rosario')]);
+      const pascual = tiempoLiturgico(hoy) === 'pascua', nombre = pascual ? 'Regina Coeli' : 'Ángelus';
+      let o = null; (O.grupos || []).forEach(g => g.oraciones.forEach(x => { if (x.titulo === nombre) o = x; }));
+      if (o){
+        const txt = expandirAve(o.texto, R.oraciones.avemaria[1]);
+        $('#mediodia-rotulo').textContent = t('mom.mediodia');
+        $('#mediodia-titulo').textContent = t(pascual ? 'mom.regina' : 'mom.angelus');
+        $('#mediodia-texto').innerHTML = VOZ.boton(txt, 'es', nombre, pascual ? 'mediodia-regina' : 'mediodia-angelus')
+          + '<p>' + txt.split('\n').map(x => esc(x).replace(/^(℣\.|℟\.)/, '<span class="rubrica">$1</span>')).join('<br>') + '</p>';
+        $('#mediodia').hidden = false; algo = true;
+      }
+    } catch(e){}
+  }
+  sec.hidden = !algo;
+}
+/* ---------- datos para buscadores: próximas celebraciones especiales (JSON-LD) ---------- */
+async function eventosBuscadores(){
+  if (!/(?:^|\/)(?:index\.html)?$|horarios\.html$/.test(location.pathname)) return;
+  try {
+    const [F, Nv] = await Promise.all([cargar('fiestas').catch(() => null), cargar('navidad').catch(() => null)]);
+    const hoy = dia0(ahoraMadrid()), lim = hoy.getTime() + 75 * DIA, ev = [];
+    const lugar = { '@type':'Church', name:"Parroquia San Juan Bautista", address:{ '@type':'PostalAddress', streetAddress:"Plaça d'Espanya, 10", addressLocality:"Callosa d'en Sarrià", postalCode:'03510', addressRegion:'Alicante', addressCountry:'ES' } };
+    ((Nv && Nv.dias) || []).forEach(d => (d.misas || []).forEach(m => {
+      const f = parseISO(d.fecha).getTime(); if (f < hoy.getTime() || f > lim) return;
+      ev.push({ '@type':'Event', name:L(m.texto) || L(d.nombre) || 'Misa', startDate:`${d.fecha}T${m.hora}:00+01:00`, eventStatus:'https://schema.org/EventScheduled', eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode', location:lugar, isAccessibleForFree:true });
+    }));
+    if (F){
+      const D = { fiestas:{}, F };
+      [hoy.getUTCFullYear(), hoy.getUTCFullYear() + 1].forEach(y => fiestasAnio(D, y).filter(x => x.primero).forEach(x => {
+        const f = parseISO(x.f).getTime(); if (f < hoy.getTime() || f > lim) return;
+        ev.push({ '@type':'Event', name:L(x.x.nombre) || L(x.x.titulo) || 'Fiesta', startDate:x.f, endDate:x.fin, eventStatus:'https://schema.org/EventScheduled', eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode', location:lugar, isAccessibleForFree:true });
+      }));
+    }
+    if (!ev.length) return;
+    const s = document.createElement('script'); s.type = 'application/ld+json';
+    s.textContent = JSON.stringify({ '@context':'https://schema.org', '@graph':ev.slice(0, 30) });
+    document.head.appendChild(s);
+  } catch(e){}
+}
+/* ---------- respuestas de la Misa (datos/misa.json) ---------- */
+async function misaPagina(){
+  const caja = $('#misa-texto'); if (!caja) return;
+  const M = await cargar('misa'); if (!M || !M.partes) return;
+  const tl = tiempoLiturgico(dia0(ahoraMadrid()));
+  const br = s => esc(s).replace(/\n/g, '<br>');
+  caja.innerHTML = M.partes.map(p => {
+    const fuera = (p.oculto_en || []).includes(tl);
+    return `<section class="misa-parte${fuera ? ' misa-fuera' : ''}"><h3>${esc(p.titulo)}</h3>${p.nota ? `<p class="misa-nota">${esc(fuera ? t('misa.hoyNo') : p.nota)}</p>` : ''}
+      ${(p.lineas || []).map(l => l.s ? `<p class="misa-s"><span class="vh">${esc(t('misa.sacerdote'))}: </span>${br(l.s)}</p>`
+        : l.p ? `<p class="misa-p"><span class="vh">${esc(t('misa.todos'))}: </span>${br(l.p)}</p>`
+        : `<p class="misa-i">${br(l.i)}</p>`).join('')}</section>`;
+  }).join('');
+  $('#misa-fuente').textContent = (M.fuente || '') + ' ' + t('ros.soloEs');
+  const b = $('#misa-grande'), panel = $('#misa'); let candado = null;
+  const pedirCandado = async () => { try { if ('wakeLock' in navigator) candado = await navigator.wakeLock.request('screen'); } catch(e){ candado = null; } };
+  const poner = on => {
+    document.body.classList.toggle('misa-grande', on); b.setAttribute('aria-pressed', String(on));
+    b.textContent = t(on ? 'misa.salir' : 'misa.grande');
+    if (on){ pedirCandado(); panel.scrollTop = 0; b.focus(); }
+    else if (candado){ candado.release().catch(() => {}); candado = null; }
+  };
+  b.addEventListener('click', () => poner(!document.body.classList.contains('misa-grande')));
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && document.body.classList.contains('misa-grande')) pedirCandado(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('misa-grande')) poner(false); });
+}
 /* ---------- módulo: horarios ---------- */
 function filasCultos(items){
   const g = new Map();
@@ -695,7 +1058,9 @@ async function horariosPagina(){
         <p>${esc(nota)}</p></article>`).join('');
     };
     at.innerHTML = tarjeta('despacho', t('hor.despachoNota'), t('hor.tipo.despacho'), PQ.contacto && PQ.contacto.despacho_direccion)
-                 + tarjeta('caritas', t('hor.caritasNota'), t('hor.tipo.caritas'), t('hor.caritasLugar'));
+                 + tarjeta('caritas', t('hor.caritasNota'), t('hor.tipo.caritas'), t('hor.caritasLugar'))
+                 + `<article><span class="rotulo rotulo--cupula">${esc(t('hor.tipo.confesion'))}</span><h3>${esc(t('conf.tarjeta'))}</h3>
+                    <p>${esc(t('conf.avisoCorto'))}</p><a class="enlace-flecha flecha" href="oracion.html#confesion">${esc(t('conf.examenEnlace'))}</a></article>`;
   }
 }
 
@@ -1081,7 +1446,7 @@ async function historiaPagina(){
 }
 
 if (location.pathname.endsWith('oracion.html') && location.hash === '#latin') history.replaceState(null, '', '#oraciones');
-const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, rosarioGuiado, oracionPestanas, oracionesPagina, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
+const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, rosarioGuiado, temporadaPestanas, oracionPestanas, oracionesPagina, misaPagina, viacrucisPagina, novenaPagina, confesionPagina, momentoPortada, eventosBuscadores, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
 async function pintarDatos(){
   pintarTiempo();
   await Promise.all(MODULOS.map(m => m().catch(err => { console.error(err); })));

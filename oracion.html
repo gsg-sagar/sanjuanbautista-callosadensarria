@@ -91,7 +91,7 @@
       <div class="ora-santo" id="ora-santo" hidden>
         <h2 class="rotulo rotulo--cupula" data-t="ora.santo">Santo del día</h2>
         <p class="ora-celebra" id="ora-celebra" hidden></p>
-        <h3 id="santo-nombre"></h3>
+        <h3 id="santo-nombre" hidden></h3>
         <p id="santo-resena"></p>
         <p class="lec-fuente"><a id="santo-enlace" href="#" target="_blank" rel="noopener" data-t="ora.leerMas">Leer su vida</a> · <span id="santo-otros"></span> <span data-t="ora.santoFuente">Reseña: Evangelizo (martirologio).</span></p>
       </div>
@@ -113,6 +113,10 @@
       <a href="#oficio" data-panel="oficio" data-t="ora.tab.oficio">Oficio divino</a>
       <a href="#rosario" data-panel="rosario" data-t="ora.tab.rosario">Rosario</a>
       <a href="#oraciones" data-panel="oraciones" data-t="ora.tab.oraciones">Oraciones</a>
+      <a href="#misa" data-panel="misa" data-t="ora.tab.misa">La Misa</a>
+      <a href="#viacrucis" data-panel="viacrucis" hidden data-t="ora.tab.viacrucis">Vía Crucis</a>
+      <a href="#novena" data-panel="novena" hidden data-t="ora.tab.novena">Novena</a>
+      <a href="#confesion" data-panel="confesion" data-t="ora.tab.confesion">Confesión</a>
     </nav>
     <section class="lecturas-pag ora-panel" id="lecturas">
       <h2 data-t="ora.lecturas">Lecturas de la misa de hoy</h2>
@@ -155,8 +159,27 @@
         <a class="enlace-flecha flecha" href="https://radiomaria.es/directo/" target="_blank" rel="noopener"><span data-t="ros.radio">Reza en directo con Radio María: 03:00 · 06:30 · 09:25 · 19:00</span></a>
       </div>
       <div class="ros-guiado" id="ros-guiado" hidden>
+        <div class="coro-barra" id="coro-barra" hidden role="region" aria-label="Rezar a dos coros">
+          <p class="coro-estado" id="coro-estado" aria-live="polite"></p>
+          <p class="coro-texto" id="coro-texto"></p>
+          <div class="coro-acciones"><button type="button" class="btn btn--solido coro-sigue" id="coro-sigue"><i id="coro-relleno"></i><span data-t="coro.sigue">Sigue</span></button><button type="button" class="btn" id="coro-parar" data-t="coro.parar">Parar</button></div>
+        </div>
         <p class="navi-lead" data-t="ros.guiadoLead">Sigue cada oración y pulsa el círculo al terminarla; en cada decena, pulsa una cuenta por avemaría. La parte en cursiva es la respuesta de todos.</p>
-        <div class="ros-progreso" id="ros-progreso"><span id="ros-cuenta"></span><span class="ros-barra"><i id="ros-barra"></i></span><button type="button" class="btn" id="ros-reset" data-t="ros.reiniciar">Empezar de nuevo</button></div>
+        <p class="lec-fuente" data-t="ros.vozNota">Con «Rezar escuchando» la voz guía cada oración y va marcando los pasos sola. Suena con la voz de tu dispositivo: en Edge, Chrome, iPhone o Android suele ser bastante natural.</p>
+        <div class="ros-progreso" id="ros-progreso"><span id="ros-cuenta"></span><span class="ros-barra"><i id="ros-barra"></i></span><button type="button" class="btn btn-voz" id="ros-play" aria-pressed="false"><span data-t="ros.escucharTodo">Rezar escuchando</span></button><button type="button" class="btn" id="coro-abrir" aria-expanded="false" aria-controls="coro-panel"><span data-t="coro.boton">Rezar a dos coros</span></button><button type="button" class="btn" id="ros-reset" data-t="ros.reiniciar">Empezar de nuevo</button></div>
+        <div class="coro-panel" id="coro-panel" hidden>
+          <p class="navi-lead" data-t="coro.lead">Tú dices tu parte y la web contesta con la suya, como al rezar en la iglesia.</p>
+          <fieldset><legend data-t="coro.rol">¿Qué parte dices tú?</legend>
+            <label><input type="radio" name="coro-rol" value="responde" checked> <span data-t="coro.yoResponde">Yo respondo (la web guía)</span></label>
+            <label><input type="radio" name="coro-rol" value="guia"> <span data-t="coro.yoGuia">Yo guío (la web responde)</span></label>
+          </fieldset>
+          <fieldset><legend data-t="coro.avance">Cuando termino mi parte…</legend>
+            <label><input type="radio" name="coro-modo" value="boton" checked> <span data-t="coro.modoBoton">Toco «Sigue»</span></label>
+            <label><input type="radio" name="coro-modo" value="pausa"> <span data-t="coro.modoPausa">Sigue solo, tras una pausa</span></label>
+            <label class="coro-vel"><span data-t="coro.ritmo">Ritmo:</span> <select id="coro-vel"><option value="despacio">Despacio</option><option value="normal" selected>Normal</option><option value="rapido">Rápido</option></select></label>
+          </fieldset>
+          <button type="button" class="btn btn--solido" id="coro-empezar" data-t="coro.empezar">Empezar</button>
+        </div>
         <ol class="ros-pasos-g" id="ros-pasos-g"></ol>
         <p class="lec-fuente"><span data-t="ros.metodo">Método paso a paso inspirado en el Rosario interactivo de Radio María España.</span></p>
       </div>
@@ -171,6 +194,38 @@
       <div id="orc-lista"></div>
       <p class="lec-fuente" id="orc-solo-es"></p>
       <p class="lec-fuente"><span data-t="lat.fuente">Textos: Oraciones Latín-Castellano. La lectura en voz alta usa la voz de tu dispositivo (para el latín, una voz italiana).</span></p>
+    </section>
+    <section class="ora-panel" id="misa">
+      <h2 data-t="misa.titulo">Respuestas de la Misa</h2>
+      <p class="navi-lead" data-t="misa.lead">Todo lo que dice el pueblo en la Misa, en orden. Lo del sacerdote va en pequeño; lo que respondemos todos, en grande.</p>
+      <div class="misa-herr"><button type="button" class="btn btn--solido" id="misa-grande" aria-pressed="false"><span data-t="misa.grande">Ver en grande durante la misa</span></button></div>
+      <div class="misa" id="misa-texto"><p class="vacio" data-t="common.cargando">Cargando…</p></div>
+      <p class="lec-fuente" id="misa-fuente"></p>
+    </section>
+    <section class="ora-panel" id="viacrucis">
+      <h2 data-t="vc.titulo">Vía Crucis</h2>
+      <p class="navi-lead" data-t="vc.lead">Acompaña a Jesús en el camino de la cruz, estación por estación. Puedes leerlo o rezarlo escuchando.</p>
+      <div class="ros-progreso guia-barra"><span id="vc-cuenta"></span><button type="button" class="btn btn-voz" id="vc-play" aria-pressed="false"><span data-t="ros.escucharTodo">Rezar escuchando</span></button></div>
+      <ol class="vc-lista" id="vc-lista"><li class="vacio" data-t="common.cargando">Cargando…</li></ol>
+      <p class="lec-fuente" id="vc-solo-es"></p>
+    </section>
+    <section class="ora-panel" id="novena">
+      <h2 id="nov-titulo" data-t="nov.titulo">Novena</h2>
+      <p class="navi-lead" id="nov-lead" data-t="nov.lead">Nueve días de oración, cada día con su intención.</p>
+      <div id="nov-cuerpo"><p class="vacio" data-t="common.cargando">Cargando…</p></div>
+    </section>
+    <section class="ora-panel" id="confesion">
+      <h2 data-t="conf.titulo">Confesión</h2>
+      <div class="aviso-conf"><p id="conf-aviso"></p><a class="enlace-flecha flecha" href="contacto.html" data-t="conf.contacto">Contactar con la parroquia</a></div>
+      <h3 class="rotulo" data-t="conf.pasos">Cómo confesarse</h3>
+      <ol class="conf-pasos" id="conf-pasos"></ol>
+      <details class="lec-item"><summary data-t="conf.dialogo">Paso a paso con el sacerdote</summary><div class="lec-texto"><ol class="conf-dialogo" id="conf-dialogo"></ol></div></details>
+      <h3 class="rotulo" data-t="conf.examen">Examen de conciencia</h3>
+      <p class="navi-lead" data-t="conf.examenLead">Unas preguntas para revisar la propia vida con sinceridad. No hace falta recorrerlas todas: detente en las que más te hablen.</p>
+      <div id="conf-examen"></div>
+      <h3 class="rotulo" data-t="conf.contricion">Acto de contrición</h3>
+      <div class="lec-texto" id="conf-contricion"></div>
+      <p class="lec-fuente" id="conf-solo-es"></p>
     </section>
   </div>
 </section>

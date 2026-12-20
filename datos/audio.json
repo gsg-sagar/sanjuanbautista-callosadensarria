@@ -1,0 +1,1136 @@
+{
+ "generado": "2026-12-20",
+ "voces": {
+  "guia": "es-ES-AlvaroNeural",
+  "respuesta": "es-ES-ElviraNeural",
+  "oraciones": "es-ES-ElviraNeural",
+  "latin": "it-IT-DiegoNeural"
+ },
+ "audios": {
+  "rg-senal": {
+   "f": "rg-senal.mp3",
+   "h": "od6yob",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-contricion": {
+   "f": "rg-contricion.mp3",
+   "h": "1jxknl1",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-credo": {
+   "f": "rg-credo.mp3",
+   "h": "122yhku",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-padrenuestro": {
+   "f": "rg-padrenuestro.mp3",
+   "h": "7x80dr",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "rg-avemaria": {
+   "f": "rg-avemaria.mp3",
+   "h": "7sdti2",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "rg-gloria": {
+   "f": "rg-gloria.mp3",
+   "h": "l4styd",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "rg-fatima": {
+   "f": "rg-fatima.mp3",
+   "h": "1sdivrm",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-maria": {
+   "f": "rg-maria.mp3",
+   "h": "16pek85",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-salve": {
+   "f": "rg-salve.mp3",
+   "h": "1cfv2we",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "rg-amparo": {
+   "f": "rg-amparo.mp3",
+   "h": "xmfa5i",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-oracionFinal": {
+   "f": "rg-oracionFinal.mp3",
+   "h": "hs2ssy",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-apertura1": {
+   "f": "rg-apertura1.mp3",
+   "h": "1los06o",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "rg-apertura2": {
+   "f": "rg-apertura2.mp3",
+   "h": "v9w05n",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "rg-jaculatoria": {
+   "f": "rg-jaculatoria.mp3",
+   "h": "a0lz63",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "rg-mist-gozosos-1": {
+   "f": "rg-mist-gozosos-1.mp3",
+   "h": "1de3pej",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gozosos-2": {
+   "f": "rg-mist-gozosos-2.mp3",
+   "h": "1p4z4tr",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gozosos-3": {
+   "f": "rg-mist-gozosos-3.mp3",
+   "h": "19p999u",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gozosos-4": {
+   "f": "rg-mist-gozosos-4.mp3",
+   "h": "17eqmwr",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gozosos-5": {
+   "f": "rg-mist-gozosos-5.mp3",
+   "h": "1qzvv9",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-luminosos-1": {
+   "f": "rg-mist-luminosos-1.mp3",
+   "h": "sbv1f5",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-luminosos-2": {
+   "f": "rg-mist-luminosos-2.mp3",
+   "h": "abxqld",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-luminosos-3": {
+   "f": "rg-mist-luminosos-3.mp3",
+   "h": "aloi7r",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-luminosos-4": {
+   "f": "rg-mist-luminosos-4.mp3",
+   "h": "1haq210",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-luminosos-5": {
+   "f": "rg-mist-luminosos-5.mp3",
+   "h": "dflno",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-dolorosos-1": {
+   "f": "rg-mist-dolorosos-1.mp3",
+   "h": "1xofiw4",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-dolorosos-2": {
+   "f": "rg-mist-dolorosos-2.mp3",
+   "h": "hdqifr",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-dolorosos-3": {
+   "f": "rg-mist-dolorosos-3.mp3",
+   "h": "rm7wlc",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-dolorosos-4": {
+   "f": "rg-mist-dolorosos-4.mp3",
+   "h": "100ej3l",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-dolorosos-5": {
+   "f": "rg-mist-dolorosos-5.mp3",
+   "h": "5ihuh5",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gloriosos-1": {
+   "f": "rg-mist-gloriosos-1.mp3",
+   "h": "xwg62a",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gloriosos-2": {
+   "f": "rg-mist-gloriosos-2.mp3",
+   "h": "h9mxgz",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gloriosos-3": {
+   "f": "rg-mist-gloriosos-3.mp3",
+   "h": "1giimj9",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gloriosos-4": {
+   "f": "rg-mist-gloriosos-4.mp3",
+   "h": "uaaqbo",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "rg-mist-gloriosos-5": {
+   "f": "rg-mist-gloriosos-5.mp3",
+   "h": "th3jkl",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "ros-letanias": {
+   "f": "ros-letanias.mp3",
+   "h": "g4szg1",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "orc-por-la-senal": {
+   "f": "orc-por-la-senal.mp3",
+   "h": "od6yob",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-padre-nuestro": {
+   "f": "orc-padre-nuestro.mp3",
+   "h": "7x80dr",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-avemaria": {
+   "f": "orc-avemaria.mp3",
+   "h": "7sdti2",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-gloria": {
+   "f": "orc-gloria.mp3",
+   "h": "l4styd",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-credo": {
+   "f": "orc-credo.mp3",
+   "h": "122yhku",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-yo-confieso": {
+   "f": "orc-yo-confieso.mp3",
+   "h": "rlguaq",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-acto-de-contricion": {
+   "f": "orc-acto-de-contricion.mp3",
+   "h": "1jxknl1",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-angelus": {
+   "f": "orc-angelus.mp3",
+   "h": "1fz4a1w",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-regina-coeli": {
+   "f": "orc-regina-coeli.mp3",
+   "h": "ul4f6b",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-salve": {
+   "f": "orc-salve.mp3",
+   "h": "1cfv2we",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-bajo-tu-amparo": {
+   "f": "orc-bajo-tu-amparo.mp3",
+   "h": "xmfa5i",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-acordaos": {
+   "f": "orc-acordaos.mp3",
+   "h": "1y40tne",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-magnificat": {
+   "f": "orc-magnificat.mp3",
+   "h": "owmuls",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-ven-espiritu-santo": {
+   "f": "orc-ven-espiritu-santo.mp3",
+   "h": "3srkx5",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-ven-espiritu-creador": {
+   "f": "orc-ven-espiritu-creador.mp3",
+   "h": "irfdbk",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-alma-de-cristo": {
+   "f": "orc-alma-de-cristo.mp3",
+   "h": "1vrziny",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-coronilla-de-la-divina-misericordia": {
+   "f": "orc-coronilla-de-la-divina-misericordia.mp3",
+   "h": "ekqlfx",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-comunion-espiritual": {
+   "f": "orc-comunion-espiritual.mp3",
+   "h": "1tjsix",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-angel-de-la-guarda": {
+   "f": "orc-angel-de-la-guarda.mp3",
+   "h": "ohbvlz",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-bendicion-de-la-mesa": {
+   "f": "orc-bendicion-de-la-mesa.mp3",
+   "h": "de3nwa",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-por-los-difuntos": {
+   "f": "orc-por-los-difuntos.mp3",
+   "h": "r6t5j1",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "orc-tantum-ergo": {
+   "f": "orc-tantum-ergo.mp3",
+   "h": "1l98995",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-pater-noster-es": {
+   "f": "lat-pater-noster-es.mp3",
+   "h": "14hg9hf",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-pater-noster-la": {
+   "f": "lat-pater-noster-la.mp3",
+   "h": "ehs31f",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-ave-maria-es": {
+   "f": "lat-ave-maria-es.mp3",
+   "h": "1w2h9wx",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-ave-maria-la": {
+   "f": "lat-ave-maria-la.mp3",
+   "h": "1v7jebc",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-credo-es": {
+   "f": "lat-credo-es.mp3",
+   "h": "ripx8y",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-credo-la": {
+   "f": "lat-credo-la.mp3",
+   "h": "1tuvi4k",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-gloria-es": {
+   "f": "lat-gloria-es.mp3",
+   "h": "ltvchd",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-gloria-la": {
+   "f": "lat-gloria-la.mp3",
+   "h": "hbndxi",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-salve-regina-es": {
+   "f": "lat-salve-regina-es.mp3",
+   "h": "1mlg87q",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-salve-regina-la": {
+   "f": "lat-salve-regina-la.mp3",
+   "h": "1mf92t3",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-angelus-es": {
+   "f": "lat-angelus-es.mp3",
+   "h": "5yhk4x",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-angelus-la": {
+   "f": "lat-angelus-la.mp3",
+   "h": "1cgorjb",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-confiteor-es": {
+   "f": "lat-confiteor-es.mp3",
+   "h": "1p114kr",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-confiteor-la": {
+   "f": "lat-confiteor-la.mp3",
+   "h": "b3ay5k",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-anima-christi-es": {
+   "f": "lat-anima-christi-es.mp3",
+   "h": "xsxcsk",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-anima-christi-la": {
+   "f": "lat-anima-christi-la.mp3",
+   "h": "1dgnjge",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-sub-tuum-es": {
+   "f": "lat-sub-tuum-es.mp3",
+   "h": "xnfjlz",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-sub-tuum-la": {
+   "f": "lat-sub-tuum-la.mp3",
+   "h": "18onfl1",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-memorare-es": {
+   "f": "lat-memorare-es.mp3",
+   "h": "npnp5b",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-memorare-la": {
+   "f": "lat-memorare-la.mp3",
+   "h": "3jc76t",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-magnificat-es": {
+   "f": "lat-magnificat-es.mp3",
+   "h": "1n3apcs",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-magnificat-la": {
+   "f": "lat-magnificat-la.mp3",
+   "h": "wqw5ka",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-veni-creator-es": {
+   "f": "lat-veni-creator-es.mp3",
+   "h": "1hnbu42",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-veni-creator-la": {
+   "f": "lat-veni-creator-la.mp3",
+   "h": "7icd2m",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-requiem-es": {
+   "f": "lat-requiem-es.mp3",
+   "h": "12e99hw",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-requiem-la": {
+   "f": "lat-requiem-la.mp3",
+   "h": "11ypna9",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-signum-crucis-es": {
+   "f": "lat-signum-crucis-es.mp3",
+   "h": "8zz2ml",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-signum-crucis-la": {
+   "f": "lat-signum-crucis-la.mp3",
+   "h": "1g6uw61",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-acto-contricion-es": {
+   "f": "lat-acto-contricion-es.mp3",
+   "h": "1uxgqqi",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-acto-contricion-la": {
+   "f": "lat-acto-contricion-la.mp3",
+   "h": "en1ibv",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-angel-guarda-es": {
+   "f": "lat-angel-guarda-es.mp3",
+   "h": "1c9o969",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-angel-guarda-la": {
+   "f": "lat-angel-guarda-la.mp3",
+   "h": "nd9dsa",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-regina-caeli-es": {
+   "f": "lat-regina-caeli-es.mp3",
+   "h": "8y84dc",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-regina-caeli-la": {
+   "f": "lat-regina-caeli-la.mp3",
+   "h": "1rq8lw9",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "lat-tantum-ergo-es": {
+   "f": "lat-tantum-ergo-es.mp3",
+   "h": "riyfeb",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "lat-tantum-ergo-la": {
+   "f": "lat-tantum-ergo-la.mp3",
+   "h": "1q7jb28",
+   "v": "it-IT-DiegoNeural-12%"
+  },
+  "co-g-od6yob": {
+   "f": "co-g-od6yob.mp3",
+   "h": "od6yob",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1jxknl1": {
+   "f": "co-g-1jxknl1.mp3",
+   "h": "1jxknl1",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-122yhku": {
+   "f": "co-g-122yhku.mp3",
+   "h": "122yhku",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-mnqo8j": {
+   "f": "co-g-mnqo8j.mp3",
+   "h": "mnqo8j",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-14w7lk3": {
+   "f": "co-r-14w7lk3.mp3",
+   "h": "14w7lk3",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-x35noo": {
+   "f": "co-g-x35noo.mp3",
+   "h": "x35noo",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-102erdn": {
+   "f": "co-r-102erdn.mp3",
+   "h": "102erdn",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-169vl5m": {
+   "f": "co-g-169vl5m.mp3",
+   "h": "169vl5m",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-2s6sey": {
+   "f": "co-r-2s6sey.mp3",
+   "h": "2s6sey",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-1sdivrm": {
+   "f": "co-g-1sdivrm.mp3",
+   "h": "1sdivrm",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-16pek85": {
+   "f": "co-g-16pek85.mp3",
+   "h": "16pek85",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-a4oc0z": {
+   "f": "co-g-a4oc0z.mp3",
+   "h": "a4oc0z",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-1c0hun4": {
+   "f": "co-r-1c0hun4.mp3",
+   "h": "1c0hun4",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-xmfa5i": {
+   "f": "co-g-xmfa5i.mp3",
+   "h": "xmfa5i",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-hs2ssy": {
+   "f": "co-g-hs2ssy.mp3",
+   "h": "hs2ssy",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1q7e845": {
+   "f": "co-g-1q7e845.mp3",
+   "h": "1q7e845",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-neneh4": {
+   "f": "co-r-neneh4.mp3",
+   "h": "neneh4",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-bbq4se": {
+   "f": "co-g-bbq4se.mp3",
+   "h": "bbq4se",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-f0aah2": {
+   "f": "co-r-f0aah2.mp3",
+   "h": "f0aah2",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-xh13u5": {
+   "f": "co-g-xh13u5.mp3",
+   "h": "xh13u5",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-aqxdyj": {
+   "f": "co-r-aqxdyj.mp3",
+   "h": "aqxdyj",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-1iabadj": {
+   "f": "co-g-1iabadj.mp3",
+   "h": "1iabadj",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-1iabadj": {
+   "f": "co-r-1iabadj.mp3",
+   "h": "1iabadj",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-1vw5yh3": {
+   "f": "co-g-1vw5yh3.mp3",
+   "h": "1vw5yh3",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-1vw5yh3": {
+   "f": "co-r-1vw5yh3.mp3",
+   "h": "1vw5yh3",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-lawtwi": {
+   "f": "co-g-lawtwi.mp3",
+   "h": "lawtwi",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-lawtwi": {
+   "f": "co-r-lawtwi.mp3",
+   "h": "lawtwi",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-51nq80": {
+   "f": "co-g-51nq80.mp3",
+   "h": "51nq80",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-51nq80": {
+   "f": "co-r-51nq80.mp3",
+   "h": "51nq80",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-14z4zci": {
+   "f": "co-g-14z4zci.mp3",
+   "h": "14z4zci",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-109lpdv": {
+   "f": "co-r-109lpdv.mp3",
+   "h": "109lpdv",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-10r5y2z": {
+   "f": "co-g-10r5y2z.mp3",
+   "h": "10r5y2z",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-h22mfe": {
+   "f": "co-g-h22mfe.mp3",
+   "h": "h22mfe",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-wbpeui": {
+   "f": "co-g-wbpeui.mp3",
+   "h": "wbpeui",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-i2saya": {
+   "f": "co-g-i2saya.mp3",
+   "h": "i2saya",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-zzhhp0": {
+   "f": "co-r-zzhhp0.mp3",
+   "h": "zzhhp0",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-r-13i3z0a": {
+   "f": "co-r-13i3z0a.mp3",
+   "h": "13i3z0a",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-r-12dlmy5": {
+   "f": "co-r-12dlmy5.mp3",
+   "h": "12dlmy5",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-kxwmxk": {
+   "f": "co-g-kxwmxk.mp3",
+   "h": "kxwmxk",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-r-1j8kjpf": {
+   "f": "co-r-1j8kjpf.mp3",
+   "h": "1j8kjpf",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "co-g-1yrhjjr": {
+   "f": "co-g-1yrhjjr.mp3",
+   "h": "1yrhjjr",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1hpds35": {
+   "f": "co-g-1hpds35.mp3",
+   "h": "1hpds35",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-c63jm3": {
+   "f": "co-g-c63jm3.mp3",
+   "h": "c63jm3",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-346320": {
+   "f": "co-g-346320.mp3",
+   "h": "346320",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-s26g4h": {
+   "f": "co-g-s26g4h.mp3",
+   "h": "s26g4h",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-bduc9k": {
+   "f": "co-g-bduc9k.mp3",
+   "h": "bduc9k",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1533nu1": {
+   "f": "co-g-1533nu1.mp3",
+   "h": "1533nu1",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1fiu1js": {
+   "f": "co-g-1fiu1js.mp3",
+   "h": "1fiu1js",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-l7wd1c": {
+   "f": "co-g-l7wd1c.mp3",
+   "h": "l7wd1c",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-e04gfs": {
+   "f": "co-g-e04gfs.mp3",
+   "h": "e04gfs",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-8g0ce3": {
+   "f": "co-g-8g0ce3.mp3",
+   "h": "8g0ce3",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-w6lwny": {
+   "f": "co-g-w6lwny.mp3",
+   "h": "w6lwny",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1twfa69": {
+   "f": "co-g-1twfa69.mp3",
+   "h": "1twfa69",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-20b4i6": {
+   "f": "co-g-20b4i6.mp3",
+   "h": "20b4i6",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-11bjyoj": {
+   "f": "co-g-11bjyoj.mp3",
+   "h": "11bjyoj",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-15xo37f": {
+   "f": "co-g-15xo37f.mp3",
+   "h": "15xo37f",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-tog66z": {
+   "f": "co-g-tog66z.mp3",
+   "h": "tog66z",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1rs1gzw": {
+   "f": "co-g-1rs1gzw.mp3",
+   "h": "1rs1gzw",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1ory4b0": {
+   "f": "co-g-1ory4b0.mp3",
+   "h": "1ory4b0",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1g3dsx7": {
+   "f": "co-g-1g3dsx7.mp3",
+   "h": "1g3dsx7",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1i6eafv": {
+   "f": "co-g-1i6eafv.mp3",
+   "h": "1i6eafv",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-425ck8": {
+   "f": "co-g-425ck8.mp3",
+   "h": "425ck8",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-106zpzs": {
+   "f": "co-g-106zpzs.mp3",
+   "h": "106zpzs",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1rognpd": {
+   "f": "co-g-1rognpd.mp3",
+   "h": "1rognpd",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-12e0kiy": {
+   "f": "co-g-12e0kiy.mp3",
+   "h": "12e0kiy",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-lxzkce": {
+   "f": "co-g-lxzkce.mp3",
+   "h": "lxzkce",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-zurx9s": {
+   "f": "co-g-zurx9s.mp3",
+   "h": "zurx9s",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-j7u34f": {
+   "f": "co-g-j7u34f.mp3",
+   "h": "j7u34f",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1j180iy": {
+   "f": "co-g-1j180iy.mp3",
+   "h": "1j180iy",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-ojntt4": {
+   "f": "co-g-ojntt4.mp3",
+   "h": "ojntt4",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-56v1tv": {
+   "f": "co-g-56v1tv.mp3",
+   "h": "56v1tv",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-9hcg1e": {
+   "f": "co-g-9hcg1e.mp3",
+   "h": "9hcg1e",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1mzluqm": {
+   "f": "co-g-1mzluqm.mp3",
+   "h": "1mzluqm",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1ywe3wb": {
+   "f": "co-g-1ywe3wb.mp3",
+   "h": "1ywe3wb",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-qrty40": {
+   "f": "co-g-qrty40.mp3",
+   "h": "qrty40",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-11xp8sk": {
+   "f": "co-g-11xp8sk.mp3",
+   "h": "11xp8sk",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1dx1dql": {
+   "f": "co-g-1dx1dql.mp3",
+   "h": "1dx1dql",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-mcerw": {
+   "f": "co-g-mcerw.mp3",
+   "h": "mcerw",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-125avem": {
+   "f": "co-g-125avem.mp3",
+   "h": "125avem",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-bbdai0": {
+   "f": "co-g-bbdai0.mp3",
+   "h": "bbdai0",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-142ni3u": {
+   "f": "co-g-142ni3u.mp3",
+   "h": "142ni3u",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1u7dl4j": {
+   "f": "co-g-1u7dl4j.mp3",
+   "h": "1u7dl4j",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1w2s3ft": {
+   "f": "co-g-1w2s3ft.mp3",
+   "h": "1w2s3ft",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-2hhgob": {
+   "f": "co-g-2hhgob.mp3",
+   "h": "2hhgob",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-nt3k0a": {
+   "f": "co-g-nt3k0a.mp3",
+   "h": "nt3k0a",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1hrbrqm": {
+   "f": "co-g-1hrbrqm.mp3",
+   "h": "1hrbrqm",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1egr00i": {
+   "f": "co-g-1egr00i.mp3",
+   "h": "1egr00i",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1usgkse": {
+   "f": "co-g-1usgkse.mp3",
+   "h": "1usgkse",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-chiepp": {
+   "f": "co-g-chiepp.mp3",
+   "h": "chiepp",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-1dir5we": {
+   "f": "co-g-1dir5we.mp3",
+   "h": "1dir5we",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-xrmpon": {
+   "f": "co-g-xrmpon.mp3",
+   "h": "xrmpon",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-13ljjyx": {
+   "f": "co-g-13ljjyx.mp3",
+   "h": "13ljjyx",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "co-g-9lqn0p": {
+   "f": "co-g-9lqn0p.mp3",
+   "h": "9lqn0p",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "vc-inicio": {
+   "f": "vc-inicio.mp3",
+   "h": "a6fvl6",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "vc-1": {
+   "f": "vc-1.mp3",
+   "h": "mf2v6i",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-2": {
+   "f": "vc-2.mp3",
+   "h": "4tfxvg",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-3": {
+   "f": "vc-3.mp3",
+   "h": "1vkvqj5",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-4": {
+   "f": "vc-4.mp3",
+   "h": "sdwbbk",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-5": {
+   "f": "vc-5.mp3",
+   "h": "kxuy6d",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-6": {
+   "f": "vc-6.mp3",
+   "h": "qtsfpf",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-7": {
+   "f": "vc-7.mp3",
+   "h": "yy2bak",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-8": {
+   "f": "vc-8.mp3",
+   "h": "wi8hil",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-9": {
+   "f": "vc-9.mp3",
+   "h": "rjpkay",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-10": {
+   "f": "vc-10.mp3",
+   "h": "1t54ypn",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-11": {
+   "f": "vc-11.mp3",
+   "h": "15fhwnk",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-12": {
+   "f": "vc-12.mp3",
+   "h": "c6zndl",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-13": {
+   "f": "vc-13.mp3",
+   "h": "1rt1b1k",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-14": {
+   "f": "vc-14.mp3",
+   "h": "jqlxk8",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%"
+  },
+  "vc-final": {
+   "f": "vc-final.mp3",
+   "h": "v2q5q3",
+   "v": "es-ES-AlvaroNeural-6%"
+  },
+  "nov-inmaculada-oracion": {
+   "f": "nov-inmaculada-oracion.mp3",
+   "h": "1o9my6c",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-1": {
+   "f": "nov-inmaculada-1.mp3",
+   "h": "1j1wfxf",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-2": {
+   "f": "nov-inmaculada-2.mp3",
+   "h": "mrfjfe",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-3": {
+   "f": "nov-inmaculada-3.mp3",
+   "h": "wlxxni",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-4": {
+   "f": "nov-inmaculada-4.mp3",
+   "h": "1wkspih",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-5": {
+   "f": "nov-inmaculada-5.mp3",
+   "h": "oan3x6",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-6": {
+   "f": "nov-inmaculada-6.mp3",
+   "h": "2j3qu6",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-7": {
+   "f": "nov-inmaculada-7.mp3",
+   "h": "1u5gsls",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-8": {
+   "f": "nov-inmaculada-8.mp3",
+   "h": "bgt7rh",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-inmaculada-9": {
+   "f": "nov-inmaculada-9.mp3",
+   "h": "1pxrr9b",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-oracion": {
+   "f": "nov-injurias-oracion.mp3",
+   "h": "sc5zm4",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-1": {
+   "f": "nov-injurias-1.mp3",
+   "h": "t1cv90",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-2": {
+   "f": "nov-injurias-2.mp3",
+   "h": "1m14ykj",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-3": {
+   "f": "nov-injurias-3.mp3",
+   "h": "bpv2s8",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-4": {
+   "f": "nov-injurias-4.mp3",
+   "h": "c30s7a",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-5": {
+   "f": "nov-injurias-5.mp3",
+   "h": "1gk1h02",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-6": {
+   "f": "nov-injurias-6.mp3",
+   "h": "vbhuid",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-7": {
+   "f": "nov-injurias-7.mp3",
+   "h": "g37hwd",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-8": {
+   "f": "nov-injurias-8.mp3",
+   "h": "1yxvtyi",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "nov-injurias-9": {
+   "f": "nov-injurias-9.mp3",
+   "h": "1c9xx0s",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "conf-contricion": {
+   "f": "conf-contricion.mp3",
+   "h": "1jxknl1",
+   "v": "es-ES-ElviraNeural-6%"
+  },
+  "mediodia-angelus": {
+   "f": "mediodia-angelus.mp3",
+   "h": "btr2p2",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%"
+  },
+  "mediodia-regina": {
+   "f": "mediodia-regina.mp3",
+   "h": "ul4f6b",
+   "v": "es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%|es-ES-ElviraNeural-6%|es-ES-AlvaroNeural-6%"
+  }
+ }
+}

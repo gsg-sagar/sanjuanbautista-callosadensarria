@@ -1,0 +1,294 @@
+{
+ "fuente": "Respuestas del pueblo según el Misal Romano (Conferencia Episcopal Española, 3.ª edición, 2016).",
+ "partes": [
+  {
+   "titulo": "Ritos iniciales",
+   "lineas": [
+    {
+     "s": "En el nombre del Padre, y del Hijo, y del Espíritu Santo."
+    },
+    {
+     "p": "Amén."
+    },
+    {
+     "s": "La gracia de nuestro Señor Jesucristo, el amor del Padre y la comunión del Espíritu Santo estén con todos vosotros."
+    },
+    {
+     "p": "Y con tu espíritu."
+    },
+    {
+     "i": "Saludo breve: «El Señor esté con vosotros»."
+    },
+    {
+     "p": "Y con tu espíritu."
+    }
+   ]
+  },
+  {
+   "titulo": "Acto penitencial",
+   "lineas": [
+    {
+     "p": "Yo confieso ante Dios todopoderoso y ante vosotros, hermanos, que he pecado mucho de pensamiento, palabra, obra y omisión. Por mi culpa, por mi culpa, por mi gran culpa. Por eso ruego a santa María, siempre Virgen, a los ángeles, a los santos y a vosotros, hermanos, que intercedáis por mí ante Dios, nuestro Señor."
+    },
+    {
+     "s": "Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna."
+    },
+    {
+     "p": "Amén."
+    },
+    {
+     "s": "Señor, ten piedad."
+    },
+    {
+     "p": "Señor, ten piedad."
+    },
+    {
+     "s": "Cristo, ten piedad."
+    },
+    {
+     "p": "Cristo, ten piedad."
+    },
+    {
+     "s": "Señor, ten piedad."
+    },
+    {
+     "p": "Señor, ten piedad."
+    }
+   ]
+  },
+  {
+   "titulo": "Gloria",
+   "nota": "No se dice en Adviento ni en Cuaresma, salvo en las solemnidades y fiestas.",
+   "oculto_en": [
+    "adviento",
+    "cuaresma"
+   ],
+   "lineas": [
+    {
+     "p": "Gloria a Dios en el cielo, y en la tierra paz a los hombres que ama el Señor.\nPor tu inmensa gloria te alabamos, te bendecimos, te adoramos, te glorificamos, te damos gracias, Señor Dios, Rey celestial, Dios Padre todopoderoso.\nSeñor, Hijo único, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre; tú que quitas el pecado del mundo, ten piedad de nosotros; tú que quitas el pecado del mundo, atiende nuestra súplica; tú que estás sentado a la derecha del Padre, ten piedad de nosotros;\nporque solo tú eres Santo, solo tú Señor, solo tú Altísimo, Jesucristo, con el Espíritu Santo en la gloria de Dios Padre. Amén."
+    }
+   ]
+  },
+  {
+   "titulo": "Liturgia de la Palabra",
+   "lineas": [
+    {
+     "i": "Después de la oración colecta:"
+    },
+    {
+     "p": "Amén."
+    },
+    {
+     "i": "Al terminar la primera y la segunda lectura:"
+    },
+    {
+     "s": "Palabra de Dios."
+    },
+    {
+     "p": "Te alabamos, Señor."
+    },
+    {
+     "i": "En el salmo, el pueblo repite la respuesta que dice el salmista (la tienes en «Lecturas de hoy»)."
+    },
+    {
+     "i": "Antes del Evangelio se canta el Aleluya (en Cuaresma se sustituye por otra aclamación)."
+    },
+    {
+     "s": "El Señor esté con vosotros."
+    },
+    {
+     "p": "Y con tu espíritu."
+    },
+    {
+     "s": "Lectura del santo Evangelio según san N."
+    },
+    {
+     "p": "Gloria a ti, Señor."
+    },
+    {
+     "s": "Palabra del Señor."
+    },
+    {
+     "p": "Gloria a ti, Señor Jesús."
+    }
+   ]
+  },
+  {
+   "titulo": "Credo",
+   "nota": "Domingos y solemnidades. También puede rezarse el Credo de los Apóstoles.",
+   "lineas": [
+    {
+     "p": "Creo en un solo Dios, Padre todopoderoso, Creador del cielo y de la tierra, de todo lo visible y lo invisible.\nCreo en un solo Señor, Jesucristo, Hijo único de Dios, nacido del Padre antes de todos los siglos: Dios de Dios, Luz de Luz, Dios verdadero de Dios verdadero, engendrado, no creado, de la misma naturaleza del Padre, por quien todo fue hecho; que por nosotros, los hombres, y por nuestra salvación bajó del cielo,"
+    },
+    {
+     "i": "(todos se inclinan)"
+    },
+    {
+     "p": "y por obra del Espíritu Santo se encarnó de María, la Virgen, y se hizo hombre;"
+    },
+    {
+     "p": "y por nuestra causa fue crucificado en tiempos de Poncio Pilato; padeció y fue sepultado, y resucitó al tercer día, según las Escrituras, y subió al cielo, y está sentado a la derecha del Padre; y de nuevo vendrá con gloria para juzgar a vivos y muertos, y su reino no tendrá fin.\nCreo en el Espíritu Santo, Señor y dador de vida, que procede del Padre y del Hijo, que con el Padre y el Hijo recibe una misma adoración y gloria, y que habló por los profetas.\nCreo en la Iglesia, que es una, santa, católica y apostólica. Confieso que hay un solo bautismo para el perdón de los pecados. Espero la resurrección de los muertos y la vida del mundo futuro. Amén."
+    }
+   ]
+  },
+  {
+   "titulo": "Oración de los fieles",
+   "lineas": [
+    {
+     "i": "A cada petición se responde, por ejemplo:"
+    },
+    {
+     "p": "Te rogamos, óyenos."
+    }
+   ]
+  },
+  {
+   "titulo": "Liturgia eucarística",
+   "lineas": [
+    {
+     "s": "Bendito seas, Señor, Dios del universo, por este pan…"
+    },
+    {
+     "p": "Bendito seas por siempre, Señor."
+    },
+    {
+     "s": "Orad, hermanos, para que este sacrificio, mío y vuestro, sea agradable a Dios, Padre todopoderoso."
+    },
+    {
+     "p": "El Señor reciba de tus manos este sacrificio, para alabanza y gloria de su nombre, para nuestro bien y el de toda su santa Iglesia."
+    },
+    {
+     "i": "Después de la oración sobre las ofrendas:"
+    },
+    {
+     "p": "Amén."
+    },
+    {
+     "s": "El Señor esté con vosotros."
+    },
+    {
+     "p": "Y con tu espíritu."
+    },
+    {
+     "s": "Levantemos el corazón."
+    },
+    {
+     "p": "Lo tenemos levantado hacia el Señor."
+    },
+    {
+     "s": "Demos gracias al Señor, nuestro Dios."
+    },
+    {
+     "p": "Es justo y necesario."
+    }
+   ]
+  },
+  {
+   "titulo": "Santo",
+   "lineas": [
+    {
+     "p": "Santo, Santo, Santo es el Señor, Dios del universo.\nLlenos están el cielo y la tierra de tu gloria.\nHosanna en el cielo.\nBendito el que viene en nombre del Señor.\nHosanna en el cielo."
+    }
+   ]
+  },
+  {
+   "titulo": "Aclamación después de la consagración",
+   "lineas": [
+    {
+     "s": "Este es el Misterio de la fe."
+    },
+    {
+     "p": "Anunciamos tu muerte, proclamamos tu resurrección. ¡Ven, Señor Jesús!"
+    },
+    {
+     "i": "O bien:"
+    },
+    {
+     "p": "Cada vez que comemos de este pan y bebemos de este cáliz, anunciamos tu muerte, Señor, hasta que vuelvas."
+    },
+    {
+     "i": "O bien:"
+    },
+    {
+     "p": "Por tu cruz y resurrección nos has salvado, Señor."
+    },
+    {
+     "s": "Por Cristo, con él y en él…"
+    },
+    {
+     "p": "Amén."
+    }
+   ]
+  },
+  {
+   "titulo": "Rito de la comunión",
+   "lineas": [
+    {
+     "p": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal."
+    },
+    {
+     "s": "Líbranos de todos los males, Señor…"
+    },
+    {
+     "p": "Tuyo es el reino, tuyo el poder y la gloria, por siempre, Señor."
+    },
+    {
+     "s": "Señor Jesucristo, que dijiste a tus apóstoles…"
+    },
+    {
+     "p": "Amén."
+    },
+    {
+     "s": "La paz del Señor esté siempre con vosotros."
+    },
+    {
+     "p": "Y con tu espíritu."
+    },
+    {
+     "p": "Cordero de Dios, que quitas el pecado del mundo, ten piedad de nosotros.\nCordero de Dios, que quitas el pecado del mundo, ten piedad de nosotros.\nCordero de Dios, que quitas el pecado del mundo, danos la paz."
+    },
+    {
+     "s": "Este es el Cordero de Dios, que quita el pecado del mundo. Dichosos los invitados a la cena del Señor."
+    },
+    {
+     "p": "Señor, no soy digno de que entres en mi casa, pero una palabra tuya bastará para sanarme."
+    },
+    {
+     "s": "El Cuerpo de Cristo."
+    },
+    {
+     "p": "Amén."
+    },
+    {
+     "i": "Después de la oración después de la comunión:"
+    },
+    {
+     "p": "Amén."
+    }
+   ]
+  },
+  {
+   "titulo": "Rito de conclusión",
+   "lineas": [
+    {
+     "s": "El Señor esté con vosotros."
+    },
+    {
+     "p": "Y con tu espíritu."
+    },
+    {
+     "s": "La bendición de Dios todopoderoso, Padre, Hijo ✠ y Espíritu Santo, descienda sobre vosotros."
+    },
+    {
+     "p": "Amén."
+    },
+    {
+     "s": "Podéis ir en paz."
+    },
+    {
+     "p": "Demos gracias a Dios."
+    }
+   ]
+  }
+ ]
+}

@@ -1943,5 +1943,310 @@
   "es": "Ocultar el latín",
   "va": "Amagar el llatí",
   "en": "Hide Latin"
+ },
+ "ros.escucharTodo": {
+  "es": "Rezar escuchando",
+  "va": "Resar escoltant",
+  "en": "Pray along (audio)"
+ },
+ "ros.pararAudio": {
+  "es": "Detener la voz",
+  "va": "Aturar la veu",
+  "en": "Stop audio"
+ },
+ "ros.vozNota": {
+  "es": "Con «Rezar escuchando» la voz guía cada oración y va marcando los pasos sola. Suena con la voz de tu dispositivo: en Edge, Chrome, iPhone o Android suele ser bastante natural.",
+  "va": "Amb «Resar escoltant» la veu guia cada oració i va marcant els passos sola. Sona amb la veu del teu dispositiu: en Edge, Chrome, iPhone o Android sol ser prou natural.",
+  "en": "With “Pray along” the voice leads each prayer and ticks off the steps by itself. It uses your device’s voice: on Edge, Chrome, iPhone or Android it usually sounds quite natural."
+ },
+ "ora.tab.viacrucis": {
+  "es": "Vía Crucis",
+  "va": "Via Crucis",
+  "en": "Way of the Cross"
+ },
+ "ora.tab.novena": {
+  "es": "Novena",
+  "va": "Novena",
+  "en": "Novena"
+ },
+ "ora.tab.confesion": {
+  "es": "Confesión",
+  "va": "Confessió",
+  "en": "Confession"
+ },
+ "vc.titulo": {
+  "es": "Vía Crucis",
+  "va": "Via Crucis",
+  "en": "Way of the Cross"
+ },
+ "vc.lead": {
+  "es": "Acompaña a Jesús en el camino de la cruz, estación por estación. Puedes leerlo o rezarlo escuchando.",
+  "va": "Acompanya Jesús en el camí de la creu, estació per estació. Pots llegir-lo o resar-lo escoltant.",
+  "en": "Walk with Jesus on the way of the cross, station by station. Read it or pray along with the audio."
+ },
+ "vc.estacion": {
+  "es": "estación",
+  "va": "estació",
+  "en": "station"
+ },
+ "vc.de": {
+  "es": "de",
+  "va": "de",
+  "en": "of"
+ },
+ "nov.titulo": {
+  "es": "Novena",
+  "va": "Novena",
+  "en": "Novena"
+ },
+ "nov.lead": {
+  "es": "Nueve días de oración, cada día con su intención.",
+  "va": "Nou dies d'oració, cada dia amb la seua intenció.",
+  "en": "Nine days of prayer, each with its own intention."
+ },
+ "nov.hoy": {
+  "es": "Hoy, día {n} de 9",
+  "va": "Hui, dia {n} de 9",
+  "en": "Today, day {n} of 9"
+ },
+ "nov.dia": {
+  "es": "Día {n}",
+  "va": "Dia {n}",
+  "en": "Day {n}"
+ },
+ "nov.oracion": {
+  "es": "Oración para todos los días",
+  "va": "Oració per a tots els dies",
+  "en": "Prayer for every day"
+ },
+ "nov.ave": {
+  "es": "Se rezan tres avemarías.",
+  "va": "Es resen tres avemaries.",
+  "en": "Three Hail Marys are prayed."
+ },
+ "nov.final": {
+  "es": "Para terminar",
+  "va": "Per a acabar",
+  "en": "To finish"
+ },
+ "nov.fuera": {
+  "es": "La novena se reza en los nueve días anteriores a la fiesta.",
+  "va": "La novena es resa en els nou dies anteriors a la festa.",
+  "en": "The novena is prayed during the nine days before the feast."
+ },
+ "nov.portada": {
+  "es": "{t} · Hoy, día {n} de 9",
+  "va": "{t} · Hui, dia {n} de 9",
+  "en": "{t} · Today, day {n} of 9"
+ },
+ "conf.titulo": {
+  "es": "Confesión",
+  "va": "Confessió",
+  "en": "Confession"
+ },
+ "conf.contacto": {
+  "es": "Contactar con la parroquia",
+  "va": "Contactar amb la parròquia",
+  "en": "Contact the parish"
+ },
+ "conf.pasos": {
+  "es": "Cómo confesarse",
+  "va": "Com confessar-se",
+  "en": "How to go to confession"
+ },
+ "conf.dialogo": {
+  "es": "Paso a paso con el sacerdote",
+  "va": "Pas a pas amb el sacerdot",
+  "en": "Step by step with the priest"
+ },
+ "conf.examen": {
+  "es": "Examen de conciencia",
+  "va": "Examen de consciència",
+  "en": "Examination of conscience"
+ },
+ "conf.examenLead": {
+  "es": "Unas preguntas para revisar la propia vida con sinceridad. No hace falta recorrerlas todas: detente en las que más te hablen.",
+  "va": "Unes preguntes per a revisar la pròpia vida amb sinceritat. No cal recórrer-les totes: detín-te en les que més et parlen.",
+  "en": "Some questions to look honestly at your life. You do not need to go through them all: stop at the ones that speak to you."
+ },
+ "conf.contricion": {
+  "es": "Acto de contrición",
+  "va": "Acte de contrició",
+  "en": "Act of contrition"
+ },
+ "conf.tarjeta": {
+  "es": "A convenir con el sacerdote",
+  "va": "A convindre amb el sacerdot",
+  "en": "By arrangement with the priest"
+ },
+ "conf.examenEnlace": {
+  "es": "Cómo confesarse y examen de conciencia",
+  "va": "Com confessar-se i examen de consciència",
+  "en": "How to confess and examination of conscience"
+ },
+ "hor.tipo.confesion": {
+  "es": "Confesiones",
+  "va": "Confessions",
+  "en": "Confession"
+ },
+ "mom.aria": {
+  "es": "Oración del momento",
+  "va": "Oració del moment",
+  "en": "Prayer for now"
+ },
+ "mom.mediodia": {
+  "es": "Es mediodía",
+  "va": "És migdia",
+  "en": "It is midday"
+ },
+ "mom.angelus": {
+  "es": "Recemos el Ángelus",
+  "va": "Resem l'Àngelus",
+  "en": "Let us pray the Angelus"
+ },
+ "mom.regina": {
+  "es": "Recemos el Regina Coeli",
+  "va": "Resem el Regina Coeli",
+  "en": "Let us pray the Regina Coeli"
+ },
+ "vc.cuenta": {
+  "es": "{n} estaciones",
+  "va": "{n} estacions",
+  "en": "{n} stations"
+ },
+ "conf.avisoCorto": {
+  "es": "Pídela en el despacho o al sacerdote antes o después de cualquier misa.",
+  "va": "Demana-la en el despatx o al sacerdot abans o després de qualsevol missa.",
+  "en": "Ask at the parish office or speak to the priest before or after any Mass."
+ },
+ "coro.boton": {
+  "es": "Rezar a dos coros",
+  "va": "Resar a dos cors",
+  "en": "Pray in two choirs"
+ },
+ "coro.lead": {
+  "es": "Tú dices tu parte y la web contesta con la suya, como al rezar en la iglesia.",
+  "va": "Tu dius la teua part i la web contesta amb la seua, com en resar a l'església.",
+  "en": "You say your part and the website answers with its own, as when praying in church."
+ },
+ "coro.rol": {
+  "es": "¿Qué parte dices tú?",
+  "va": "Quina part dius tu?",
+  "en": "Which part do you say?"
+ },
+ "coro.yoResponde": {
+  "es": "Yo respondo (la web guía)",
+  "va": "Jo responc (la web guia)",
+  "en": "I respond (the website leads)"
+ },
+ "coro.yoGuia": {
+  "es": "Yo guío (la web responde)",
+  "va": "Jo guie (la web respon)",
+  "en": "I lead (the website responds)"
+ },
+ "coro.avance": {
+  "es": "Cuando termino mi parte…",
+  "va": "Quan acabe la meua part…",
+  "en": "When I finish my part…"
+ },
+ "coro.modoBoton": {
+  "es": "Toco «Sigue»",
+  "va": "Toque «Continua»",
+  "en": "I tap “Next”"
+ },
+ "coro.modoPausa": {
+  "es": "Sigue solo, tras una pausa",
+  "va": "Continua sol, després d'una pausa",
+  "en": "It carries on by itself after a pause"
+ },
+ "coro.ritmo": {
+  "es": "Ritmo:",
+  "va": "Ritme:",
+  "en": "Pace:"
+ },
+ "coro.despacio": {
+  "es": "Despacio",
+  "va": "A poc a poc",
+  "en": "Slow"
+ },
+ "coro.normal": {
+  "es": "Normal",
+  "va": "Normal",
+  "en": "Normal"
+ },
+ "coro.rapido": {
+  "es": "Rápido",
+  "va": "Ràpid",
+  "en": "Fast"
+ },
+ "coro.empezar": {
+  "es": "Empezar",
+  "va": "Començar",
+  "en": "Start"
+ },
+ "coro.sigue": {
+  "es": "Sigue",
+  "va": "Continua",
+  "en": "Next"
+ },
+ "coro.parar": {
+  "es": "Parar",
+  "va": "Parar",
+  "en": "Stop"
+ },
+ "coro.teToca": {
+  "es": "Te toca:",
+  "va": "Et toca:",
+  "en": "Your turn:"
+ },
+ "coro.escucha": {
+  "es": "Escucha…",
+  "va": "Escolta…",
+  "en": "Listen…"
+ },
+ "coro.fin": {
+  "es": "Rosario terminado. ¡Que Dios te bendiga!",
+  "va": "Rosari acabat. Que Déu et beneïsca!",
+  "en": "Rosary finished. God bless you!"
+ },
+ "ora.tab.misa": {
+  "es": "La Misa",
+  "va": "La Missa",
+  "en": "The Mass"
+ },
+ "misa.titulo": {
+  "es": "Respuestas de la Misa",
+  "va": "Respostes de la Missa",
+  "en": "Responses at Mass"
+ },
+ "misa.lead": {
+  "es": "Todo lo que dice el pueblo en la Misa, en orden. Lo del sacerdote va en pequeño; lo que respondemos todos, en grande.",
+  "va": "Tot el que diu el poble en la Missa, en orde. El que diu el sacerdot va en xicotet; el que responem tots, en gran.",
+  "en": "Everything the people say at Mass, in order. The priest’s words are small; what we all answer is large."
+ },
+ "misa.grande": {
+  "es": "Ver en grande durante la misa",
+  "va": "Veure en gran durant la missa",
+  "en": "Large view during Mass"
+ },
+ "misa.salir": {
+  "es": "Salir de la vista grande",
+  "va": "Eixir de la vista gran",
+  "en": "Exit large view"
+ },
+ "misa.sacerdote": {
+  "es": "Sacerdote",
+  "va": "Sacerdot",
+  "en": "Priest"
+ },
+ "misa.todos": {
+  "es": "Todos",
+  "va": "Tots",
+  "en": "All"
+ },
+ "misa.hoyNo": {
+  "es": "Hoy no se dice (salvo solemnidad o fiesta)",
+  "va": "Hui no es diu (excepte solemnitat o festa)",
+  "en": "Not said today (except on solemnities and feasts)"
  }
 }

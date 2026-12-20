@@ -1,0 +1,75 @@
+{
+ "aviso": {
+  "es": "Las confesiones son a convenir con el sacerdote. Pídela en el despacho parroquial o directamente al sacerdote antes o después de cualquier misa.",
+  "va": "Les confessions són a convindre amb el sacerdot. Demana-la en el despatx parroquial o directament al sacerdot abans o després de qualsevol missa.",
+  "en": "Confessions are by arrangement with the priest. Ask at the parish office or speak to the priest before or after any Mass."
+ },
+ "pasos": [
+  {
+   "titulo": "Examen de conciencia",
+   "texto": "Con calma y en presencia de Dios, repasa tu vida desde la última confesión. Puedes ayudarte de las preguntas de abajo."
+  },
+  {
+   "titulo": "Dolor de los pecados",
+   "texto": "Arrepentirse de corazón por haber ofendido a Dios, que nos ama, y por el daño hecho a los demás y a uno mismo."
+  },
+  {
+   "titulo": "Propósito de enmienda",
+   "texto": "Decidir con sinceridad, contando con la gracia de Dios, cambiar lo que nos aparta de Él."
+  },
+  {
+   "titulo": "Decir los pecados al confesor",
+   "texto": "Con sencillez y sin miedo: el sacerdote está para acoger en nombre de Cristo, y guarda absoluto secreto."
+  },
+  {
+   "titulo": "Cumplir la penitencia",
+   "texto": "Rezar o hacer lo que el sacerdote indique, como signo de conversión y de agradecimiento por el perdón recibido."
+  }
+ ],
+ "dialogo": [
+  "Al llegar, saludamos: «Ave María Purísima». El sacerdote responde: «Sin pecado concebida».",
+  "Decimos cuánto tiempo hace de la última confesión y, a continuación, los pecados.",
+  "El sacerdote da un consejo y la penitencia. Rezamos el acto de contrición.",
+  "El sacerdote da la absolución. Respondemos: «Amén», y damos gracias a Dios."
+ ],
+ "examen": [
+  {
+   "titulo": "Con Dios",
+   "preguntas": [
+    "¿Pongo a Dios en el primer lugar de mi vida, o vivo como si no existiera?",
+    "¿Rezo cada día, aunque sea poco? ¿Le doy gracias por lo que tengo?",
+    "¿He dudado de la fe o me he avergonzado de ella delante de los demás?",
+    "¿He buscado seguridad en supersticiones, horóscopos o prácticas contrarias a la fe?",
+    "¿He usado el nombre de Dios, de la Virgen o de los santos sin respeto? ¿He jurado en falso?",
+    "¿He faltado a misa en domingo o en una fiesta de precepto sin un motivo serio?",
+    "¿He comulgado sin estar preparado o con algún pecado grave sin confesar?",
+    "¿Dedico el domingo al Señor, al descanso y a la familia?"
+   ]
+  },
+  {
+   "titulo": "Con los demás",
+   "preguntas": [
+    "¿Respeto y ayudo a mis padres? ¿Cuido de los mayores y de los enfermos de mi familia?",
+    "Si tengo hijos, ¿les dedico tiempo, les educo con cariño y les transmito la fe?",
+    "¿Guardo rencor, me niego a perdonar o he deseado mal a alguien?",
+    "¿He hecho daño a otros con palabras, gestos o actitudes? ¿He sido violento o he humillado a alguien?",
+    "¿He sido fiel a mi esposo o esposa? ¿Respeto mi cuerpo y el de los demás en pensamientos, miradas y actos?",
+    "¿He tomado algo que no es mío o no lo he devuelto? ¿Cumplo honradamente con mi trabajo y mis obligaciones?",
+    "¿He mentido, criticado o hablado mal de otros? ¿He contado lo que se me confió en secreto?",
+    "¿He tenido envidia de los demás? ¿Comparto lo que tengo con quien lo necesita?",
+    "¿Me he desentendido de los pobres, de los que están solos o de quien me pedía ayuda?"
+   ]
+  },
+  {
+   "titulo": "Conmigo mismo",
+   "preguntas": [
+    "¿Me dejo llevar por el orgullo, la vanidad o el creerme mejor que los demás?",
+    "¿Cuido mi salud? ¿He abusado de la comida, el alcohol, el tabaco u otras sustancias?",
+    "¿Pierdo el tiempo o descuido mis deberes por pereza?",
+    "¿Uso bien el móvil, internet y las redes, o me roban tiempo, paz y relaciones?",
+    "¿Me dejo dominar por la ira, la impaciencia o el mal humor con los de casa?"
+   ]
+  }
+ ],
+ "contricion": "Señor mío Jesucristo, Dios y Hombre verdadero, Creador, Padre y Redentor mío; por ser vos quien sois, bondad infinita, y porque os amo sobre todas las cosas, me pesa de todo corazón haberos ofendido; también me pesa porque podéis castigarme con las penas del infierno. Ayudado de vuestra divina gracia, propongo firmemente nunca más pecar, confesarme y cumplir la penitencia que me fuere impuesta. Amén."
+}

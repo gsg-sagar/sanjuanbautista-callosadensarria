@@ -4,6 +4,9 @@ HERRAMIENTAS (no forman parte de la web publicada)
 2-PUBLICAR-EN-GITHUB.bat   Sube los cambios a GitHub; GitHub Pages publica la web en 1-2 minutos.
                            Antes trae lo que se haya editado desde el panel (Pages CMS).
 3-REGENERAR-PAGINAS.bat    Solo si cambia el menu, el pie o la estructura de una pagina.
+5-GENERAR-VOCES.bat        Graba con voces naturales (gratis, sin cuenta) el rosario y las oraciones
+                           en la carpeta audio\. Repetirlo si se cambia el texto de alguna oracion;
+                           solo regenera lo que ha cambiado. Despues, publicar.
 
 LIMPIAR-ARCHIVOS-ANTIGUOS.bat  Solo una vez: borra duplicados antiguos tras la reorganizacion.
 servidor_local.py   Servidor que usan los .bat (sin cache, con puerto libre automatico).

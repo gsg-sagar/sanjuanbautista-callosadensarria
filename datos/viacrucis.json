@@ -1,0 +1,104 @@
+{
+ "adoracion": [
+  "Te adoramos, oh Cristo, y te bendecimos.",
+  "Que por tu santa cruz redimiste al mundo."
+ ],
+ "jaculatoria": [
+  "Señor, pequé.",
+  "Ten piedad y misericordia de mí."
+ ],
+ "inicio": {
+  "titulo": "Oración inicial",
+  "texto": "Señor Jesucristo, queremos acompañarte en el camino de la cruz. Tú cargaste con nuestros pecados y con nuestros dolores. Abre nuestro corazón para contemplar tu amor, y danos la gracia de una verdadera conversión. Tú que vives y reinas por los siglos de los siglos. Amén."
+ },
+ "estaciones": [
+  {
+   "titulo": "Jesús es condenado a muerte",
+   "cita": "Mc 15, 12-15",
+   "meditacion": "Pilato sabe que Jesús es inocente, pero tiene miedo y lo entrega. Jesús calla y acepta la sentencia por amor a nosotros. Cuántas veces también nosotros juzgamos deprisa y condenamos sin escuchar.",
+   "oracion": "Señor, que no juzgue a nadie con dureza y sepa defender al inocente."
+  },
+  {
+   "titulo": "Jesús carga con la cruz",
+   "cita": "Jn 19, 16-17",
+   "meditacion": "Jesús abraza la cruz que le ponen sobre los hombros. En ella lleva el peso de nuestros pecados y de todo el dolor del mundo. No la rechaza: la carga con nosotros y por nosotros.",
+   "oracion": "Señor, ayúdame a llevar mi cruz de cada día con paciencia y confianza."
+  },
+  {
+   "titulo": "Jesús cae por primera vez",
+   "cita": "Is 53, 4-5",
+   "meditacion": "El Hijo de Dios cae bajo el peso de la cruz. Conoce nuestra debilidad desde dentro. Su caída nos dice que, cuando caemos, no estamos solos: Él se levanta para que podamos levantarnos.",
+   "oracion": "Señor, cuando caiga, dame fuerza para levantarme y volver a empezar."
+  },
+  {
+   "titulo": "Jesús encuentra a su Madre",
+   "cita": "Lc 2, 34-35",
+   "meditacion": "En el camino, Jesús y María se miran. Ella no puede quitarle el dolor, pero no se aparta de su lado. Es la espada que el anciano Simeón le anunció. María nos enseña a acompañar a quien sufre.",
+   "oracion": "Madre dolorosa, acompáñame en las horas difíciles y enséñame a estar junto a los que sufren."
+  },
+  {
+   "titulo": "El Cirineo ayuda a Jesús a llevar la cruz",
+   "cita": "Lc 23, 26",
+   "meditacion": "Simón de Cirene volvía del campo y lo obligan a cargar la cruz. Quizá al principio no quería, pero aquel encuentro le cambió la vida. Ayudar a otro a llevar su carga es ayudar al mismo Cristo.",
+   "oracion": "Señor, que sepa ver tu rostro en quien necesita una mano."
+  },
+  {
+   "titulo": "La Verónica enjuga el rostro de Jesús",
+   "cita": "Is 53, 2-3",
+   "meditacion": "Una mujer se acerca entre la multitud y limpia el rostro de Jesús. Es un gesto pequeño, pero lleno de valentía y de ternura. El Señor deja su rostro grabado en el paño, y en el corazón de quien le ama.",
+   "oracion": "Señor, que no me dé vergüenza acercarme a ti y a los que sufren."
+  },
+  {
+   "titulo": "Jesús cae por segunda vez",
+   "cita": "Is 53, 6-7",
+   "meditacion": "Jesús vuelve a caer. El cansancio y el dolor son cada vez mayores. También nosotros volvemos a caer en los mismos errores, y a veces nos desanimamos. Él no se cansa de levantarse ni de perdonarnos.",
+   "oracion": "Señor, que no me canse de pedirte perdón, porque tú no te cansas de perdonar."
+  },
+  {
+   "titulo": "Jesús consuela a las mujeres de Jerusalén",
+   "cita": "Lc 23, 27-28",
+   "meditacion": "Unas mujeres lloran al verle pasar. Jesús, aun en medio de su sufrimiento, piensa en ellas y les habla. Les invita a mirar su propia vida y convertirse. Su dolor no lo encierra en sí mismo.",
+   "oracion": "Señor, que mis lágrimas se conviertan en un corazón nuevo."
+  },
+  {
+   "titulo": "Jesús cae por tercera vez",
+   "cita": "Flp 2, 7-8",
+   "meditacion": "Casi sin fuerzas, Jesús cae por tercera vez, a las puertas del Calvario. Se ha hecho obediente hasta la muerte. Su humildad nos enseña que la fuerza de Dios se manifiesta en la debilidad.",
+   "oracion": "Señor, cuando ya no pueda más, sé tú mi fuerza."
+  },
+  {
+   "titulo": "Jesús es despojado de sus vestiduras",
+   "cita": "Jn 19, 23-24",
+   "meditacion": "Le quitan la ropa y se la reparten. Jesús queda expuesto, humillado, sin nada. Es el más pobre de los pobres. En Él encuentran dignidad todos los que son despreciados y humillados.",
+   "oracion": "Señor, líbrame del apego a lo que tengo y de humillar a los demás."
+  },
+  {
+   "titulo": "Jesús es clavado en la cruz",
+   "cita": "Lc 23, 33-34",
+   "meditacion": "Clavan a Jesús en la cruz. Y de sus labios no sale una maldición, sino un perdón: «Padre, perdónalos, porque no saben lo que hacen». Desde la cruz nos enseña a perdonar.",
+   "oracion": "Señor, dame un corazón capaz de perdonar como tú."
+  },
+  {
+   "titulo": "Jesús muere en la cruz",
+   "cita": "Lc 23, 44-46",
+   "meditacion": "Se oscurece la tierra. Jesús grita con fuerza: «Padre, a tus manos encomiendo mi espíritu», y muere. Es el momento del amor más grande: dar la vida por los amigos. Nos arrodillamos en silencio.",
+   "oracion": "Señor Jesús, que diste la vida por mí, ten piedad de mí, pecador."
+  },
+  {
+   "titulo": "Jesús es bajado de la cruz y entregado a su Madre",
+   "cita": "Jn 19, 38",
+   "meditacion": "José de Arimatea baja el cuerpo de Jesús y lo deja en brazos de su Madre. María, que lo acogió al nacer, lo recibe ahora muerto. Su fe sigue en pie aun en la noche más oscura.",
+   "oracion": "Virgen María, mantén firme nuestra esperanza en los momentos de dolor."
+  },
+  {
+   "titulo": "Jesús es sepultado",
+   "cita": "Jn 19, 41-42",
+   "meditacion": "Ponen a Jesús en un sepulcro nuevo y lo cierran con una piedra. Todo parece terminado. Pero el grano de trigo que cae en tierra y muere da mucho fruto. Esperamos, con María, la luz de la Pascua.",
+   "oracion": "Señor, que viva esperando tu resurrección y la vida que no acaba."
+  }
+ ],
+ "final": {
+  "titulo": "Oración final",
+  "texto": "Señor Jesús, hemos recorrido contigo el camino de la cruz. Gracias por tanto amor. Que tu pasión nos dé fuerza en las pruebas y tu resurrección nos llene de esperanza. Te pedimos también por las intenciones del Santo Padre: Padre nuestro, Avemaría y Gloria. Amén."
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "novenas": [
+  {
+   "id": "inmaculada",
+   "titulo": {
+    "es": "Novena a la Inmaculada",
+    "va": "Novena a la Immaculada",
+    "en": "Novena to the Immaculate Conception"
+   },
+   "regla": "fija",
+   "mes": 11,
+   "dia": 29,
+   "desde": 0,
+   "oracion": "Virgen Santísima, Inmaculada desde el primer instante de tu concepción: te damos gracias porque Dios te eligió para ser la Madre de su Hijo y Madre nuestra. Míranos con bondad, alcánzanos un corazón limpio y la gracia de vivir como hijos de Dios. Acoge las peticiones que hoy ponemos en tus manos. Amén.",
+   "final": "Oh María, sin pecado concebida, rogad por nosotros que recurrimos a vos.",
+   "dias": [
+    {
+     "tema": "Llena de gracia",
+     "reflexion": "Dios preparó a María desde el primer instante de su vida. Antes de que ella pudiera hacer nada, ya estaba llena de su amor. También nosotros somos amados por Dios antes de cualquier mérito.",
+     "peticion": "Te pedimos, Madre, que sepamos reconocer el amor de Dios en nuestra vida."
+    },
+    {
+     "tema": "La humilde esclava del Señor",
+     "reflexion": "María se llama a sí misma esclava del Señor. Su grandeza está en su humildad: deja que Dios sea grande en ella.",
+     "peticion": "Te pedimos, Madre, un corazón humilde y sencillo."
+    },
+    {
+     "tema": "Mujer de fe",
+     "reflexion": "María creyó la palabra del ángel aunque no lo entendía todo. Dichosa porque ha creído.",
+     "peticion": "Te pedimos, Madre, que aumente nuestra fe y no tengamos miedo de fiarnos de Dios."
+    },
+    {
+     "tema": "Madre de la esperanza",
+     "reflexion": "En Belén, en Egipto, en Nazaret, María esperó siempre en Dios, aun en la pobreza y la incertidumbre.",
+     "peticion": "Te pedimos, Madre, por los que han perdido la esperanza."
+    },
+    {
+     "tema": "Mujer que escucha",
+     "reflexion": "María guardaba todas las cosas en su corazón. Sabía escuchar a Dios y a los demás.",
+     "peticion": "Te pedimos, Madre, que aprendamos a escuchar la Palabra de Dios y a los que nos rodean."
+    },
+    {
+     "tema": "Madre atenta en Caná",
+     "reflexion": "María se da cuenta de que falta el vino antes que nadie, y lleva la necesidad a Jesús: «Haced lo que él os diga».",
+     "peticion": "Te pedimos, Madre, por las familias, especialmente por las que pasan dificultades."
+    },
+    {
+     "tema": "Al pie de la cruz",
+     "reflexion": "Junto a la cruz estaba su Madre. María no huye del dolor: permanece fiel hasta el final.",
+     "peticion": "Te pedimos, Madre, por los enfermos y por todos los que sufren."
+    },
+    {
+     "tema": "Madre de la Iglesia",
+     "reflexion": "Jesús nos dio a María por Madre. Con los apóstoles, ella esperó en oración la venida del Espíritu Santo.",
+     "peticion": "Te pedimos, Madre, por la Iglesia, por el Papa, por nuestro obispo y por nuestra parroquia."
+    },
+    {
+     "tema": "Toda limpia, toda santa",
+     "reflexion": "Mañana celebramos que María fue preservada de todo pecado. En ella vemos lo que Dios quiere hacer con nosotros: una vida limpia y llena de su gracia.",
+     "peticion": "Te pedimos, Madre, que nos ayudes a vivir en gracia de Dios y a preparar el corazón para la Navidad."
+    }
+   ]
+  },
+  {
+   "id": "injurias",
+   "titulo": {
+    "es": "Novena a la Virgen de las Injurias",
+    "va": "Novena a la Mare de Déu de les Injúries",
+    "en": "Novena to Our Lady of Las Injurias"
+   },
+   "regla": "domingo",
+   "mes": 10,
+   "n": 2,
+   "desde": -10,
+   "oracion": "Virgen de las Injurias, Madre y Patrona de Callosa: tu pueblo acude a ti con confianza. Tú conoces nuestras alegrías y nuestras penas. Consuela a los que sufren, sostén a las familias, protege a nuestros mayores y a nuestros jóvenes, y llévanos siempre a tu Hijo Jesús. Acoge las peticiones que hoy ponemos en tus manos. Amén.",
+   "final": "Virgen de las Injurias, ruega por nosotros.",
+   "dias": [
+    {
+     "tema": "Madre de Callosa",
+     "reflexion": "Generaciones de callosinos han acudido a la Virgen de las Injurias con sus alegrías y sus penas. Ella sigue siendo la Madre de este pueblo.",
+     "peticion": "Te pedimos, Madre, por todo nuestro pueblo, por los que viven aquí y por los que están lejos."
+    },
+    {
+     "tema": "Madre que consuela",
+     "reflexion": "El nombre de las Injurias nos recuerda las ofensas y heridas de la vida. María acoge a quien llega herido y le devuelve la paz.",
+     "peticion": "Te pedimos, Madre, que sanes las heridas del corazón y nos ayudes a perdonar."
+    },
+    {
+     "tema": "Madre de las familias",
+     "reflexion": "En Nazaret, María cuidó de su casa con amor sencillo. Es modelo de esposa, de madre y de hogar abierto.",
+     "peticion": "Te pedimos, Madre, por nuestras familias, por los matrimonios y por los hijos."
+    },
+    {
+     "tema": "Salud de los enfermos",
+     "reflexion": "Los enfermos siempre han encontrado en María una madre cercana. Ella sabe lo que es el dolor y no deja solo a nadie.",
+     "peticion": "Te pedimos, Madre, por los enfermos, los mayores y quienes los cuidan."
+    },
+    {
+     "tema": "Madre de los jóvenes",
+     "reflexion": "María era joven cuando dijo sí a Dios. Su valentía y su generosidad son un camino para los jóvenes de hoy.",
+     "peticion": "Te pedimos, Madre, por los niños y los jóvenes de nuestra parroquia."
+    },
+    {
+     "tema": "Madre del trabajo",
+     "reflexion": "Callosa es tierra de trabajo en el campo y en sus oficios. María santificó el trabajo de cada día en Nazaret.",
+     "peticion": "Te pedimos, Madre, por los trabajadores, por los que buscan empleo y por nuestras cosechas."
+    },
+    {
+     "tema": "Madre de los difuntos",
+     "reflexion": "Ante la Virgen han rezado nuestros padres y abuelos. Ella nos espera a todos en la casa del Padre.",
+     "peticion": "Te pedimos, Madre, por nuestros difuntos: que gocen ya de la luz de Dios."
+    },
+    {
+     "tema": "Madre de la caridad",
+     "reflexion": "María se puso en camino para ayudar a su prima Isabel. La devoción verdadera lleva siempre a servir.",
+     "peticion": "Te pedimos, Madre, que nuestra fiesta sea también ocasión de ayudar a los que más lo necesitan."
+    },
+    {
+     "tema": "Madre y Patrona",
+     "reflexion": "Mañana comienzan las fiestas en honor de nuestra Patrona. Que no sean solo días de celebración, sino también de fe y de unión entre todos.",
+     "peticion": "Te pedimos, Madre, que vivamos estas fiestas con alegría cristiana y unidos como pueblo."
+    }
+   ]
+  }
+ ]
+}

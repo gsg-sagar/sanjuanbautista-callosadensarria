@@ -15,7 +15,7 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       <div class="ora-santo" id="ora-santo" hidden>
         <h2 class="rotulo rotulo--cupula">[[ora.santo]]</h2>
         <p class="ora-celebra" id="ora-celebra" hidden></p>
-        <h3 id="santo-nombre"></h3>
+        <h3 id="santo-nombre" hidden></h3>
         <p id="santo-resena"></p>
         <p class="lec-fuente"><a id="santo-enlace" href="#" target="_blank" rel="noopener">[[ora.leerMas]]</a> · <span id="santo-otros"></span> <span>[[ora.santoFuente]]</span></p>
       </div>
@@ -37,6 +37,10 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       <a href="#oficio" data-panel="oficio">[[ora.tab.oficio]]</a>
       <a href="#rosario" data-panel="rosario">[[ora.tab.rosario]]</a>
       <a href="#oraciones" data-panel="oraciones">[[ora.tab.oraciones]]</a>
+      <a href="#misa" data-panel="misa">[[ora.tab.misa]]</a>
+      <a href="#viacrucis" data-panel="viacrucis" hidden>[[ora.tab.viacrucis]]</a>
+      <a href="#novena" data-panel="novena" hidden>[[ora.tab.novena]]</a>
+      <a href="#confesion" data-panel="confesion">[[ora.tab.confesion]]</a>
     </nav>
     <section class="lecturas-pag ora-panel" id="lecturas">
       <h2>[[ora.lecturas]]</h2>
@@ -79,8 +83,27 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
         <a class="enlace-flecha flecha" href="https://radiomaria.es/directo/" target="_blank" rel="noopener"><span>[[ros.radio]]</span></a>
       </div>
       <div class="ros-guiado" id="ros-guiado" hidden>
+        <div class="coro-barra" id="coro-barra" hidden role="region" aria-label="{{t:coro.boton}}">
+          <p class="coro-estado" id="coro-estado" aria-live="polite"></p>
+          <p class="coro-texto" id="coro-texto"></p>
+          <div class="coro-acciones"><button type="button" class="btn btn--solido coro-sigue" id="coro-sigue"><i id="coro-relleno"></i><span>[[coro.sigue]]</span></button><button type="button" class="btn" id="coro-parar">[[coro.parar]]</button></div>
+        </div>
         <p class="navi-lead">[[ros.guiadoLead]]</p>
-        <div class="ros-progreso" id="ros-progreso"><span id="ros-cuenta"></span><span class="ros-barra"><i id="ros-barra"></i></span><button type="button" class="btn" id="ros-reset">[[ros.reiniciar]]</button></div>
+        <p class="lec-fuente">[[ros.vozNota]]</p>
+        <div class="ros-progreso" id="ros-progreso"><span id="ros-cuenta"></span><span class="ros-barra"><i id="ros-barra"></i></span><button type="button" class="btn btn-voz" id="ros-play" aria-pressed="false"><span>[[ros.escucharTodo]]</span></button><button type="button" class="btn" id="coro-abrir" aria-expanded="false" aria-controls="coro-panel"><span>[[coro.boton]]</span></button><button type="button" class="btn" id="ros-reset">[[ros.reiniciar]]</button></div>
+        <div class="coro-panel" id="coro-panel" hidden>
+          <p class="navi-lead">[[coro.lead]]</p>
+          <fieldset><legend>[[coro.rol]]</legend>
+            <label><input type="radio" name="coro-rol" value="responde" checked> <span>[[coro.yoResponde]]</span></label>
+            <label><input type="radio" name="coro-rol" value="guia"> <span>[[coro.yoGuia]]</span></label>
+          </fieldset>
+          <fieldset><legend>[[coro.avance]]</legend>
+            <label><input type="radio" name="coro-modo" value="boton" checked> <span>[[coro.modoBoton]]</span></label>
+            <label><input type="radio" name="coro-modo" value="pausa"> <span>[[coro.modoPausa]]</span></label>
+            <label class="coro-vel"><span>[[coro.ritmo]]</span> <select id="coro-vel"><option value="despacio">{{t:coro.despacio}}</option><option value="normal" selected>{{t:coro.normal}}</option><option value="rapido">{{t:coro.rapido}}</option></select></label>
+          </fieldset>
+          <button type="button" class="btn btn--solido" id="coro-empezar">[[coro.empezar]]</button>
+        </div>
         <ol class="ros-pasos-g" id="ros-pasos-g"></ol>
         <p class="lec-fuente"><span>[[ros.metodo]]</span></p>
       </div>
@@ -95,6 +118,38 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       <div id="orc-lista"></div>
       <p class="lec-fuente" id="orc-solo-es"></p>
       <p class="lec-fuente"><span>[[lat.fuente]]</span></p>
+    </section>
+    <section class="ora-panel" id="misa">
+      <h2>[[misa.titulo]]</h2>
+      <p class="navi-lead">[[misa.lead]]</p>
+      <div class="misa-herr"><button type="button" class="btn btn--solido" id="misa-grande" aria-pressed="false"><span>[[misa.grande]]</span></button></div>
+      <div class="misa" id="misa-texto"><p class="vacio">[[common.cargando]]</p></div>
+      <p class="lec-fuente" id="misa-fuente"></p>
+    </section>
+    <section class="ora-panel" id="viacrucis">
+      <h2>[[vc.titulo]]</h2>
+      <p class="navi-lead">[[vc.lead]]</p>
+      <div class="ros-progreso guia-barra"><span id="vc-cuenta"></span><button type="button" class="btn btn-voz" id="vc-play" aria-pressed="false"><span>[[ros.escucharTodo]]</span></button></div>
+      <ol class="vc-lista" id="vc-lista"><li class="vacio">[[common.cargando]]</li></ol>
+      <p class="lec-fuente" id="vc-solo-es"></p>
+    </section>
+    <section class="ora-panel" id="novena">
+      <h2 id="nov-titulo">[[nov.titulo]]</h2>
+      <p class="navi-lead" id="nov-lead">[[nov.lead]]</p>
+      <div id="nov-cuerpo"><p class="vacio">[[common.cargando]]</p></div>
+    </section>
+    <section class="ora-panel" id="confesion">
+      <h2>[[conf.titulo]]</h2>
+      <div class="aviso-conf"><p id="conf-aviso"></p><a class="enlace-flecha flecha" href="contacto.html">[[conf.contacto]]</a></div>
+      <h3 class="rotulo">[[conf.pasos]]</h3>
+      <ol class="conf-pasos" id="conf-pasos"></ol>
+      <details class="lec-item"><summary>[[conf.dialogo]]</summary><div class="lec-texto"><ol class="conf-dialogo" id="conf-dialogo"></ol></div></details>
+      <h3 class="rotulo">[[conf.examen]]</h3>
+      <p class="navi-lead">[[conf.examenLead]]</p>
+      <div id="conf-examen"></div>
+      <h3 class="rotulo">[[conf.contricion]]</h3>
+      <div class="lec-texto" id="conf-contricion"></div>
+      <p class="lec-fuente" id="conf-solo-es"></p>
     </section>
   </div>
 </section>

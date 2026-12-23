@@ -1,0 +1,25 @@
+LECTURAS DE LA MISA DE CADA DÍA
+===============================
+Las lecturas salen del Leccionario de la Misa (Conferencia Episcopal Española), sin depender de ningún servicio externo.
+
+Cómo funciona
+- Los textos están en datos/lecturas/ y NO dependen del año:
+    dom-A.json, dom-B.json, dom-C.json   domingos y solemnidades (ciclos A, B y C)
+    ferial-I.json, ferial-II.json        ferias del Tiempo Ordinario (año I = años impares, año II = pares)
+    tiempos.json                         ferias de Adviento, Navidad, Cuaresma y Pascua
+    santos.json                          fiestas y solemnidades del santoral (por fecha)
+- La web calcula cada día (assets/js/app.js, bloque LECC) qué lectura toca: Pascua, Adviento, ciclo A/B/C, año I/II...
+  herramientas/lecturas/leccionario.py hace lo mismo en Python (mismo resultado, sirve para comprobar).
+- El ciclo cambia solo cada Adviento: 2025-26 A, 2026-27 B, 2027-28 C, 2028-29 A...
+
+Regenerar los datos (sólo si cambia el PDF del Leccionario)
+    pip install pymupdf
+    python herramientas/lecturas/construir_leccionario.py Leccionario.pdf
+
+Comprobar un día
+    python herramientas/lecturas/leccionario.py 2027-05-16 2027-12-25
+
+Limitaciones conocidas
+- El PDF es un escaneo con OCR: hay erratas sueltas (tildes que faltan, «habla» por «había»...). Conviene repasar.
+- Misas de memorias (Santos que no son fiesta ni solemnidad) usan las lecturas de la feria.
+- Valenciano: se muestra el texto en castellano. Inglés: se mantiene Evangelizo.

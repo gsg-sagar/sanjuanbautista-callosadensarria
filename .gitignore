@@ -5,3 +5,7 @@ __pycache__/
 Thumbs.db
 desktop.ini
 node_modules/
+
+# libros de origen de las lecturas (con derechos de terceros): no se publican
+Leccionario*.pdf
+*.epub

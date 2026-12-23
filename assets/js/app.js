@@ -260,12 +260,123 @@ async function evzPedir(f, params){
   if (!r.ok) throw new Error(r.status);
   return r.text();
 }
+/*LECC-INI*/
+/* ---------- Leccionario: qué lecturas tocan cada día (ciclo A/B/C, año I/II). Igual que herramientas/lecturas/leccionario.py ---------- */
+const LECC = (() => {
+  const U = (y, m, d) => new Date(Date.UTC(y, m - 1, d));
+  const suma = (d, n) => new Date(d.getTime() + n * 864e5);
+  const dif = (a, b) => Math.round((a - b) / 864e5);
+  const wd = d => (d.getUTCDay() + 6) % 7;                  // lunes = 0 … domingo = 6
+  const p2 = n => String(n).padStart(2, '0');
+  const pascua = y => {
+    const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+    const h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    const t = h + l - 7 * m + 114; return U(y, Math.floor(t / 31), t % 31 + 1);
+  };
+  const adviento1 = y => { const n = U(y, 12, 25); return suma(n, -(((wd(n) + 1) % 7) || 7) - 21); };
+  const bautismo = y => { const e = U(y, 1, 6); return suma(e, ((6 - wd(e)) % 7) || 7); };
+  const ciclo = d => 'ABC'[(((d >= adviento1(d.getUTCFullYear()) ? d.getUTCFullYear() : d.getUTCFullYear() - 1) - 2025) % 3 + 3) % 3];
+  const navidad = d => {
+    const m = d.getUTCMonth() + 1, dd = d.getUTCDate(), dom = wd(d) === 6;
+    if ((m === 12 && dd === 25) || (m === 1 && (dd === 1 || dd === 6))) return ['NAV-' + p2(m) + p2(dd)];
+    if (m === 12 && dd >= 26){
+      let hayDom = false; for (let x = 26; x <= 31; x++) if (wd(U(d.getUTCFullYear(), 12, x)) === 6) hayDom = true;
+      return (dom || (dd === 30 && !hayDom)) ? ['NAV-S1'] : ['NAV-12' + p2(dd)];
+    }
+    if (+d === +bautismo(d.getUTCFullYear())) return ['BAUT'];
+    return (dom && m === 1) ? ['NAV-S2'] : ['NAV-' + p2(m) + p2(dd)];
+  };
+  const claves = d => {
+    const y = d.getUTCFullYear(), c = ciclo(d), dom = wd(d) === 6, anyo = y % 2 ? 'I' : 'II', e = pascua(y), o = dif(d, e), m = d.getUTCMonth() + 1, dd = d.getUTCDate();
+    if ((o >= -46 && o <= 49) || o === 56 || o === 63 || o === 68) return { ks: ['E' + o], c, anyo };
+    const a1 = adviento1(y);
+    if (d >= a1){
+      if (m === 12 && dd >= 25) return { ks: navidad(d), c, anyo };
+      if (m === 12 && dd >= 17 && !dom) return { ks: ['ADV-12' + p2(dd)].concat(dd === 24 ? ['NAV-1224'] : []), c, anyo };
+      if (m === 12 && dd === 24 && dom) return { ks: ['ADV4', 'NAV-1224'], c, anyo };
+      const w = 1 + Math.floor(dif(d, a1) / 7);
+      return { ks: [dom ? 'ADV' + w : 'ADV' + w + '-' + wd(d)], c, anyo };
+    }
+    const b = bautismo(y);
+    if (m === 1 && d <= b) return { ks: navidad(d), c, anyo };
+    if (o < -46){ const n = dif(d, b); return { ks: [dom ? 'OT' + (1 + Math.floor(n / 7)) + '-6' : 'OT' + (1 + Math.floor((n - 1) / 7)) + '-' + wd(d)], c, anyo }; }
+    const rey = suma(a1, -7), ps = suma(d, -((wd(d) + 1) % 7)), w = 34 - Math.floor(dif(rey, ps) / 7);
+    return { ks: ['OT' + w + '-' + (dom ? 6 : wd(d))], c, anyo };
+  };
+  const santoDe = d => {
+    const y = d.getUTCFullYear(), e = pascua(y), tr = {}, k = x => +x;
+    const j = U(y, 3, 19), oj = dif(j, e); tr[k((wd(j) === 6 && oj < -7) ? suma(j, 1) : (oj >= -7 && oj <= 7) ? suma(e, -8) : j)] = '03-19';
+    const a = U(y, 3, 25), oa = dif(a, e); tr[k((wd(a) === 6 && oa < -7) ? suma(a, 1) : (oa >= -7 && oa <= 7) ? suma(e, 8) : a)] = '03-25';
+    const i = U(y, 12, 8); tr[k(wd(i) === 6 ? suma(i, 1) : i)] = '12-08';
+    if (tr[+d]) return tr[+d];
+    const mmdd = p2(d.getUTCMonth() + 1) + '-' + p2(d.getUTCDate());
+    return ['03-19', '03-25', '12-08'].includes(mmdd) ? null : mmdd;
+  };
+  const cache = {};
+  const cargar = n => cache[n] || (cache[n] = fetch('datos/lecturas/' + n + '.json').then(r => { if (!r.ok) throw new Error(n); return r.json(); }));
+  /* -> { misas, ciclo, anyo, origen } o null */
+  const buscar = async d => {
+    const { ks, c, anyo } = claves(d), dom = wd(d) === 6, o = dif(d, pascua(d.getUTCFullYear())), sd = santoDe(d);
+    if (sd && !(o === -46 || (o >= -7 && o <= 7))){
+      const f = (await cargar('santos'))[sd];
+      if (f){
+        const sol = /^(solemnidad|conmemoraci)/i.test(f.r);
+        if (!dom || (ks[0].startsWith('OT') && (sol || ['02-02', '08-06', '09-14', '11-09'].includes(sd))))
+          return { misas: f.m.map(m => ({ n: f.t + (m.n ? ' · ' + m.n : ''), l: m.l })), ciclo: c, anyo, origen: (sol || dom) ? 'dom' : 'santo' };
+      }
+    }
+    let misas = [], origen = 'tiempo';
+    const T = await cargar('tiempos'), D = await cargar('dom-' + c);
+    for (const k of ks){ misas = misas.concat(T[k] || [], D[k] || []); if (D[k]) origen = 'dom'; }
+    if (!misas.length){ const F = await cargar('ferial-' + anyo); ks.forEach(k => { misas = misas.concat(F[k] || []); }); origen = 'ferial'; }
+    return misas.length ? { misas, ciclo: c, anyo, origen } : null;
+  };
+  return { claves, santoDe, buscar, U };
+})();
+/*LECC-FIN*/
+const ETIQ_LECT = { L3: 'Tercera lectura', L4: 'Cuarta lectura', L5: 'Quinta lectura', L6: 'Sexta lectura', L7: 'Séptima lectura', EP: 'Epístola', SEC: 'Secuencia', A: 'Aleluya' };
+function refCorta(c){
+  const m = (c || '').match(/^(.*?)\s*(\d+\s*,\s*\d.*)$/); if (!m) return c || '';
+  const ord = /primer/i.test(m[1]) ? '1 ' : /segund/i.test(m[1]) ? '2 ' : /tercer/i.test(m[1]) ? '3 ' : '';
+  let b = /Hechos/i.test(m[1]) ? 'Hch' : m[1].replace(/^.*\b(?:seg[úu]n|ap[óo]stol|a los|a las|a la|libro del|libro de|profec[íi]a de|profeta|de|del|a)\s+(?:san\s+)?/i, '').trim();
+  return (ord + b + ' ' + m[2]).replace(/\.$/, '').replace(/\s+/g, ' ').trim();
+}
+function lecturaHtml(p){
+  const key = { L1: 'lec.primera', S: 'lec.salmo', L2: 'lec.segunda', E: 'lec.evangelio' }[p.k];
+  const etq = key ? t(key) : (ETIQ_LECT[p.k] || p.k);
+  const ref = !p.c ? '' : (p.k === 'S' || p.k === 'A') ? p.c : refCorta(p.c);
+  const cita = ref ? ` <span class="lec-cita">· ${esc(ref)}</span>` : '';
+  let h = '';
+  if (p.t) h += `<p class="lec-lema">${esc(p.t)}</p>`;
+  if (p.c && p.k !== 'S' && p.k !== 'A') h += `<p class="lec-cita-linea">${esc(p.c)}</p>`;
+  if (p.k === 'A' && p.c) h += `<p class="lec-cita-linea">${esc(p.c)}</p>`;
+  if (p.r) h += `<p class="lec-resp"><b>R.</b> ${esc(p.r)}</p>`;
+  h += `<div class="lec-verso">${esc(p.x || '')}</div>`;
+  if (p.k === 'E') h += `<p class="lec-fin">Palabra del Señor.</p>`;
+  else if (p.k === 'L1' || p.k === 'L2' || p.k === 'L3' || p.k === 'EP') h += `<p class="lec-fin">Palabra de Dios.</p>`;
+  return `<details class="lec-item"${p.k === 'E' ? ' open' : ''}><summary><span>${esc(etq)}${cita}</span></summary><div class="lec-texto">${h}</div></details>`;
+}
 async function lecturasHoy(){
   const dia = $('#lec-dia'), a = $('#lec-enlace'), cuerpo = $('#lec-cuerpo'); if (!dia) return;
   const hoy = dia0(ahoraMadrid()), f = iso(hoy).replace(/-/g, '');
   dia.textContent = detalleLiturgico(hoy);
   if (a) a.href = 'https://www.vaticannews.va/es/evangelio-de-hoy/' + iso(hoy).replace(/-/g, '/') + '.html';
   if (!cuerpo) return;
+  // 1) lecturas del Leccionario (datos/lecturas): el ciclo A/B/C y el año I/II se calculan solos para cada fecha
+  if (lang !== 'en'){
+    try{
+      const r = await LECC.buscar(LECC.U(hoy.getFullYear(), hoy.getMonth() + 1, hoy.getDate()));
+      if (r && r.misas.length){
+        const varias = r.misas.length > 1;
+        cuerpo.innerHTML = r.misas.map(m => (varias && m.n ? `<h3 class="lec-misa">${esc(m.n)}</h3>` : '') + m.l.map(lecturaHtml).join('')).join('') +
+          `<p class="lec-fuente">${lang === 'va' ? esc(t('lec.vaCastellano')) + ' ' : ''}${esc(t('lec.fuenteCEE'))}</p>`;
+        cuerpo.hidden = false;
+        const etiqueta = r.origen === 'dom' ? t('lec.ciclo').replace('{c}', r.ciclo) : r.origen === 'ferial' ? t('lec.anyo').replace('{a}', r.anyo) : '';
+        if (etiqueta) dia.textContent += ' · ' + etiqueta;
+        return;
+      }
+    }catch(e){ /* sin datos locales: se usa Evangelizo */ }
+  }
   const idm = lang === 'en' ? 'AM' : 'SP';
   const partes = [['FR', 'lec.primera'], ['PS', 'lec.salmo'], ['SR', 'lec.segunda'], ['GSP', 'lec.evangelio']];
   try{
@@ -617,7 +728,7 @@ async function appInstalable(){
   const enApp = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
   const bn = $('#btn-bn');
-  if (bn && enApp){
+  if (bn){
     const poner = on => { document.documentElement.toggleAttribute('data-bn', on); bn.setAttribute('aria-pressed', String(on)); store.set('bn', on ? '1' : '0'); };
     poner(store.get('bn') === '1');
     bn.hidden = false;

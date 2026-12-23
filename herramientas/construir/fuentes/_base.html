@@ -26,10 +26,10 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:image" content="https://parroquiacallosadensarria.es/imagenes/min/hero-1100.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/estilo.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('bn')==='1')document.documentElement.setAttribute('data-bn','')}catch(e){}</script>
 {{EXTRA_HEAD}}
 </head>
 <body data-pagina="{{PAGINA}}">
@@ -41,7 +41,7 @@
     <p class="dia-lit" style="margin:0"><span class="punto" aria-hidden="true"></span><span class="rotulo" id="dia-lit"></span></p>
     <div class="herramientas">
       {{REDES_ICONOS}}
-      <button type="button" class="btn-bn" id="btn-bn" aria-pressed="false" hidden title="{{t:app.bn}}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><span class="sr" data-t="app.bn">{{t:app.bn}}</span></button>
+      <button type="button" class="btn-bn" id="btn-bn" aria-pressed="false" title="{{t:app.bn}}"><svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg><span class="sr" data-t="app.bn">{{t:app.bn}}</span></button>
       <div class="idiomas" role="group" aria-label="{{t:nav.idioma}}" data-t-aria="nav.idioma">
         <button type="button" data-lang="es" aria-pressed="true">ES</button>
         <button type="button" data-lang="va" aria-pressed="false">VAL</button>
@@ -54,7 +54,7 @@
 <header class="cabecera">
   <div class="wrap">
     <a href="./" aria-label="{{t:nav.inicio}}">
-      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <img class="escudo" src="imagenes/escudo-hq.webp" alt="" width="130" height="188">
       <span class="nombre">[[site.nombre]]</span>
       <span class="cab-lugar rotulo"><span data-t="site.lugar">{{t:site.lugar}}</span><span class="lema"> · <span data-t="site.lema">{{t:site.lema}}</span></span></span>
     </a>
@@ -77,7 +77,7 @@
 <footer class="pie">
   <div class="wrap">
     <div class="pie-marca">
-      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <img class="escudo" src="imagenes/escudo-hq.webp" alt="" width="130" height="188">
       <div><b data-t="site.nombre">{{t:site.nombre}}</b><span class="rotulo" data-t="site.lema" style="color:#B9AE99">{{t:site.lema}}</span></div>
     </div>
     <div class="pie-app" id="pie-app" hidden>

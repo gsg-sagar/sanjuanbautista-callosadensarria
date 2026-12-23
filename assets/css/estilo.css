@@ -901,3 +901,373 @@ body.misa-grande .misa-s{font-size:1.15rem}
 body.misa-grande .misa-p{font-size:1.6rem;line-height:1.45}
 body.misa-grande .misa-i{font-size:1.05rem}
 body.misa-grande .misa-parte h3{font-size:.95rem}
+
+/* ==========================================================================
+   DISEÑO SOLEMNE · noche, oro y marfil
+   Cabecera y portada en azul noche con luz de vela; contenido en marfil.
+   Marcellus (titulares, grabado romano) + Spectral (texto). Sin cajas ni
+   rejillas: líneas finas doradas, arcos, cúpulas y movimiento suave.
+   Va al final y usa «html:root:root» para ganar a las reglas anteriores.
+   ========================================================================== */
+@font-face{font-family:"Marcellus";src:url("../fonts/marcellus-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-300-normal.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url("../fonts/spectral-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+
+html:root:root{
+  --cal:#F8F2E6;--cal-2:#EFE5CF;--papel:#FDFAF3;
+  --tinta:#1C1A22;--tinta-2:#4B4238;
+  --linea:#DACBA9;--piedra:#C9B58A;
+  --cupula:#2A3A7C;--cupula-2:#1A2456;--cupula-claro:#E4E7F4;
+  --noche:#12152B;--noche-2:#1C2248;
+  --oro:#CDA75A;--oro-osc:#8A6724;--vino:#6E1F2B;
+  --titulo:"Marcellus","Cormorant Garamond",Georgia,serif;
+  --serif:"Spectral",Georgia,serif;
+  --rotulo:"Spectral",Georgia,serif;
+  --adorno:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 12'%3E%3Cpath d='M0 6h34M54 6h34' stroke='%23CDA75A' stroke-width='1'/%3E%3Cpath d='M44 0l6 6-6 6-6-6z' fill='%23CDA75A'/%3E%3C/svg%3E");
+}
+html:root:root body{font-family:var(--serif);font-size:1.1rem;font-weight:400;line-height:1.72;background:var(--cal);color:var(--tinta)}
+
+/* ---- titulares: grabado romano, ligeros, sin negrita ni cursiva ---- */
+html:root:root h1,html:root:root h2,html:root:root h3,html:root:root .cabecera .nombre,html:root:root .titular-pagina,html:root:root .portada h1,html:root:root .cab-seccion h2,html:root:root .grupo h3,html:root:root .aviso h3,html:root:root .aviso h2.aviso-tit,html:root:root .cofradia h2,html:root:root .indice .t,html:root:root .pie-marca b{font-family:var(--titulo);font-weight:400;letter-spacing:.01em;line-height:1.12}
+html:root:root h1 em,html:root:root h2 em{font-style:normal}
+html:root:root .prox-hora,html:root:root .aviso-fecha .d,html:root:root .visita-anio b,html:root:root .cronologia b{font-family:var(--titulo);font-weight:400}
+html:root:root .cab-seccion h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+html:root:root .cab-seccion h2::after,html:root:root .titular-pagina::after{content:"";display:block;width:5.5rem;height:.75rem;margin-top:.7em;background:var(--adorno) left center/contain no-repeat}
+html:root:root .lead{color:var(--tinta-2);font-weight:300}
+
+/* ---- rótulos: cursiva de texto en vez de versalitas espaciadas ---- */
+html:root:root .rotulo,html:root:root .prox-dia,html:root:root .aviso-fecha .m,html:root:root .indice .n,html:root:root .sub-bloque h3,html:root:root .dia-cab .fec,html:root:root .grupo .cuando,html:root:root .cronologia h2,html:root:root .ficha h2,html:root:root .campo > span,html:root:root .policy-date,html:root:root .sub-h,html:root:root .misa-parte h3,html:root:root .btn-ics{font-family:var(--rotulo);font-style:italic;font-weight:400;font-size:1.02rem;letter-spacing:.01em;text-transform:none;color:var(--oro-osc)}
+html:root:root .categoria > h2{font-family:var(--titulo);font-weight:400;font-size:1.5rem;letter-spacing:.01em;text-transform:none;color:var(--cupula-2)}
+html:root:root .categoria > h2::after{background:linear-gradient(90deg,var(--oro),transparent)}
+
+/* ---- botones: píldoras suaves ---- */
+html:root:root .btn,html:root:root .enlace-flecha,html:root:root .navbar a,html:root:root .nav-boton,html:root:root .filtros button,html:root:root .visor button{font-family:var(--titulo);font-weight:400;letter-spacing:.03em;text-transform:none;font-size:1rem}
+html:root:root .idiomas button{font-family:var(--titulo);font-weight:400;font-size:.85rem;letter-spacing:.08em}
+html:root:root .btn{border:1px solid var(--cupula-2);border-radius:999px;color:var(--cupula-2);background:transparent;padding:.8rem 1.7rem;box-shadow:none;transition:background .3s,color .3s,transform .3s}
+html:root:root .btn:hover{background:var(--cupula-2);color:var(--cal);transform:translateY(-2px)}
+html:root:root .btn--solido{background:var(--cupula-2);color:var(--cal)}
+html:root:root .btn--solido:hover{background:var(--cupula);color:#fff}
+html:root:root .enlace-flecha{color:var(--cupula-2);border-bottom:1px solid var(--oro)}
+
+/* ---- cabecera y menú en azul noche ---- */
+html:root:root .utilidades{background:var(--noche);border-bottom:0;color:#E4E1D6}
+html:root:root .utilidades .rotulo{color:#CFCBBE;font-size:.95rem}
+html:root:root .dia-lit .punto{box-shadow:0 0 0 3px var(--noche),0 0 0 4px var(--lit)}
+html:root:root .idiomas button[aria-pressed="true"]{color:var(--oro);border-bottom-color:var(--oro)}
+html:root:root .cabecera{background:var(--noche);color:#F3EEDF;padding:.6rem 0 1.5rem}
+html:root:root .cabecera::after{display:none}
+html:root:root .cabecera .nombre{color:#F6F0E0;font-size:clamp(1.5rem,3.1vw,2.2rem);font-weight:400;letter-spacing:.02em}
+html:root:root .cabecera .cab-lugar{font-family:var(--rotulo);font-style:italic;text-transform:none;letter-spacing:.02em;font-size:1.02rem;color:var(--oro)}
+html:root:root .cabecera img.escudo{filter:drop-shadow(0 0 14px rgba(205,167,90,.35))}
+html:root:root .navbar{background:rgba(18,21,43,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:0;border-bottom:1px solid rgba(205,167,90,.35)}
+html:root:root .navbar a{color:#EDE7D5;border-bottom:0;margin:0;padding:.95rem .35rem;position:relative}
+html:root:root .navbar a::after{content:"";position:absolute;left:50%;right:50%;bottom:.55rem;height:1px;background:var(--oro);transition:left .35s,right .35s}
+html:root:root .navbar a:hover,html:root:root .navbar a[aria-current="page"]{color:var(--oro);background:transparent}
+html:root:root .navbar a:hover::after,html:root:root .navbar a[aria-current="page"]::after{left:.35rem;right:.35rem}
+html:root:root .navbar ul{column-gap:clamp(.8rem,1.9vw,1.9rem)}
+html:root:root .nav-boton{color:#EDE7D5}
+html:root:root .js .navbar ul{border-top-color:rgba(205,167,90,.25)}
+html:root:root .js .navbar li{border-bottom-color:rgba(205,167,90,.2)}
+
+/* ---- portada: luz de vela ---- */
+html:root:root .portada{background:radial-gradient(ellipse 55% 75% at 76% 42%,rgba(224,176,88,.26),transparent 70%),linear-gradient(180deg,var(--noche) 0,var(--noche-2) 100%);color:#F3EEDF;padding:clamp(2rem,5vw,4rem) 0 clamp(5rem,9vw,8rem)}
+html:root:root .portada h1{color:#F8F2E2;font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1.08;letter-spacing:.005em}
+html:root:root .portada h1 em{color:var(--oro);font-weight:400}
+html:root:root .portada .lead{color:#D8D3C4}
+html:root:root .portada .rotulo{color:var(--oro);font-size:1.1rem}
+html:root:root .portada .btn{color:var(--oro);border-color:var(--oro)}
+html:root:root .portada .btn:hover{background:var(--oro);color:var(--noche)}
+html:root:root .portada .btn--solido{background:var(--oro);color:var(--noche)}
+html:root:root .portada .btn--solido:hover{background:#E3C27C;color:var(--noche)}
+html:root:root .arco-marco{border:1px solid rgba(205,167,90,.75);padding:12px;position:relative;box-shadow:0 0 90px rgba(224,176,88,.22)}
+html:root:root .arco-marco::before{content:"";position:absolute;inset:-18px;border:1px solid rgba(205,167,90,.3);border-radius:999px 999px 0 0;pointer-events:none}
+html:root:root .arco img{transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+html:root:root .arco-marco:hover .arco img{transform:scale(1.05)}
+html:root:root .arco-pie{color:#CFCBBE}
+
+/* ---- páginas interiores: cabecera azul noche centrada ---- */
+html:root:root .cab-pagina{background:linear-gradient(180deg,var(--noche),var(--noche-2));border:0;text-align:center;color:#F3EEDF;padding-bottom:clamp(4.5rem,8vw,6.5rem)}
+html:root:root .cab-pagina .titular-pagina{color:#F8F2E2;font-size:clamp(2.3rem,5.4vw,3.8rem)}
+html:root:root .cab-pagina .titular-pagina::after{margin-inline:auto;background-position:center}
+html:root:root .cab-pagina .rotulo,html:root:root .cab-pagina .migas{color:var(--oro);justify-content:center}
+html:root:root .cab-pagina .lead,html:root:root .cab-pagina p{color:#D8D3C4;margin-inline:auto}
+html:root:root .cab-pagina a{color:var(--oro)}
+html:root:root .cab-pagina + *{margin-top:-2.8rem;position:relative;border-radius:50% 50% 0 0/2.8rem 2.8rem 0 0;background-color:var(--cal)}
+html:root:root .cab-pagina + .seccion{padding-top:4.8rem!important}
+
+/* ---- próximas celebraciones: sin cajas, cúpula que emerge de la portada ---- */
+html:root:root .proximas{background:var(--cal);border:0;margin-top:-3rem;position:relative;border-radius:50% 50% 0 0/3rem 3rem 0 0;padding-top:1.5rem}
+html:root:root .prox{border-left:1px solid transparent;border-image:linear-gradient(transparent,var(--oro),transparent) 1}
+html:root:root .prox:first-child{border-image:none;border-left-color:transparent}
+html:root:root .prox-hora{font-size:clamp(2.3rem,4.2vw,3.2rem);color:var(--cupula-2)}
+html:root:root .prox--hoy{background:radial-gradient(circle at 50% 0,rgba(205,167,90,.28),transparent 72%)}
+html:root:root .prox-dia b{color:var(--vino);font-weight:600}
+html:root:root .prox-lugar small{font-style:italic}
+@media (max-width:62rem){html:root:root .prox{border-image:none;border-left:0;border-top:1px solid var(--linea)}html:root:root .proximas{margin-top:-2rem;border-radius:50% 50% 0 0/2rem 2rem 0 0}}
+
+/* ---- secciones ---- */
+html:root:root .seccion--papel{background:var(--cal-2);border:0}
+html:root:root .seccion--tinta{background:radial-gradient(ellipse 60% 90% at 85% 10%,rgba(224,176,88,.18),transparent 70%),linear-gradient(180deg,var(--noche),var(--noche-2));color:#F3EEDF}
+html:root:root .seccion--tinta h2,html:root:root .seccion--tinta h3{color:#F8F2E2}
+html:root:root .seccion--tinta .rotulo{color:var(--oro)}
+html:root:root .seccion--tinta .lead,html:root:root .seccion--tinta p{color:#D8D3C4}
+html:root:root .seccion--tinta .btn{color:var(--oro);border-color:var(--oro)}
+html:root:root .seccion--tinta .btn:hover{background:var(--oro);color:var(--noche)}
+html:root:root .indice a{border-top:1px solid var(--linea);transition:padding .4s,color .3s}
+html:root:root .indice li:last-child a{border-bottom:1px solid var(--linea)}
+html:root:root .indice a:hover{background:transparent;padding-left:1.2rem;color:var(--cupula)}
+html:root:root .indice .t{font-size:clamp(1.5rem,3vw,2.2rem)}
+html:root:root .indice .n{font-size:1rem}
+
+/* ---- avisos y fichas ---- */
+html:root:root .aviso{border-top:1px solid var(--linea)}
+html:root:root .aviso:last-child{border-bottom:1px solid var(--linea)}
+html:root:root .aviso-fecha .d{color:var(--oro-osc);font-size:2.6rem}
+html:root:root .aviso--destacado{border:0;border-radius:1.2rem;background:var(--papel);box-shadow:0 12px 40px rgba(60,40,10,.09);padding:1.8rem 1.8rem 1.8rem 1.6rem}
+html:root:root .aviso--destacado::before{content:"";display:block;width:3.5rem;height:.6rem;margin-bottom:.9rem;background:var(--adorno) left center/contain no-repeat}
+html:root:root .aviso img{border-radius:.8rem;border:0;box-shadow:0 8px 28px rgba(60,40,10,.15)}
+html:root:root .imagen-texto img{border:0;border-radius:999px 999px 1rem 1rem;aspect-ratio:1/1.05;box-shadow:0 18px 50px rgba(30,25,60,.22)}
+html:root:root .imagen-texto figcaption,html:root:root .fig figcaption,html:root:root .vacio{font-style:italic}
+html:root:root .sello{border:1px solid var(--oro);box-shadow:0 6px 18px rgba(60,40,10,.12)}
+html:root:root .grupo .cuando{border-left:1px solid var(--oro);color:var(--cupula-2)}
+html:root:root .lugar-foto{box-shadow:0 14px 36px rgba(30,25,60,.2)}
+
+/* ---- pie ---- */
+html:root:root .pie{background:linear-gradient(180deg,var(--noche-2),var(--noche));position:relative;border-top:0}
+html:root:root .pie::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--oro),transparent)}
+html:root:root .pie h2{font-family:var(--rotulo);font-style:italic;font-weight:400;text-transform:none;letter-spacing:.01em;font-size:1.1rem;color:var(--oro)}
+html:root:root .pie-marca b{font-size:1.7rem}
+html:root:root .pie-marca,html:root:root .pie-base{border-color:rgba(205,167,90,.25)}
+html:root:root .pie-base,html:root:root .pie .rotulo{color:#B9B4A5}
+
+/* ---- movimiento suave ---- */
+@media (prefers-reduced-motion:no-preference){
+  html:root:root .arco-marco{animation:subir 1s .15s cubic-bezier(.2,.7,.2,1) forwards,flota 11s 1.2s ease-in-out infinite}
+  @keyframes flota{50%{transform:translateY(-10px)}}
+  @supports (animation-timeline:view()){
+    html:root:root .cab-seccion,html:root:root .aviso,html:root:root .grupo,html:root:root .cofradia,html:root:root .indice li,html:root:root .imagen-texto figure,html:root:root .lugar{animation:aparece linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+    @keyframes aparece{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+  }
+}
+@media print{html:root:root .cabecera,html:root:root .cab-pagina,html:root:root .portada,html:root:root .utilidades,html:root:root .navbar{background:#fff!important;color:#000!important}}
+html:root:root .navbar a{font-size:.93rem;padding-block:.85rem;padding-inline:.2rem}
+html:root:root .navbar ul{column-gap:clamp(.7rem,1.5vw,1.6rem)}
+@media (min-width:62.01rem){html:root:root .navbar ul{flex-wrap:nowrap}}
+@media (max-width:62rem){html:root:root .js .navbar a{font-size:1.05rem}}
+
+/* ==========================================================================
+   AJUSTE 2: Cormorant Garamond, sin brillos, portada con foto a sangre
+   ========================================================================== */
+@font-face{font-family:"Cormorant Garamond";src:url("../fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("../fonts/cormorant-garamond-latin-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("../fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2");font-weight:500;font-style:italic;font-display:swap}
+
+html:root:root{--titulo:"Cormorant Garamond","EB Garamond",Georgia,serif}
+html:root:root h1,html:root:root h2,html:root:root h3,html:root:root .cabecera .nombre,html:root:root .titular-pagina,html:root:root .portada h1,html:root:root .cab-seccion h2,html:root:root .grupo h3,html:root:root .aviso h3,html:root:root .aviso h2.aviso-tit,html:root:root .cofradia h2,html:root:root .indice .t,html:root:root .pie-marca b,html:root:root .categoria > h2,html:root:root .prox-hora,html:root:root .aviso-fecha .d{font-weight:600;letter-spacing:0;line-height:1.05}
+html:root:root .portada h1{font-size:clamp(2.9rem,6.4vw,5.3rem);font-weight:600}
+html:root:root .cab-seccion h2{font-size:clamp(2.2rem,4.6vw,3.3rem)}
+html:root:root .cab-pagina .titular-pagina{font-size:clamp(2.7rem,6vw,4.4rem)}
+html:root:root .cabecera .nombre{font-size:clamp(1.8rem,3.5vw,2.5rem);letter-spacing:.01em}
+html:root:root .indice .t{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+html:root:root .grupo h3,html:root:root .aviso h3,html:root:root .aviso h2.aviso-tit{font-size:1.9rem}
+html:root:root .categoria > h2{font-size:1.8rem}
+html:root:root .prox-hora{font-size:clamp(2.7rem,4.8vw,3.7rem)}
+html:root:root .btn,html:root:root .enlace-flecha,html:root:root .navbar a,html:root:root .nav-boton,html:root:root .filtros button,html:root:root .visor button{font-family:var(--titulo);font-weight:700;font-size:1.12rem;letter-spacing:.01em}
+html:root:root .navbar a{font-size:1.08rem}
+html:root:root .idiomas button{font-family:var(--titulo);font-weight:700;font-size:.95rem}
+html:root:root .portada h1 em{font-weight:600}
+
+/* sin brillos ni sombras */
+html:root:root .portada{background:linear-gradient(180deg,var(--noche),var(--noche-2))}
+html:root:root .cabecera img.escudo{filter:none}
+html:root:root .prox--hoy{background:rgba(205,167,90,.16)}
+html:root:root .seccion--tinta{background:linear-gradient(180deg,var(--noche),var(--noche-2))}
+html:root:root .aviso--destacado{box-shadow:none;border:1px solid var(--linea)}
+html:root:root .aviso img,html:root:root .imagen-texto img,html:root:root .sello,html:root:root .lugar-foto{box-shadow:none}
+
+/* portada: la foto ocupa la mitad derecha y se funde con el azul */
+html:root:root .portada{position:relative;overflow:hidden}
+html:root:root .portada-rejilla{grid-template-columns:minmax(0,1fr);align-items:center;position:relative;z-index:1;min-height:clamp(26rem,52vw,38rem)}
+html:root:root .portada-rejilla > div:first-child{max-width:36rem}
+html:root:root .arco-marco{position:absolute;top:0;right:0;bottom:0;width:min(66%,64rem);max-width:none;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;animation:none;opacity:1;transform:none;z-index:0}
+html:root:root .arco-marco::before{display:none}
+html:root:root .arco-marco::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--noche) 0,rgba(18,21,43,.72) 24%,rgba(18,21,43,0) 62%),linear-gradient(0deg,var(--noche-2) 0,rgba(28,34,72,0) 22%),linear-gradient(180deg,var(--noche) 0,rgba(18,21,43,0) 16%);pointer-events:none}
+html:root:root .arco{border:0;border-radius:0;aspect-ratio:auto;height:100%;width:100%}
+html:root:root .arco img{height:100%;object-fit:cover;object-position:60% 40%}
+html:root:root .arco-marco:hover .arco img{transform:none}
+@media (max-width:52rem){
+  html:root:root .portada{padding-top:0}
+  html:root:root .arco-marco{position:relative;width:100%;height:clamp(15rem,52vw,22rem);order:-1}
+  html:root:root .arco-marco::after{background:linear-gradient(0deg,var(--noche-2) 0,rgba(28,34,72,0) 55%)}
+  html:root:root .portada-rejilla{display:flex;flex-direction:column;min-height:0;padding:0}
+  html:root:root .portada-rejilla > div:first-child{padding:1.5rem clamp(1.1rem,4vw,2.25rem) 0}
+  html:root:root .portada .wrap{padding-inline:0}
+}
+
+/* el resto de fotos: rectas y limpias, sin formas */
+html:root:root .imagen-texto img{border-radius:2px;aspect-ratio:4/3}
+html:root:root .lugar-foto,html:root:root .fig--arco,html:root:root .fig--arco img,html:root:root .fig--arco picture{border-radius:2px}
+html:root:root .aviso img{border-radius:2px}
+html:root:root .portada-rejilla > div:first-child{position:relative;z-index:2}
+html:root:root .arco-marco::after{background:linear-gradient(90deg,var(--noche) 0,var(--noche) 4%,rgba(18,21,43,.8) 22%,rgba(18,21,43,.4) 45%,rgba(18,21,43,0) 78%),linear-gradient(0deg,var(--noche-2) 0,rgba(28,34,72,0) 22%),linear-gradient(180deg,var(--noche) 0,rgba(18,21,43,0) 16%)}
+@media (max-width:52rem){html:root:root .arco-marco::after{background:linear-gradient(0deg,var(--noche-2) 0,rgba(28,34,72,0) 55%)}}
+html:root:root .arco-marco::after{background:linear-gradient(90deg,var(--noche) 0,var(--noche) 4%,rgba(18,21,43,.8) 22%,rgba(18,21,43,.4) 45%,rgba(18,21,43,0) 78%),linear-gradient(0deg,var(--noche-2) 0,rgba(28,34,72,0) 22%),linear-gradient(180deg,var(--noche) 0,rgba(18,21,43,.75) 12%,rgba(18,21,43,0) 40%)}
+@media (max-width:52rem){html:root:root .arco-marco::after{background:linear-gradient(0deg,var(--noche-2) 0,rgba(28,34,72,0) 55%),linear-gradient(180deg,var(--noche) 0,rgba(18,21,43,0) 30%)}}
+/* arreglo: el adorno ::before se colaba como celda de la rejilla de .aviso */
+html:root:root .aviso--destacado::before{display:none}
+
+/* ===== portada: cúpula dibujada, pegada al borde derecho ===== */
+html:root:root .arco-marco::after{display:none}
+html:root:root .arco-marco{width:min(58%,52rem);right:-6%;display:flex;align-items:flex-end;justify-content:flex-end}
+html:root:root .cupula-dibujo{display:block;width:100%;height:100%}
+@media (max-width:52rem){
+  html:root:root .arco-marco{position:relative;right:0;width:100%;height:clamp(15rem,56vw,21rem);justify-content:center;margin-bottom:-1rem}
+  html:root:root .cupula-dibujo{width:auto;height:100%}
+}
+@media (min-width:52.01rem){html:root:root .arco-marco{width:min(66%,58rem);right:-13%}}
+
+/* ===== AJUSTE 3: sin curvas, escudo en medallón, foto de portada recta ===== */
+html:root:root .portada{padding-bottom:clamp(2.5rem,5vw,4rem);border-bottom:1px solid rgba(205,167,90,.45)}
+html:root:root .cab-pagina{padding-bottom:clamp(2.5rem,5vw,3.5rem);border-bottom:1px solid rgba(205,167,90,.45)}
+html:root:root .cab-pagina + *{margin-top:0;border-radius:0}
+html:root:root .cab-pagina + .seccion{padding-top:3rem!important}
+html:root:root .proximas{margin-top:0;border-radius:0;padding-top:0}
+@media (max-width:62rem){html:root:root .proximas{margin-top:0;border-radius:0}}
+/* escudo: medallón marfil con filete dorado para que se lea sobre el azul */
+html:root:root .cabecera img.escudo{height:clamp(4.6rem,7vw,5.6rem);padding:.5rem .8rem;background:#F6EFDD;border:1px solid var(--oro);border-radius:999px;outline:1px solid rgba(205,167,90,.4);outline-offset:3px;image-rendering:auto}
+html:root:root .pie-marca img.escudo{height:4.6rem;padding:.45rem .7rem;border-radius:999px;border:1px solid var(--oro);background:#F6EFDD}
+/* portada: foto recta a la derecha (sustituible por la foto del Señor) */
+html:root:root .arco-marco{right:0;width:min(46%,44rem);display:block}
+html:root:root .arco-marco::after{display:none}
+html:root:root .arco img{object-position:50% 40%}
+@media (min-width:52.01rem){html:root:root .arco-marco{right:0;width:min(46%,44rem)}}
+@media (max-width:52rem){html:root:root .arco-marco{width:100%;height:clamp(14rem,50vw,20rem);margin-bottom:0}}
+html:root:root .portada-rejilla{position:static;z-index:auto}
+html:root:root .portada-rejilla > div:first-child{max-width:33rem}
+html:root:root .portada .lead{max-width:100%}
+@media (max-width:52rem){html:root:root .portada-rejilla{position:static}html:root:root .portada-rejilla > div:first-child{max-width:none}}
+@media (min-width:52.01rem){html:root:root .portada-rejilla > div:first-child{max-width:min(33rem,calc(54% - 2rem))}html:root:root .portada .lead{font-size:clamp(1.05rem,1.8vw,1.25rem)}}
+/* escudo: sin fondo, más grande */
+html:root:root .cabecera img.escudo{height:clamp(4.8rem,7.5vw,6rem);padding:0;background:none;border:0;border-radius:0;outline:0;filter:none}
+html:root:root .pie-marca img.escudo{height:4.6rem;padding:0;background:none;border:0;border-radius:0}
+html:root:root .arco img{object-position:50% 18%}
+html:root:root .arco-marco{border-left:1px solid rgba(205,167,90,.55)}
+html:root:root .arco img{object-position:50% 12%}
+/* lecturas propias: número de versículo y cita */
+html:root:root .lec-cita{font-family:var(--rotulo);font-style:italic;font-weight:400;color:var(--oro-osc);text-transform:none;letter-spacing:0}
+html:root:root .lec-texto .vers{font-family:var(--rotulo);font-size:.62em;font-weight:600;color:var(--oro-osc);margin-right:.2em;vertical-align:super;line-height:0}
+html:root:root .lec-item summary .lec-cita{margin-right:auto}
+
+/* LECTURAS · formato del Leccionario */
+html:root:root .lec-verso{white-space:pre-line;margin:.5rem 0}
+html:root:root .lec-lema{margin:.2rem 0 .1rem;font-family:var(--rotulo);font-style:italic;color:var(--tinta-2)}
+html:root:root .lec-cita-linea{margin:.1rem 0 .6rem;font-family:var(--rotulo);font-style:italic;color:var(--oro-osc)}
+html:root:root .lec-resp{margin:.5rem 0 .2rem;padding-left:.9rem;border-left:1px solid var(--oro);font-style:italic}
+html:root:root .lec-resp b{font-style:normal;color:var(--oro-osc);margin-right:.25em}
+html:root:root .lec-fin{margin:.4rem 0 0;font-style:italic;color:var(--oro-osc)}
+html:root:root .lec-misa{margin:1.6rem 0 .2rem;font-family:var(--titulo);font-size:1.35rem;font-weight:600;color:var(--cupula-2);border-top:1px solid var(--oro);padding-top:.8rem}
+html:root:root .lec-misa:first-child{margin-top:0;border-top:0;padding-top:0}
+
+/* ===== AJUSTE 4 · cabecera de página compacta ===== */
+html:root:root .cab-pagina{padding-top:clamp(1.1rem,2.4vw,1.7rem);padding-bottom:clamp(1.1rem,2.4vw,1.6rem)}
+html:root:root .cab-pagina .titular-pagina{font-size:clamp(1.9rem,3.8vw,2.7rem);margin-bottom:0}
+html:root:root .cab-pagina .titular-pagina::after{width:4rem;height:.55rem;margin-top:.45em}
+html:root:root .cab-pagina .rotulo{margin-bottom:.35rem;font-size:.9rem}
+html:root:root .cab-pagina .lead,html:root:root .cab-pagina p{font-size:1rem;line-height:1.5;margin-top:.5rem;margin-bottom:0;max-width:44rem}
+html:root:root .cab-pagina + .seccion{padding-top:2rem!important}
+
+/* ===== AJUSTE 4 · Oración: «Hoy» reorganizado ===== */
+html:root:root .ora-hoy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"palabra palabra" "santo papa";gap:1.4rem;margin:0 0 2rem;padding:0;border:0}
+html:root:root .ora-palabra{grid-area:palabra;text-align:center;padding:.6rem 0 1.6rem;border-bottom:1px solid var(--linea)}
+html:root:root .ora-palabra h2.rotulo{justify-content:center;margin-bottom:.8rem}
+html:root:root .ora-palabra blockquote{border:0;padding:0;margin:0 auto;max-width:46rem;font-family:var(--titulo);font-style:italic;font-weight:500;font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.4;color:var(--cupula-2)}
+html:root:root .ora-palabra blockquote::before{content:"“";display:block;font-size:3rem;line-height:.6;color:var(--oro);margin-bottom:.1em}
+html:root:root .ora-palabra .palabra-cita{margin:.8rem 0 .2rem;font-family:var(--rotulo);font-style:italic;font-weight:400;color:var(--oro-osc);letter-spacing:.04em}
+html:root:root .ora-palabra .lec-fuente{margin:0}
+html:root:root .ora-santo,html:root:root .ora-intencion{padding:1.2rem 1.4rem;background:var(--papel);border:1px solid var(--linea);border-top:2px solid var(--oro)}
+html:root:root .ora-santo{grid-area:santo}
+html:root:root .ora-intencion{grid-area:papa}
+html:root:root .ora-santo:only-child,html:root:root .ora-intencion:only-child{grid-column:1/-1}
+html:root:root .ora-santo h3,html:root:root .ora-intencion h3{font-size:1.5rem;margin:.1rem 0 .4rem}
+html:root:root .ora-santo #santo-resena{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:.3rem 0 .6rem;font-size:1rem;line-height:1.6}
+html:root:root .ora-intencion p{margin:.2rem 0;line-height:1.6}
+@media (max-width:760px){html:root:root .ora-hoy{grid-template-columns:1fr;grid-template-areas:"palabra" "santo" "papa"}}
+
+/* ===== AJUSTE 4 · modo oscuro (interruptor sol/luna en la barra superior) ===== */
+html[data-bn][data-bn][data-bn]{--cal:#0E1124;--cal-2:#161A35;--papel:#151937;--tinta:#EBE5D2;--tinta-2:#B7B2A3;--piedra:#8d8a82;--linea:#2C3258;--cupula:#9FB0F0;--cupula-2:#D4DCFA;--cupula-claro:#1b2136;--oro-osc:#D9B96F;--vino:#E7A0A8;color-scheme:dark}
+html[data-bn][data-bn][data-bn] body{background:var(--cal);color:var(--tinta)}
+html[data-bn][data-bn][data-bn] .utilidades,html[data-bn][data-bn][data-bn] .seccion--tinta{background:#12152B;color:#E4E1D6;border-color:transparent}
+html[data-bn][data-bn][data-bn] .pie{background:#0A0C1A;border-top:1px solid #20254a}
+html[data-bn][data-bn][data-bn] .btn--solido{background:var(--oro);border-color:var(--oro);color:#12152B}
+html[data-bn][data-bn][data-bn] .btn--solido:hover{background:#E3C57C}
+html[data-bn][data-bn][data-bn] .ora-palabra blockquote{color:#E9E3F6}
+html[data-bn][data-bn][data-bn] a{color:var(--cupula)}
+html[data-bn][data-bn][data-bn] .cabecera a,html[data-bn][data-bn][data-bn] .navbar a,html[data-bn][data-bn][data-bn] .pie a,html[data-bn][data-bn][data-bn] .cab-pagina a,html[data-bn][data-bn][data-bn] .portada a{color:inherit}
+html[data-bn][data-bn][data-bn] img{opacity:1}
+html[data-bn][data-bn][data-bn] .campo input,html[data-bn][data-bn][data-bn] .campo select,html[data-bn][data-bn][data-bn] .campo textarea{background:var(--papel);color:var(--tinta);border-color:var(--linea)}
+.btn-bn .luna{display:none}
+html[data-bn] .btn-bn .sol{display:none}
+html[data-bn] .btn-bn .luna{display:block}
+html:root:root .btn-bn{width:2rem;height:2rem;margin-right:.5rem;border-color:rgba(228,225,214,.5);color:#E4E1D6;background:none}
+html[data-bn][data-bn][data-bn] .btn-bn[aria-pressed="true"]{background:var(--oro);color:#12152B;border-color:var(--oro)}
+
+/* ===== AJUSTE 5 · modo claro: cabecera, portada, cabeceras de página y pie en marfil ===== */
+html:root:root:not([data-bn]){--marfil:#FBF6EA;--marfil-2:#F1E7CE;--azul:#1A2456}
+html:root:root:not([data-bn]) .utilidades{background:var(--marfil-2);color:#3B3426;border-bottom:1px solid rgba(138,103,36,.25)}
+html:root:root:not([data-bn]) .utilidades .rotulo{color:#5A4D34}
+html:root:root:not([data-bn]) .idiomas button,html:root:root:not([data-bn]) .letra button{color:var(--azul)}
+html:root:root:not([data-bn]) .utilidades .red{color:var(--azul);border-color:rgba(26,36,86,.35)}
+html:root:root:not([data-bn]) .btn-bn{border-color:rgba(26,36,86,.45);color:var(--azul)}
+html:root:root:not([data-bn]) .dia-lit .punto{box-shadow:0 0 0 3px var(--marfil-2),0 0 0 4px var(--lit)}
+html:root:root:not([data-bn]) .cabecera{background:var(--marfil);color:var(--azul)}
+html:root:root:not([data-bn]) .cabecera .nombre{color:var(--azul)}
+html:root:root:not([data-bn]) .cabecera .cab-lugar,html:root:root:not([data-bn]) .cabecera .rotulo{color:var(--oro-osc)}
+html:root:root:not([data-bn]) .cabecera img.escudo{filter:drop-shadow(0 2px 6px rgba(26,36,86,.25))}
+html:root:root:not([data-bn]) .navbar{background:rgba(251,246,234,.96);border-bottom:1px solid rgba(138,103,36,.4)}
+html:root:root:not([data-bn]) .navbar a,html:root:root:not([data-bn]) .nav-boton{color:var(--azul)}
+html:root:root:not([data-bn]) .navbar a[aria-current="page"],html:root:root:not([data-bn]) .navbar a:hover{color:var(--oro-osc)}
+html:root:root:not([data-bn]) .portada{background:radial-gradient(ellipse 55% 75% at 76% 42%,rgba(205,167,90,.22),transparent 70%),linear-gradient(180deg,var(--marfil),var(--marfil-2));color:var(--tinta);border-bottom:1px solid rgba(138,103,36,.4)}
+html:root:root:not([data-bn]) .portada h1{color:var(--azul)}
+html:root:root:not([data-bn]) .portada h1 em,html:root:root:not([data-bn]) .portada h1 span{color:var(--oro-osc)}
+html:root:root:not([data-bn]) .portada .rotulo{color:var(--oro-osc)}
+html:root:root:not([data-bn]) .portada .lead,html:root:root:not([data-bn]) .portada p{color:var(--tinta-2)}
+html:root:root:not([data-bn]) .portada .btn{color:var(--azul);border-color:var(--azul)}
+html:root:root:not([data-bn]) .portada .btn:hover{background:var(--azul);color:var(--marfil)}
+html:root:root:not([data-bn]) .portada .btn--solido{background:var(--azul);border-color:var(--azul);color:var(--marfil)}
+html:root:root:not([data-bn]) .portada .btn--solido:hover{background:#2A3A7C;color:#fff}
+html:root:root:not([data-bn]) .arco-marco::after{display:none}
+html:root:root:not([data-bn]) .arco-marco{border-left:1px solid var(--oro)}
+html:root:root:not([data-bn]) .arco-pie{color:var(--tinta-2)}
+html:root:root:not([data-bn]) .cab-pagina{background:linear-gradient(180deg,var(--marfil),var(--marfil-2));color:var(--tinta);border-bottom:1px solid rgba(138,103,36,.4)}
+html:root:root:not([data-bn]) .cab-pagina .titular-pagina{color:var(--azul)}
+html:root:root:not([data-bn]) .cab-pagina .rotulo,html:root:root:not([data-bn]) .cab-pagina .migas,html:root:root:not([data-bn]) .cab-pagina a{color:var(--oro-osc)}
+html:root:root:not([data-bn]) .cab-pagina .lead,html:root:root:not([data-bn]) .cab-pagina p{color:var(--tinta-2)}
+html:root:root:not([data-bn]) .seccion--tinta{background:linear-gradient(180deg,var(--marfil-2),var(--marfil));color:var(--tinta);border-block:1px solid rgba(138,103,36,.3)}
+html:root:root:not([data-bn]) .seccion--tinta h2,html:root:root:not([data-bn]) .seccion--tinta h3{color:var(--azul)}
+html:root:root:not([data-bn]) .seccion--tinta .lead,html:root:root:not([data-bn]) .seccion--tinta p{color:var(--tinta-2)}
+html:root:root:not([data-bn]) .seccion--tinta .rotulo{color:var(--oro-osc)}
+html:root:root:not([data-bn]) .seccion--tinta .btn{color:var(--azul);border-color:var(--azul)}
+html:root:root:not([data-bn]) .seccion--tinta .btn:hover{background:var(--azul);color:var(--marfil)}
+html:root:root:not([data-bn]) .seccion--tinta a{color:var(--azul)}
+html:root:root:not([data-bn]) .pie{background:linear-gradient(180deg,var(--marfil-2),#E8DBBB);color:#3B3426}
+html:root:root:not([data-bn]) .pie h2{color:var(--oro-osc)}
+html:root:root:not([data-bn]) .pie a{color:var(--azul)}
+html:root:root:not([data-bn]) .pie-marca b{color:var(--azul)}
+html:root:root:not([data-bn]) .pie .rotulo,html:root:root:not([data-bn]) .pie-base{color:#5A4D34!important}
+html:root:root:not([data-bn]) .pie-marca,html:root:root:not([data-bn]) .pie-base{border-color:rgba(138,103,36,.3)}
+html:root:root:not([data-bn]) .pie .btn--claro{color:var(--azul);border-color:var(--azul)}
+@media (max-width:640px){
+  html:root:root .utilidades .wrap{flex-wrap:wrap;justify-content:center;row-gap:.2rem;padding-block:.35rem}
+  html:root:root .utilidades .dia-lit{flex:1 1 100%;justify-content:center;text-align:center;min-width:0}
+  html:root:root .utilidades .herramientas{flex:1 1 100%;justify-content:center}
+  html:root:root .utilidades .rotulo{font-size:.9rem}
+}
+@media (max-width:640px){html:root:root .utilidades #dia-lit{display:inline;font-size:.85rem}}
+html[data-bn][data-bn][data-bn] .utilidades .red{color:#E4E1D6;border-color:rgba(228,225,214,.45)}
+html[data-bn][data-bn][data-bn] .idiomas button{color:#E4E1D6}
+html[data-bn][data-bn][data-bn] .utilidades .rotulo{color:#CFCBBE}
+@media (max-width:640px){html:root:root .utilidades #dia-lit{white-space:normal;overflow:visible;text-overflow:clip}}

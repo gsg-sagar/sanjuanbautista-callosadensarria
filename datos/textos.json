@@ -1214,6 +1214,21 @@
   "va": "Carregant les lectures…",
   "en": "Loading the readings…"
  },
+ "lec.fuenteCEE": {
+  "es": "Texto: Leccionario de la Misa, Libros Litúrgicos de la Conferencia Episcopal Española.",
+  "va": "Text: Leccionari de la Missa, Llibres Litúrgics de la Conferència Episcopal Espanyola.",
+  "en": "Text: Lectionary of the Mass, Spanish Episcopal Conference."
+ },
+ "lec.ciclo": {
+  "es": "Ciclo {c}",
+  "va": "Cicle {c}",
+  "en": "Year {c}"
+ },
+ "lec.anyo": {
+  "es": "Año {a}",
+  "va": "Any {a}",
+  "en": "Year {a}"
+ },
  "lec.vaCastellano": {
   "es": "",
   "va": "Lectures en castellà.",

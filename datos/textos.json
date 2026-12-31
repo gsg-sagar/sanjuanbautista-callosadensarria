@@ -2369,6 +2369,16 @@
   "va": "De Callosa",
   "en": "From Callosa"
  },
+ "cof.fuentes": {
+  "es": "Fuentes",
+  "va": "Fonts",
+  "en": "Sources"
+ },
+ "cof.mas": {
+  "es": "Para saber más",
+  "va": "Per a saber-ne més",
+  "en": "Further reading"
+ },
  "cal2.titulo": {
   "es": "Oraciones típicas de Callosa",
   "va": "Oracions típiques de Callosa",

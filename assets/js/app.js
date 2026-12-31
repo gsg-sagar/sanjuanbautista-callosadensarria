@@ -732,7 +732,7 @@ async function appInstalable(){
     const poner = on => { document.documentElement.toggleAttribute('data-bn', on); bn.setAttribute('aria-pressed', String(on)); store.set('bn', on ? '1' : '0'); };
     poner(store.get('bn') === '1');
     bn.hidden = false;
-    bn.addEventListener('click', () => poner(!document.documentElement.hasAttribute('data-bn')));
+    bn.onclick = () => poner(!document.documentElement.hasAttribute('data-bn')); // onclick: se repite al cambiar de idioma y no debe acumularse
   }
   const pie = $('#pie-app'), btn = $('#btn-instalar'); if (!pie || enApp) return;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
@@ -952,9 +952,9 @@ function enCuaresma(d){ return tiempoLiturgico(d) === 'cuaresma' && d.getTime() 
 async function callosaPagina(){
   const caja = $('#cal-lista'); if (!caja) return;
   const C = await cargar('callosa'), abiertos = $$('details[open]', caja).map(d => d.id);
-  const pieza = v => `<details class="lec-item" id="callosa-${esc(v.id)}"><summary><span lang="ca">${esc(v.titulo)}</span></summary><div class="lec-texto">
+  const pieza = v => `<details class="lec-item" id="callosa-${esc(v.id)}"><summary><span lang="${esc(v.lang || 'ca')}">${esc(v.titulo)}</span></summary><div class="lec-texto">
     ${v.nota ? `<p class="cal-nota">${esc(L(v.nota))}</p>` : ''}
-    <div class="cal-letra" lang="ca">${v.texto.split(/\n\s*\n/).map(b => `<p>${esc(b).replace(/\n/g, '<br>')}</p>`).join('')}</div>
+    <div class="cal-letra" lang="${esc(v.lang || 'ca')}">${v.texto.split(/\n\s*\n/).map(b => `<p>${esc(b).replace(/\n/g, '<br>')}</p>`).join('')}</div>
     <p class="lec-fuente">${esc(L(v.origen))} ${esc(t('cal2.fuente'))}: <a href="${esc(v.enlace)}" target="_blank" rel="noopener">${esc(v.fuente)}</a>.</p></div></details>`;
   caja.innerHTML = (C.grupos || []).map(g => `<h3 class="rotulo" id="${esc(g.id)}">${esc(L(g.titulo))}</h3>`
     + (g.intro ? `<p class="cal-intro">${esc(L(g.intro))}</p>` : '') + g.piezas.map(pieza).join('')).join('');
@@ -1424,7 +1424,7 @@ async function pastoralPagina(){
 /* ---------- módulo: cofradías ---------- */
 async function cofradiasPagina(){
   const cont = $('#cofradias-lista'); if (!cont) return;
-  const C = await cargar('cofradias');
+  const C = await cargar('cofradias'), abiertos = $$('details[open]', cont).map(d => d.id);
   cont.innerHTML = (C.cofradias || []).map(c => `
     <article class="cofradia">
       <div class="sello"><img src="${esc(R(c.logo))}" alt="${esc(L(c.nombre))}" loading="lazy"></div>
@@ -1433,7 +1433,17 @@ async function cofradiasPagina(){
         <div class="redes-linea">
           ${c.facebook ? `<a class="enlace-flecha flecha" href="${esc(c.facebook)}" target="_blank" rel="noopener">Facebook</a>` : ''}
           ${c.instagram ? `<a class="enlace-flecha flecha" href="${esc(c.instagram)}" target="_blank" rel="noopener">Instagram</a>` : ''}
-        </div></div></article>`).join('');
+        </div></div>${c.historia ? cofradiaHistoria(c.historia) : ''}</article>`).join('');
+  abiertos.forEach(id => { const d = document.getElementById(id); if (d) d.open = true; });
+  const d = location.hash.startsWith('#historia-') && document.getElementById(location.hash.slice(1));
+  if (d){ d.open = true; d.scrollIntoView({ block:'start' }); }
+}
+function cofradiaHistoria(h){
+  const ref = f => f.enlace ? `<a href="${esc(f.enlace)}" target="_blank" rel="noopener">${esc(L(f.texto))}</a>` : esc(L(f.texto));
+  const lista = (clave, fs) => (fs || []).length ? `<h4>${esc(t(clave))}</h4><ul>${fs.map(f => `<li>${ref(f)}</li>`).join('')}</ul>` : '';
+  return `<details class="lec-item cof-historia" id="historia-${esc(h.id)}"><summary><span>${esc(L(h.titulo))}</span></summary><div class="lec-texto">
+    ${h.apartados.map(a => `<h3>${esc(L(a.titulo))}</h3>${L(a.texto).split('\n\n').map(p => `<p>${esc(p)}</p>`).join('')}`).join('')}
+    <div class="cof-fuentes">${lista('cof.fuentes', h.fuentes)}${lista('cof.mas', h.mas)}</div></div></details>`;
 }
 
 /* ---------- módulo: galería con visor ---------- */

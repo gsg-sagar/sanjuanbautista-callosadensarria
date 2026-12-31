@@ -1306,3 +1306,14 @@ html:root:root .vis-portada .btn:hover{background:#E3C27C;border-color:#E3C27C;c
 .cal-letra p{margin:0 0 1.1rem;break-inside:avoid}
 .cal-intro{max-width:68ch;line-height:1.7;margin:.8rem 0 1.4rem}
 .cal-nota{font-style:italic;color:var(--tinta-2)}
+
+/* ===== COFRADÍAS: historia desplegable ===== */
+.cof-historia{grid-column:1/-1;min-width:0;border-bottom:1px solid var(--linea)}
+.cof-historia summary{font-size:1.15rem}
+.cof-historia .lec-texto h3{font-size:1.4rem;margin:1.6rem 0 .3rem}
+.cof-historia .lec-texto h3:first-child{margin-top:.4rem}
+.cof-historia .lec-texto p{margin:.4rem 0 .9rem}
+.cof-fuentes{margin-top:1.8rem;padding-top:.8rem;border-top:1px solid var(--linea);font-size:.92rem;color:var(--tinta-2)}
+.cof-fuentes h4{margin:.8rem 0 .3rem;font-size:1rem}
+.cof-fuentes ul{margin:0;padding-left:1.1rem}
+.cof-fuentes li{margin:.25rem 0;overflow-wrap:anywhere}

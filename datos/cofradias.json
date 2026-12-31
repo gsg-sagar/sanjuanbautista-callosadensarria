@@ -13,7 +13,189 @@
     "en": "Confraternity devoted to the veneration and care of the cult of Our Lady of the Injuries, a centre of deep popular devotion in her chapel and historic neighbourhood."
    },
    "facebook": "https://www.facebook.com/profile.php?id=100069547698315",
-   "instagram": "https://www.instagram.com/virgendelasinjurias/"
+   "instagram": "https://www.instagram.com/virgendelasinjurias/",
+   "historia": {
+    "id": "injurias",
+    "titulo": {
+     "es": "Historia de la Mare de Déu de les Injúries",
+     "va": "Història de la Mare de Déu de les Injúries",
+     "en": "History of Our Lady of the Injuries"
+    },
+    "apartados": [
+     {
+      "titulo": {
+       "es": "La Virgen del Remedio",
+       "va": "La Mare de Déu del Remei",
+       "en": "Our Lady of Remedy"
+      },
+      "texto": {
+       "es": "La patrona de Callosa no se llamó siempre así. Su nombre primero fue el de Virgen del Remedio. Cuenta la tradición que el rey Jaime I regaló su imagen a los cristianos del pueblo después de la conquista, y que Bernat de Sarrià, señor de estas tierras en 1290, levantó la iglesia donde se veneró en el altar mayor durante unos tres siglos.",
+       "va": "La patrona de Callosa no s’ha dit sempre així. El seu primer nom va ser el de Mare de Déu del Remei. Conta la tradició que el rei Jaume I va regalar la imatge als cristians del poble després de la conquesta, i que Bernat de Sarrià, senyor d’estes terres en 1290, va alçar l’església on es va venerar a l’altar major durant uns tres segles.",
+       "en": "The patroness of Callosa was not always known by this name. She was first called Our Lady of Remedy. Tradition says that King James I gave her image to the Christians of the town after the conquest, and that Bernat de Sarrià, lord of these lands in 1290, built the church where she was venerated on the high altar for some three centuries."
+      }
+     },
+     {
+      "titulo": {
+       "es": "El ataque y las injurias",
+       "va": "L’atac i les injúries",
+       "en": "The attack and the injuries"
+      },
+      "texto": {
+       "es": "En el siglo XVI los corsarios de Argel atacaron varias veces esta costa. Según la tradición, en 1582 saquearon Callosa y su iglesia mientras los vecinos se refugiaban en el castillo. Cuando lograron rechazarlos, encontraron la imagen en el lugar donde había acampado el enemigo: estaba destrozada, y la cabeza del Niño Jesús, separada del cuerpo.\n\nLa recogieron con veneración y la llevaron a casa de la viuda del capitán Briones, muerto en la lucha. Allí quedó, sin restaurar, cuidada por la familia durante 137 años.\n\nLa fecha no es del todo segura: una cronología de la Universidad de Alicante sitúa en 1586 la llegada a Callosa del gobernador de Argel con 1.800 hombres.",
+       "va": "En el segle XVI els corsaris d’Alger van atacar diverses vegades esta costa. Segons la tradició, en 1582 van saquejar Callosa i la seua església mentre els veïns es refugiaven al castell. Quan van aconseguir rebutjar-los, van trobar la imatge al lloc on havia acampat l’enemic: estava destrossada, i el cap del Xiquet Jesús, separat del cos.\n\nLa van arreplegar amb veneració i la van portar a casa de la viuda del capità Briones, mort en la lluita. Allí va quedar, sense restaurar, cuidada per la família durant 137 anys.\n\nLa data no és del tot segura: una cronologia de la Universitat d’Alacant situa en 1586 l’arribada a Callosa del governador d’Alger amb 1.800 hòmens.",
+       "en": "In the 16th century corsairs from Algiers attacked this coast several times. According to tradition, in 1582 they sacked Callosa and its church while the townspeople took refuge in the castle. When they managed to drive the raiders off, they found the image where the enemy had camped: it was shattered, and the head of the Child Jesus had been severed.\n\nThey gathered it up with reverence and took it to the home of the widow of Captain Briones, who had died in the fighting. There it stayed, unrestored, in the family’s care for 137 years.\n\nThe date is not entirely certain: a University of Alicante chronology places the arrival in Callosa of the governor of Algiers, with 1,800 men, in 1586."
+      }
+     },
+     {
+      "titulo": {
+       "es": "Los capuchinos y el nuevo nombre",
+       "va": "Els caputxins i el nou nom",
+       "en": "The Capuchins and the new name"
+      },
+      "texto": {
+       "es": "En 1721 llegó fray Pablo de Valencia para fundar un convento de capuchinos a la entrada del pueblo, en el mismo campo donde, según la tradición, había aparecido la imagen. La familia se la entregó y él la envió a Valencia, donde la restauró mosén Pedro Bas. Volvió con una palma de martirio en la mano y con el nombre de Virgen de las Injurias, en memoria de las que había sufrido.\n\nLa fecha del convento consta en un pleito de 1777 que copió Adolf Salvà: dice que su fundación era «solo del año 21» de aquel siglo y que en 1729 se celebró el primer entierro en su iglesia.\n\nLos frailes tuvieron que marcharse en 1835, con la exclaustración, pero la iglesia siguió abierta como casa de la Virgen.",
+       "va": "En 1721 va arribar fra Pablo de València per a fundar un convent de caputxins a l’entrada del poble, en el mateix camp on, segons la tradició, havia aparegut la imatge. La família li la va entregar i ell la va enviar a València, on la va restaurar mossén Pedro Bas. Va tornar amb una palma de martiri a la mà i amb el nom de Mare de Déu de les Injúries, en memòria de les que havia patit.\n\nLa data del convent consta en un plet de 1777 que va copiar Adolf Salvà: diu que la seua fundació era «solo del año 21» d’aquell segle i que en 1729 es va celebrar el primer soterrament a la seua església.\n\nEls frares se’n van haver d’anar en 1835, amb l’exclaustració, però l’església va continuar oberta com a casa de la Mare de Déu.",
+       "en": "In 1721 Friar Pablo de Valencia came to found a Capuchin friary at the entrance to the town, on the very field where, according to tradition, the image had been found. The family handed it over to him and he sent it to Valencia, where it was restored by Father Pedro Bas. It came back with a martyr’s palm in its hand and with the name of Our Lady of the Injuries, in memory of those it had suffered.\n\nThe date of the friary is recorded in a lawsuit of 1777 copied by Adolf Salvà, which says that its foundation dated “only from the year 21” of that century and that the first burial in its church took place in 1729.\n\nThe friars had to leave in 1835, when the religious houses were closed, but the church remained open as the home of the Virgin."
+      }
+     },
+     {
+      "titulo": {
+       "es": "Patrona de Callosa",
+       "va": "Patrona de Callosa",
+       "en": "Patroness of Callosa"
+      },
+      "texto": {
+       "es": "En el verano de 1855 el cólera hacía estragos. El 4 de septiembre el pueblo sacó a la Virgen en rogativa. El acta que firmaron el Ayuntamiento y el clero el día 23 atribuye a su intercesión la curación de 290 enfermos, y la proclama patrona de Callosa. Los partes oficiales que han estudiado los historiadores Joaquín Ronda y María Francia Galiana recogen 70 curados el día 7.\n\nEn 1858 el clero, las autoridades y los vecinos se obligaron a dedicarle cada año una fiesta de acción de gracias, el segundo domingo de octubre, día de la Virgen del Remedio. La primera se celebró el 9 de octubre de 1859. Al año siguiente, el 14 de octubre de 1860, salieron por primera vez los Moros y Cristianos en su honor.",
+       "va": "En l’estiu de 1855 el còlera feia estralls. El 4 de setembre el poble va traure la Mare de Déu en rogativa. L’acta que van firmar l’Ajuntament i el clergat el dia 23 atribuïx a la seua intercessió la curació de 290 malalts, i la proclama patrona de Callosa. Els informes oficials que han estudiat els historiadors Joaquín Ronda i María Francia Galiana arrepleguen 70 curats el dia 7.\n\nEn 1858 el clergat, les autoritats i els veïns es van obligar a dedicar-li cada any una festa d’acció de gràcies, el segon diumenge d’octubre, dia de la Mare de Déu del Remei. La primera es va celebrar el 9 d’octubre de 1859. L’any següent, el 14 d’octubre de 1860, van eixir per primera vegada els Moros i Cristians en honor seu.",
+       "en": "In the summer of 1855 cholera was ravaging the town. On 4 September the people carried the Virgin out in a procession of supplication. The document signed on the 23rd by the town council and the clergy attributes to her intercession the healing of 290 sick people, and proclaims her patroness of Callosa. The official reports studied by the historians Joaquín Ronda and María Francia Galiana record 70 recoveries on the 7th.\n\nIn 1858 the clergy, the authorities and the townspeople bound themselves to hold a yearly feast of thanksgiving on the second Sunday of October, the day of Our Lady of Remedy. The first was held on 9 October 1859. The following year, on 14 October 1860, the Moors and Christians paraded in her honour for the first time."
+      }
+     },
+     {
+      "titulo": {
+       "es": "Una devoción de todo el pueblo",
+       "va": "Una devoció de tot el poble",
+       "en": "A devotion shared by the whole town"
+      },
+      "texto": {
+       "es": "Adolf Salvà dejó escrito cómo se vivía esta devoción. En julio le dedicaban su fiesta los leñadores (hasta 1905) y los alpargateros (hasta 1910), con campanas, hoguera y danzas en la plaza del Convento, y un rosario por las calles con el guion de la Virgen.\n\nLas mujeres se encomendaban a ella en los partos. Y quien salía de una enfermedad hacía su primera salida para oír una misa en acción de gracias a la Virgen, con la barba crecida, que no se afeitaba hasta después.",
+       "va": "Adolf Salvà va deixar escrit com es vivia esta devoció. Al juliol li dedicaven la seua festa els llenyaters (fins a 1905) i els espardenyers (fins a 1910), amb campanes, foguera i danses a la plaça del Convent, i un rosari pels carrers amb el guió de la Mare de Déu.\n\nLes dones s’encomanaven a ella en els parts. I qui eixia d’una malaltia feia la primera eixida per a oir una missa en acció de gràcies a la Mare de Déu, amb la barba crescuda, que no s’afaitava fins després.",
+       "en": "Adolf Salvà wrote down how this devotion was lived. In July the woodcutters (until 1905) and the espadrille makers (until 1910) each held a feast for her, with bells, a bonfire and dances in the Plaça del Convent, and a rosary through the streets with the Virgin’s banner.\n\nWomen entrusted themselves to her in childbirth. And anyone recovering from an illness went out for the first time to hear a Mass of thanksgiving to the Virgin, with his beard grown, and did not shave until afterwards."
+      }
+     },
+     {
+      "titulo": {
+       "es": "Del fuego a la coronación",
+       "va": "Del foc a la coronació",
+       "en": "From the fire to the coronation"
+      },
+      "texto": {
+       "es": "En agosto de 1936 la imagen antigua fue quemada. Del fuego se salvó el ramillete de flores que la Virgen lleva hoy en la mano derecha. En 1939 el escultor José María Ponsoda hizo la imagen actual.\n\nEl 10 de octubre de 1954 fue coronada solemnemente, al cumplirse el séptimo centenario de la fecha tradicional de la conquista de Callosa y del regalo del rey.",
+       "va": "A l’agost de 1936 la imatge antiga va ser cremada. Del foc es va salvar el ramell de flors que la Mare de Déu porta hui a la mà dreta. En 1939 l’escultor José María Ponsoda va fer la imatge actual.\n\nEl 10 d’octubre de 1954 va ser coronada solemnement, en complir-se el seté centenari de la data tradicional de la conquesta de Callosa i del regal del rei.",
+       "en": "In August 1936 the old image was burnt. The small bouquet of flowers that the Virgin now holds in her right hand was saved from the fire. In 1939 the sculptor José María Ponsoda made the present image.\n\nOn 10 October 1954 she was solemnly crowned, on the seventh centenary of the traditional date of the conquest of Callosa and of the king’s gift."
+      }
+     },
+     {
+      "titulo": {
+       "es": "Su casa hoy",
+       "va": "La seua casa hui",
+       "en": "Her home today"
+      },
+      "texto": {
+       "es": "La iglesia del convento, muy deteriorada, se derribó en 1974, y en los bajos del nuevo edificio se abrió la capilla actual, que conserva las puertas de la antigua iglesia.\n\nPor los 150 años de las fiestas, la Penitenciaría Apostólica concedió un Año Jubilar, del 10 de octubre de 2009 al 24 de octubre de 2010. La imagen se restauró después de una caída en las fiestas de 2015 y volvió a su capilla en abril de 2016.",
+       "va": "L’església del convent, molt deteriorada, es va enderrocar en 1974, i en els baixos del nou edifici es va obrir la capella actual, que conserva les portes de l’antiga església.\n\nPels 150 anys de les festes, la Penitenciaria Apostòlica va concedir un Any Jubilar, del 10 d’octubre de 2009 al 24 d’octubre de 2010. La imatge es va restaurar després d’una caiguda en les festes de 2015 i va tornar a la seua capella a l’abril de 2016.",
+       "en": "The friary church, by then in very poor condition, was pulled down in 1974, and the present chapel was opened on the ground floor of the new building. It keeps the doors of the old church.\n\nFor the 150th anniversary of the festivities, the Apostolic Penitentiary granted a Jubilee Year, from 10 October 2009 to 24 October 2010. The image was restored after a fall during the 2015 festivities and returned to its chapel in April 2016."
+      }
+     }
+    ],
+    "fuentes": [
+     {
+      "texto": {
+       "es": "Salvador Gregori Mayor, en NODI, Diócesis de Orihuela-Alicante, n.º 281 (2009), p. 12",
+       "va": "Salvador Gregori Mayor, en NODI, Diócesis de Orihuela-Alicante, n.º 281 (2009), p. 12",
+       "en": "Salvador Gregori Mayor, en NODI, Diócesis de Orihuela-Alicante, n.º 281 (2009), p. 12"
+      },
+      "enlace": "https://www.diocesisoa.org/sites/diocesisoa.org/files/nodis/110-NODI281.pdf#page=12"
+     },
+     {
+      "texto": {
+       "es": "Adolf Salvà, De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, pp. 256-257, 274 y 287",
+       "va": "Adolf Salvà, De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, pp. 256-257, 274 i 287",
+       "en": "Adolf Salvà, De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, pp. 256-257, 274 and 287"
+      },
+      "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=257"
+     },
+     {
+      "texto": {
+       "es": "Adolf Salvà, copia manuscrita (1937) de la alegación del convento contra el cura de Callosa (1777)",
+       "va": "Adolf Salvà, còpia manuscrita (1937) de l’al·legació del convent contra el rector de Callosa (1777)",
+       "en": "Adolf Salvà, manuscript copy (1937) of the friary’s pleading against the parish priest of Callosa (1777)"
+      }
+     },
+     {
+      "texto": {
+       "es": "Joaquín Ronda Pérez y María Francia Galiana Botella, «L’epidèmia de còlera de l’any 1855 a Callosa d’en Sarrià», La Marina d’ahir, 2020",
+       "va": "Joaquín Ronda Pérez y María Francia Galiana Botella, «L’epidèmia de còlera de l’any 1855 a Callosa d’en Sarrià», La Marina d’ahir, 2020",
+       "en": "Joaquín Ronda Pérez y María Francia Galiana Botella, «L’epidèmia de còlera de l’any 1855 a Callosa d’en Sarrià», La Marina d’ahir, 2020"
+      },
+      "enlace": "http://lamarinadahir.blogspot.com/2020/05/lepidemia-de-colera-de-lany-1855.html"
+     },
+     {
+      "texto": {
+       "es": "Associació de Moros i Cristians de Callosa d’en Sarrià, «La Mare de Déu de les Injúries»",
+       "va": "Associació de Moros i Cristians de Callosa d’en Sarrià, «La Mare de Déu de les Injúries»",
+       "en": "Associació de Moros i Cristians de Callosa d’en Sarrià, «La Mare de Déu de les Injúries»"
+      },
+      "enlace": "https://callosaenfestes.com/patrona/"
+     },
+     {
+      "texto": {
+       "es": "Universidad de Alicante, «Incursiones y ataques más importantes»",
+       "va": "Universidad de Alicante, «Incursiones y ataques más importantes»",
+       "en": "Universidad de Alicante, «Incursiones y ataques más importantes»"
+      },
+      "enlace": "https://blogs.ua.es/pirateriayfortificacionenlacostadealicante/incursiones-y-ataques-mas-importantes/"
+     },
+     {
+      "texto": {
+       "es": "Salvador Raga, «Gozos de la Virgen de las Injurias», Gogistes Valencians, 2011",
+       "va": "Salvador Raga, «Gozos de la Virgen de las Injurias», Gogistes Valencians, 2011",
+       "en": "Salvador Raga, «Gozos de la Virgen de las Injurias», Gogistes Valencians, 2011"
+      },
+      "enlace": "http://gogistesvalencians.blogspot.com/2011/07/gozos-de-la-virgen-de-las-injurias.html"
+     },
+     {
+      "texto": {
+       "es": "elperiodic.com, 6-4-2016",
+       "va": "elperiodic.com, 6-4-2016",
+       "en": "elperiodic.com, 6-4-2016"
+      },
+      "enlace": "https://www.elperiodic.com/palicante/callosa-sarria-vuelca-llegada-imagen-patrona-tras-restauracion_430492"
+     }
+    ],
+    "mas": [
+     {
+      "texto": {
+       "es": "Salvador Gregori Mayor, La Virgen de las Injurias y Callosa d’en Sarrià, Callosa d’en Sarrià, 2003 (con el acta de 1855 completa)",
+       "va": "Salvador Gregori Mayor, La Virgen de las Injurias y Callosa d’en Sarrià, Callosa d’en Sarrià, 2003 (amb l’acta de 1855 completa)",
+       "en": "Salvador Gregori Mayor, La Virgen de las Injurias y Callosa d’en Sarrià, Callosa d’en Sarrià, 2003 (with the full 1855 document)"
+      }
+     },
+     {
+      "texto": {
+       "es": "Adolfo Salvá Ballester, La villa de Callosa de Ensarriá. Monografía histórica documentada, t. II, Alicante, 1960, pp. 35-38",
+       "va": "Adolfo Salvá Ballester, La villa de Callosa de Ensarriá. Monografía histórica documentada, t. II, Alicante, 1960, pp. 35-38",
+       "en": "Adolfo Salvá Ballester, La villa de Callosa de Ensarriá. Monografía histórica documentada, t. II, Alicante, 1960, pp. 35-38"
+      }
+     },
+     {
+      "texto": {
+       "es": "Carles Tasa Berenguer, «El paper de la religió en la festa. La Mare de Déu de les Injúries», 150 anys de festa. 1860-2010, Callosa d’en Sarrià, 2010, pp. 119-127",
+       "va": "Carles Tasa Berenguer, «El paper de la religió en la festa. La Mare de Déu de les Injúries», 150 anys de festa. 1860-2010, Callosa d’en Sarrià, 2010, pp. 119-127",
+       "en": "Carles Tasa Berenguer, «El paper de la religió en la festa. La Mare de Déu de les Injúries», 150 anys de festa. 1860-2010, Callosa d’en Sarrià, 2010, pp. 119-127"
+      }
+     }
+    ]
+   }
   },
   {
    "logo": "imagenes/min/virgen_del_cisne.webp",

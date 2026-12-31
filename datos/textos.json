@@ -2263,5 +2263,140 @@
   "es": "Hoy no se dice (salvo solemnidad o fiesta)",
   "va": "Hui no es diu (excepte solemnitat o festa)",
   "en": "Not said today (except on solemnities and feasts)"
+ },
+ "vis.titulo": {
+  "es": "Visita virtual",
+  "va": "Visita virtual",
+  "en": "Virtual tour"
+ },
+ "vis.lead": {
+  "es": "Recorre la iglesia en 3D desde tu casa: gira, camina por la nave o déjate guiar por sus rincones principales.",
+  "va": "Recorre l'església en 3D des de ta casa: gira, camina per la nau o deixa't guiar pels seus racons principals.",
+  "en": "Explore the church in 3D from home: look around, walk down the nave or let yourself be guided through its main spaces."
+ },
+ "vis.entrar": {
+  "es": "Entrar en la iglesia",
+  "va": "Entrar a l'església",
+  "en": "Enter the church"
+ },
+ "vis.peso": {
+  "es": "Se descarga solo al pulsar (≈ 0,8 MB). Mejor con Wi-Fi.",
+  "va": "Es descarrega només en prémer (≈ 0,8 MB). Millor amb Wi-Fi.",
+  "en": "Downloads only when you press it (≈ 0.8 MB). Best on Wi-Fi."
+ },
+ "vis.cargando": {
+  "es": "Cargando la iglesia…",
+  "va": "Carregant l'església…",
+  "en": "Loading the church…"
+ },
+ "vis.ant": {
+  "es": "Anterior",
+  "va": "Anterior",
+  "en": "Previous"
+ },
+ "vis.sig": {
+  "es": "Siguiente",
+  "va": "Següent",
+  "en": "Next"
+ },
+ "vis.auto": {
+  "es": "Visita automática",
+  "va": "Visita automàtica",
+  "en": "Automatic tour"
+ },
+ "vis.pausa": {
+  "es": "Pausar visita",
+  "va": "Pausa la visita",
+  "en": "Pause tour"
+ },
+ "vis.de": {
+  "es": "de",
+  "va": "de",
+  "en": "of"
+ },
+ "vis.ayuda": {
+  "es": "Arrastra para mirar alrededor · rueda o pellizco para el zoom · teclas W A S D o las flechas para caminar.",
+  "va": "Arrossega per mirar al voltant · roda per al zoom · tecles W A S D o les fletxes per caminar.",
+  "en": "Drag to look around · scroll to zoom · W A S D or arrow keys to walk."
+ },
+ "vis.nowebgl": {
+  "es": "Tu navegador no puede mostrar el 3D. Puedes ver el recorrido con fotografías en la página de Historia.",
+  "va": "El teu navegador no pot mostrar el 3D. Pots veure el recorregut amb fotografies a la pàgina d'Història.",
+  "en": "Your browser cannot show 3D. You can see the photo tour on the History page."
+ },
+ "vis.error": {
+  "es": "No se ha podido cargar la visita. Inténtalo de nuevo más tarde.",
+  "va": "No s'ha pogut carregar la visita. Torna-ho a provar més tard.",
+  "en": "The tour could not be loaded. Please try again later."
+ },
+ "vis.nota": {
+  "es": "Recreación en 3D de la iglesia a partir de fotografías del interior; no es una reproducción exacta. Para ver el templo real, ven a visitarnos.",
+  "va": "Recreació en 3D de l'església a partir de fotografies de l'interior; no és una reproducció exacta. Per veure el temple real, vine a visitar-nos.",
+  "en": "3D recreation of the church based on photographs of the interior; it is not an exact reproduction. To see the real church, come and visit us."
+ },
+ "vis.capillas.t": {
+  "es": "Las capillas laterales",
+  "va": "Les capelles laterals",
+  "en": "The side chapels"
+ },
+ "vis.capillas.x": {
+  "es": "A ambos lados de la nave se abren capillas, cada una con su altar y su imagen: cuatro a la izquierda y tres a la derecha, donde el órgano ocupa el cuarto vano.",
+  "va": "A banda i banda de la nau s'obren capelles, cadascuna amb el seu altar i la seua imatge: quatre a l'esquerra i tres a la dreta, on l'orgue ocupa el quart buit.",
+  "en": "Chapels open on both sides of the nave, each with its own altar and image: four on the left and three on the right, where the organ occupies the fourth bay."
+ },
+ "vis.enlace": {
+  "es": "Visita virtual en 3D",
+  "va": "Visita virtual en 3D",
+  "en": "3D virtual tour"
+ },
+ "vis.enlaceTxt": {
+  "es": "Pasea por la iglesia sin salir de casa.",
+  "va": "Passeja per l'església sense eixir de casa.",
+  "en": "Walk through the church without leaving home."
+ },
+ "pas.cancelado": {
+  "es": "Cancelado",
+  "va": "Cancel·lat",
+  "en": "Cancelled"
+ },
+ "hor.navi.catequesis": {
+  "es": "Catequesis y grupos ITIO: canceladas durante las vacaciones de Navidad.",
+  "va": "Catequesi i grups ITIO: cancel·lades durant les vacances de Nadal.",
+  "en": "Catechesis and ITIO groups: cancelled during the Christmas break."
+ },
+ "ora.tab.callosa": {
+  "es": "De Callosa",
+  "va": "De Callosa",
+  "en": "From Callosa"
+ },
+ "cal2.titulo": {
+  "es": "Oraciones típicas de Callosa",
+  "va": "Oracions típiques de Callosa",
+  "en": "Traditional prayers of Callosa"
+ },
+ "cal2.lead": {
+  "es": "Lo que se ha rezado y cantado siempre en el pueblo, tal como lo recordaban sus vecinos.",
+  "va": "El que s'ha resat i cantat sempre al poble, tal com ho recordaven els seus veïns.",
+  "en": "What has always been prayed and sung in the town, as its people remembered it."
+ },
+ "cal2.villancicos": {
+  "es": "Villancicos",
+  "va": "Nadales",
+  "en": "Christmas carols"
+ },
+ "cal2.nota": {
+  "es": "Letras populares transmitidas de viva voz, con las palabras y formas propias de Callosa. ¿Conoces otra versión, otro villancico u otra oración?",
+  "va": "Lletres populars transmeses de viva veu, amb les paraules i formes pròpies de Callosa. Coneixes una altra versió, una altra nadala o una altra oració?",
+  "en": "Traditional lyrics passed on by word of mouth, in the local speech of Callosa. Do you know another version, another carol or another prayer?"
+ },
+ "cal2.escribe": {
+  "es": "Cuéntanoslo",
+  "va": "Conta'ns-ho",
+  "en": "Tell us"
+ },
+ "cal2.fuente": {
+  "es": "Fuente",
+  "va": "Font",
+  "en": "Source"
  }
 }

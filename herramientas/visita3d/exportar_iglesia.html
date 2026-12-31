@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>export</title><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { mat } from '/src/models.js';
+import { iglesia } from '/src/iglesia.js';
+import { load } from '/src/world.js';
+const junta = l => mergeGeometries(l.map(g => g.index ? g.toNonIndexed() : g));
+const scene = new THREE.Scene(), g = new THREE.Group(); scene.add(g);
+const I = { g, acciones: [], figuras: [] };
+I.caja = () => {}; I.accion = (...a) => I.acciones.push({}); I.figura = () => {}; I.pone = (l, m = mat) => { const q = new THREE.Mesh(junta(l), m); g.add(q); return q; };
+I.placa = (m, w, h, x, y, z, ry = 0) => { const q = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); q.position.set(x, y, z); q.rotation.y = ry; g.add(q); return q; };
+const sala = () => I, luz = () => new THREE.PointsMaterial({ size: .1 });
+const esc0 = new THREE.Scene(); await load(esc0, () => {});
+iglesia(scene, sala, luz);
+// fuera los puntos de brillo (velas/luces) y las piezas sin mallas
+const quita = []; g.traverse(o => { if (o.isPoints) quita.push(o); }); quita.forEach(o => o.parent.remove(o));
+let n = 0, tri = 0; g.traverse(o => { if (o.isMesh) { n++; tri += (o.geometry.index ? o.geometry.index.count : o.geometry.attributes.position.count) / 3; } });
+document.body.textContent = 'mallas ' + n + ' triángulos ' + tri;
+new GLTFExporter().parse(scene, async buf => {
+  const r = await fetch('http://127.0.0.1:8766/iglesia.glb', { method: 'POST', body: buf });
+  document.body.textContent += ' · enviado ' + buf.byteLength + ' ' + r.status;
+}, e => { document.body.textContent += ' ERROR ' + e; }, { binary: true, maxTextureSize: 1024 });
+</script>

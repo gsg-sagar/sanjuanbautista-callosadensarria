@@ -1,0 +1,39 @@
+<!--
+pagina: visita
+titulo: Visita virtual en 3D de la iglesia
+descripcion: Recorre en 3D la iglesia de San Juan Bautista de Callosa d'en Sarrià: la nave, las capillas, el órgano, el crucero con su cúpula y el altar mayor.
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[vis.titulo]]</h1>
+    <p class="lead">[[vis.lead]]</p>
+  </div>
+</section>
+<section class="seccion" style="padding-top:1.5rem">
+  <div class="wrap">
+    <div class="vis" id="vis">
+      <div class="vis-escena">
+        <canvas id="vis-canvas" tabindex="0" aria-label="{{t:vis.titulo}}"></canvas>
+        <div class="vis-portada" id="vis-portada">
+          <button type="button" class="btn btn--solido" id="vis-entrar" data-t="vis.entrar">{{t:vis.entrar}}</button>
+          <p data-t="vis.peso">{{t:vis.peso}}</p>
+        </div>
+        <div class="vis-estado" id="vis-estado" hidden role="status"></div>
+        <div class="vis-pad" id="vis-pad" hidden aria-hidden="true">
+          <button type="button" data-m="1,0">▲</button><button type="button" data-m="0,-1">◀</button><button type="button" data-m="0,1">▶</button><button type="button" data-m="-1,0">▼</button>
+        </div>
+      </div>
+      <div class="vis-ficha" id="vis-ficha" aria-live="polite"></div>
+      <div class="vis-nav">
+        <button type="button" class="btn" id="vis-ant">← <span data-t="vis.ant">{{t:vis.ant}}</span></button>
+        <span class="vis-cuenta" id="vis-cuenta"></span>
+        <button type="button" class="btn btn--solido" id="vis-sig"><span data-t="vis.sig">{{t:vis.sig}}</span> →</button>
+        <button type="button" class="btn" id="vis-auto" aria-pressed="false"><span data-t="vis.auto">{{t:vis.auto}}</span></button>
+      </div>
+      <ol class="vis-pasos" id="vis-pasos" aria-label="{{t:vis.titulo}}"></ol>
+      <p class="vis-ayuda" data-t="vis.ayuda">{{t:vis.ayuda}}</p>
+      <p class="vis-ayuda" data-t="vis.nota">{{t:vis.nota}}</p>
+    </div>
+  </div>
+</section>
+<script type="module" src="assets/js/visita.js"></script>

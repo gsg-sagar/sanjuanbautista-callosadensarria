@@ -9,3 +9,4 @@ node_modules/
 # libros de origen de las lecturas (con derechos de terceros): no se publican
 Leccionario*.pdf
 *.epub
+documentos-historicos-*.pdf

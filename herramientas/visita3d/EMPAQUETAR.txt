@@ -1,0 +1,11 @@
+Visor 3D de la visita virtual (assets/js/visita3d.js)
+=====================================================
+El modelo (assets/modelos/iglesia.glb) se exportó de la iglesia del juego «GTA Callosa» (src/iglesia.js)
+y se comprimió con:  npx @gltf-transform/cli optimize iglesia_raw.glb iglesia.glb --compress meshopt --texture-compress webp --simplify false
+
+Para empaquetar el visor hace falta Node con three instalado (por ejemplo la carpeta node_modules del juego):
+  npx esbuild herramientas/visita3d/visita3d.src.js --bundle --minify --format=esm --outfile=assets/js/visita3d.js ^
+     --alias:three=RUTA/node_modules/three/build/three.module.js --alias:three/addons=RUTA/node_modules/three/examples/jsm
+
+exportar_iglesia.html: página de apoyo para volver a exportar el modelo. Cópiala a la raíz de GTA Callosa, ejecuta `npx vite --port 5199`,
+ábrela en http://localhost:5199/exportar_iglesia.html y recibe el POST (http://127.0.0.1:8766/iglesia.glb) con un servidor mínimo; luego comprime con gltf-transform.

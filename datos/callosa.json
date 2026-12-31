@@ -1,0 +1,248 @@
+{
+ "grupos": [
+  {
+   "id": "villancicos",
+   "titulo": {
+    "es": "Villancicos",
+    "va": "Nadales",
+    "en": "Christmas carols"
+   },
+   "intro": {
+    "es": "Cada 24 de diciembre, a las dos de la tarde, tres toques de campana anunciaban la salida del Jesuset. Lo llevaban en andas por todas las calles, con el alcalde y los concejales delante y la música detrás, pidiendo el aguinaldo para los pobres del Hospital. Salió por última vez en 1930, y aquella imagen fue quemada en agosto de 1936. La costumbre se recuperó, y hoy son los niños quienes acompañan al Niño Jesús por el pueblo.",
+    "va": "Cada 24 de desembre, a les dos de la vesprada, tres tocs de campana anunciaven l’eixida del Jesuset. El portaven en andes per tots els carrers, amb l’alcalde i els regidors davant i la música darrere, captant el guilando per als pobres de l’Hospital. Va eixir per última vegada l’any 1930, i aquella imatge va ser cremada l’agost de 1936. El costum es va recuperar, i hui són els xiquets els qui acompanyen el Jesuset pel poble.",
+    "en": "Every 24 December, at two in the afternoon, three strokes of the bell announced that the Jesuset was setting out. The image was carried through every street, with the mayor and councillors in front and a band behind, collecting for the poor of the Hospital. It last went out in 1930, and that image was burned in August 1936. The custom was revived, and today it is the children who accompany the Child Jesus through the town."
+   },
+   "piezas": [
+    {
+     "id": "jesuset",
+     "titulo": "Jesuset de les monges",
+     "texto": "Jesuset de les monges,\ncalla i no plores:\nquan vindrà la fira\net comprarem coses.\n\nEl Jesuset de les monges\nporta carota,\nde les randes fines\nque hi ha a Mallorca.",
+     "nota": {
+      "es": "Lo cantaban las mujeres detrás de la imagen, la tarde del 24 de diciembre. La segunda estrofa es una variante.",
+      "va": "La cantaven les dones darrere de la imatge, la vesprada del 24 de desembre. La segona estrofa és una variant.",
+      "en": "Sung by the women walking behind the image on the afternoon of 24 December. The second verse is a variant."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 264",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=265"
+    },
+    {
+     "id": "naixement",
+     "titulo": "El Naixement",
+     "texto": "Els xics i les xiques\nanaven cantant\nunes cobles noves\nque eren un encant.\nUna donzelleta,\ncom un diamant,\nhavia nascut\ngloriosa i triumfant. (bis)\n\nEn l’oració estava:\nabaixat del cel,\ntingué l’ambaixada\nde l’àngel Gabriel.\nL’àngel Gabriel,\nperquè va venir\njunt amb sant Miquel,\nel vaen rebir. (bis)\n\nEl Jesús en braços\nvaen abrigar,\ni sa pròpia Mare\naixí s’explicà:\n«Amb tant de poder\ni amb tanta bondat,\nem trobe a mon fill\ndel tot despullat. (bis)\n\nPer dar-vos a entendre\nque s’ha de patir,\ntan sols no tinc roba\nque el puga vestir.»\nTota la del món\npodia tenir\ni amb unes palletes\nel vaen cobrir. (bis)\n\nSense draps ni tela\nva esser abrigat;\nla mula, rebella,\nse li ho va menjar.\nEl bou i el bouet\nanant alenant\ndamunt la palla,\nque no està tapat. (bis)\n\nQuan tenia fred\nplorava l’Infant;\nJosep lo prengué\ni anava cantant:\n«Que, si amb mi no calles,\nta mare et prendrà\ni amb bones paraules\nt’aconhortarà.» (bis)\n\nLo prengué Maria\ni anava cantant:\n«Espill dels meus ulls,\nfill meu celestial,\nla llet que jo et done\nés un bon cordial\nper a què servixca\nde major govern, (bis)\ni és purificada\nde ton Pare etern.»\n\nD’ací a tretze dies\nels reis de l’Orient,\nque l’or li portaven\ni mirra i incens,\nguiats d’una estrela\nvénen a Betlem. (bis)\n\nI als quaranta dies\nlo va presentar\na son fill al Temple\nper a no faltar:\nés un gran precepte.\nLi diu Simeó:\n«¡Quina hora tan mala,\nMaria i Senyor! (bis)\n\nHerodes maleit,\ncom està envejat\nque, com ton fill mana,\nté un bando tirat.\nHerodes maleit,\nno el vol a ton fill:\ntu bé pots lliurar-lo\nfugint del perill. (bis)\n\nTu bé pots lliurar-lo,\nque bon poder tens,\nque vol degollar\ntots els innocents.»\n\nAnant-se’n a Egipte\nsense fer repòs,\nperquè no es cansara\nla Mare de Déu, (bis)\nuna somereta\nJosep busca breu.\n\nL’infant i la Verge\npugen a cavall,\nseguint-les pujades\nper un camí mal,\nencontren un home\nqui sembrava blat. (bis)\n\nLa Verge Maria\ndeixa’l consolat:\n«Vaja, home, i segue,\nque el té repassat.»\nI, al girar la cara,\nes queda espasmat\nde vore el miracle\ntan ben declarat. (bis)\n\nLa Verge Maria\naixí li digué:\n«¿Em farà una cosa\ni jo li ho pagaré?\nSi ve el Rei Herodes\npreguntant per mi...»\n«Quan sembrant estava\npassà per ací.» (bis)\n\nJa és vengut Herodes\namb tota la gent\ni a fer la pregunta\nés molt diligent:\n\n«Escolte, bon home\ni bon segador,\n¿ha vist una dona\namb el Redemptor?» (bis)\n\n«Com sembrant estava\neste polit blat,\nper ací passava\ni duia l’Infant.\nPer a més guardada\nportava el marit.»\n\n¡Herodes rabiava\nde tan enfurit! (bis)\n\n«Tornem-mo’n a casa\nque res hem guanyat;\nel camí que hem fet\npoc ha aprofitat.»\n\nDarrere les garbes\nestan assentats\nl’Infant i la Verge,\nJosep al costat. (bis)\n\nEste naixement\ntots han escoltat;\ndoneu-me la paga\nque ja s’ha acabat. (bis)",
+     "nota": {
+      "es": "El Evangelio de la infancia cantado, desde el anuncio del ángel hasta la huida a Egipto. Se cantaba a finales del siglo XIX con la tonada del aguinaldo.",
+      "va": "L’Evangeli de la infància cantat, des de l’anunci de l’àngel fins a la fugida a Egipte. Es cantava a finals del segle XIX amb la tonada del guilando.",
+      "en": "The infancy Gospel in song, from the angel’s message to the flight into Egypt. Sung in the late 19th century to the tune of the Christmas-box song."
+     },
+     "origen": {
+      "es": "Lo recitó Assumpció Santamaria, que lo aprendió de una tía suya en 1890. Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "El va recitar Assumpció Santamaria, que el va aprendre d’una tia seua l’any 1890. Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Recited by Assumpció Santamaria, who learned it from an aunt in 1890. Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 266-269",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=267"
+    },
+    {
+     "id": "ja-ve-nadal",
+     "titulo": "Ja ve Nadal (el guilando)",
+     "texto": "Ja ve Nadal,\nfa el dia curtet,\nles dones s’enfuden\njugant al burret.\n\nMig endormiscades\na la plaça van:\nlo primer que compren\n¡el tros de carn! (bis)\n\nNap i xirivia,\ntronxo i cigró:\n¡és lo principal\nper a la funció!\n\nCom lo dia és curt\ni peguen revoltes,\nse’ls acosta l’hora\nde fer les pilotes. (bis)\n\nFarem pilotetes,\ndemà si Déu vol,\ni les rotllarem\namb fulles de col;\ncomprarem un ou\no mo’l donaran,\nposarem sangueta\n¡i no es desfaran! (bis)\n\nDoneu-me guilandos\nsi l’heu de donar,\nque la nit és curta\ni mos n’hem d’anar\nal peu de la serra\na fer el sopar:\n¡pebreretes coentes,\ntros de bacallar! (bis)",
+     "nota": {
+      "es": "Se cantaba en las casas la Nochebuena, antes de ir a la misa del gallo, con zambombas y panderetas.",
+      "va": "Es cantava a les cases la nit de Nadal, abans d’anar a la missa del gall, amb pandorgues i panderetes.",
+      "en": "Sung at home on Christmas Eve, before Midnight Mass, with friction drums and tambourines."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 264-265",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=265"
+    },
+    {
+     "id": "aguilandet",
+     "titulo": "Un aguilandet, senyora Maria",
+     "texto": "Un aguilandet, senyora Maria:\nunes poques panses i una llonganissa,\nun moniatet rostidet al forn\ni un grapat de figues: ¡que bones que són!",
+     "nota": {
+      "es": "Con esta copla se pedía el aguinaldo de casa en casa, desde la mañana del 24 de diciembre.",
+      "va": "Amb esta cobla es captava el guilando de casa en casa, des del matí del 24 de desembre.",
+      "en": "The verse used to ask for Christmas treats from house to house, from the morning of 24 December."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 263",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=264"
+    },
+    {
+     "id": "ja-pugen",
+     "titulo": "Ja pugen, ja pugen",
+     "texto": "Ja pugen, ja pugen\namb lo cabàs amunt:\ndigueu-li al Jesús\nque no el traga buit;\na la senyora ama\nque aprete la mà,\nper a què tinguem\nper a hui i demà: (bis)\n\nCongro blanet,\nla bóta plena\ni el got raset.",
+     "nota": {
+      "es": "Otra copla de aguinaldo. Salvà ya la daba por muy antigua.",
+      "va": "Una altra cobla de guilando. Salvà ja la donava per molt antiga.",
+      "en": "Another Christmas-box verse, which Salvà already considered very old."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 265",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=266"
+    }
+   ]
+  },
+  {
+   "id": "pascua",
+   "titulo": {
+    "es": "Semana Santa y Pascua",
+    "va": "Setmana Santa i Pasqua",
+    "en": "Holy Week and Easter"
+   },
+   "intro": {
+    "es": "El Miércoles Santo se hacía la salpassa: un vicario iba de casa en casa bendiciendo el hogar, la sal y el agua, y recogía los huevos que daban las familias. Delante de la cruz iban los niños con mazos de madera, golpeando las puertas y cantando. Dejó de salir en 1911.",
+    "va": "El Dimecres Sant es feia la salpassa: un vicari anava de casa en casa beneint la llar, la sal i l’aigua, i arreplegava els ous que donaven les famílies. Davant de la creu anaven els xiquets amb macetes de fusta, colpejant les portes i cantant. Va deixar d’eixir l’any 1911.",
+    "en": "On Holy Wednesday came the salpassa: a curate went from house to house blessing the home, the salt and the water, and collected the eggs that families gave. Children walked ahead of the cross with wooden mallets, knocking on doors and singing. It stopped in 1911."
+   },
+   "piezas": [
+    {
+     "id": "tres-palometes",
+     "titulo": "Tres palometes",
+     "texto": "Tres palometes\nen un palomar\nsalten i ballen\nal peu de l’altar.\n\nToquen a missa,\nalcen a Déu,\nli besen els peus\na la Mare de Déu.\n\nToquen a missa,\ntoquen el sermó,\nli besen els peus\nal Nostre Senyor.\n\nUna a la Marina,\ndos al ponedor.\n¿Què és això que passa?\nEl Nostre Senyor.",
+     "nota": {
+      "es": "La cantaban los niños que acompañaban la salpassa.",
+      "va": "La cantaven els xiquets que acompanyaven la salpassa.",
+      "en": "Sung by the children who accompanied the salpassa."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 247",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=248"
+    },
+    {
+     "id": "ous",
+     "titulo": "Ous, ous, bones festes",
+     "texto": "¡Ous, ous,\nbones festes i bon dijous!\n¡La gallina al ponedor,\nels ous al senyor rector!\n\n¿Les dones per a què són bones?\n¡Per a trencar cassoles noves!\n¿Els hòmens per a què són bons?\n¡Per a trencar perols nous!\n\n¡Bones festes i bon dijous,\nous, ous, ous!",
+     "nota": {
+      "es": "Copla festiva de los niños durante la salpassa, en la que se recogían huevos.",
+      "va": "Cobla festiva dels xiquets durant la salpassa, en què s’arreplegaven ous.",
+      "en": "A playful children’s verse for the salpassa, when eggs were collected."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 247",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=248"
+    },
+    {
+     "id": "cucaratxeta",
+     "titulo": "Cucaratxeta, dins del forat",
+     "texto": "Cucaratxeta,\ndins del forat:\nel Nostre Senyor\nja ha resuscitat.",
+     "nota": {
+      "es": "La cantaban los niños el Sábado de Gloria, al anunciarse la Resurrección, con la misma tonada que La lluneta.",
+      "va": "La cantaven els xiquets el Dissabte de Glòria, en anunciar-se la Resurrecció, amb la mateixa tonada que La lluneta.",
+      "en": "Sung by children on Holy Saturday, when the Resurrection was announced, to the same tune as La lluneta."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 249",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=250"
+    }
+   ]
+  },
+  {
+   "id": "oraciones-callosa",
+   "titulo": {
+    "es": "Oraciones y santos",
+    "va": "Oracions i sants",
+    "en": "Prayers and saints"
+   },
+   "piezas": [
+    {
+     "id": "pa-blanc",
+     "titulo": "Pa blanc, abaixat del cel",
+     "texto": "Pa blanc, abaixat del cel,\nbeneït del Pare Etern,\ncuit en un foc d’amor,\nrepartit entre els cristians.\n\nSenyor, jo m’he confessat.\nSi algun pecat m’he deixat,\nconfesseu-lo Vós per mi,\nque sou Rei de veritat.",
+     "nota": {
+      "es": "Se decía al ir a confesarse.",
+      "va": "Es deia en anar a confessar-se.",
+      "en": "Said when going to confession."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 109",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=110"
+    },
+    {
+     "id": "lluneta",
+     "titulo": "La lluneta és ma padrina",
+     "texto": "La lluneta és ma padrina,\nem fa un cos i una camisa,\nme la talla i me la cus\nper al dia el bon Jesús.\n\nEl Jesús diu que no vol,\nperqué té corona d’or\nenramada de perletes.\nSant Joan collint floretes.\n\nAbaixen les tres Maries\ncarregades d’or i argent\na fer-li la capelleta\nal Santíssim Sagrament.\n\nDins d’eixa capelleta\nhi havia un borreguet,\namb les cametes tortetes\ni en la boca un clavellet.\n\n—¿On està eixe borreguet?\n—A llaurar se n’haurà anat.\n—¿On està lo que ha llaurat?\n—La gallina ho ha escampat.\n\n—¿On està eixa gallina?\n—A pondre se n’haurà anat.\n—¿On està el que ha pongut?\n—L’aueleta s’ho ha begut.\n\n—¿On està eixa aueleta?\n—A filar se n’haurà anat.\n—¿On està lo que ha filat?\n—Dins la caixa ho ha tancat.\n\n—¿On està eixa caixeta?\n—Riu avall se n’haurà anat.\n—¿On està eixe riu avall?\n—A la mar haurà parat.\n\n—Allí baix hi han bous i vaques\ni gallines amb sabates\ni bous amb caperutxets.\n\n—En la terra del Jesuset\nni fa aire ni fa fred.",
+     "nota": {
+      "es": "La cantaban niños y niñas en la Llotja y en los bancos de la iglesia, hasta 1900, con la tonada de los gozos de la Virgen del Rosario.",
+      "va": "La cantaven xiquets i xiquetes per la Llotja i els banquets de l’església, fins a l’any 1900, amb la tonada dels gojos de la Verge del Roser.",
+      "en": "Sung by children in the Llotja and on the church benches until 1900, to the tune of the hymns to Our Lady of the Rosary."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 108-109",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=109"
+    },
+    {
+     "id": "sant-vicent",
+     "titulo": "Oració a sant Vicent",
+     "texto": "A la Verge del Roser\ndemaneu favor i ajuda,\nque coses heu de saber\nd’un àngel per criatura\nque era sant Vicent Ferrer.\n\nLa seua vida pasmosa,\naixò no es pot explicar,\nperquè és molt dificultosa\ni no es pot aponderar:\nsols se diu alguna cosa.\n\nEstant Constança prenyada\n(això si que és pasmós),\nla senyora, una vesprada,\nsentí com lladrava un gos\ni es quedà molt assustada.\n\nA l’instant fon sabedor\nlo bisbe, qui respongué:\n«No hi ha que tindre temor:\nlo que parirà vosté\nserà un gran predicador.»\n\nNaixqué Vicent i es crià\nsempre en lo temor de Déu.\nFonc tot lo que predicà:\n«Fills meus, al juí timeu,\nque, quan menys penseu, vindrà.»\n\nSe’n va el sant a predicar\nun dia a la població\ni el burret es va deixar,\nmentres va dir el sermó,\ncasa d’un particular.\n\nDos escolans que allí havia\nvulgueren que, per jugar,\namb gran riure i alegria\npoder experimentar\nla virtut que el sant tenia.\n\nDiu lo u: «Jo pujaré\nen el burret a cavall;\nel manteu em posaré\ni, corrent amunt i avall,\ndos mil miracles faré.»\n\nMolt content i molt triumfant\npujà en lo burro a cavall,\ni el burret, com qui no ho fa,\nel tirà un bac i el deixà\nsense dir ací em fa mal.\n\nTots confusos es quedaren\nal vore tan gran desgràcia,\ni a sant Vicent se n’anaren;\naixí, amb molta explicància,\nd’esta manera parlaren:\n\n«Pare Vicent, un pobret\nestà gelat com la neu\ndel bac del vostre burret.\n¡Aneu per l’amor de Déu,\ni arremedieu este fet!»\n\nEl sant al punt se girà,\nal vore-los tan confusos;\nd’esta manera els parlà:\n«¿Qui vos fa tractar amb burros?\nJo no puc anar allà.\n\nAneu, porteu el burret\non està el pobre difunt,\nque, supost que ell ho ha fet,\nli darà la vida al punt,\ni altra volta estarà quet.»\n\nA tots causà admiració\nvore un burro fer miracles:\n¡Què més gràcia i què més do!\n¿Quants n’haurà que no se n’ànsien\nd’este pobre sant varó?\n\n¡Dona als escolans memòria,\ndóna cames als tullits,\na les justícies concòrdia,\naconhorta als afligits,\ni a tots els devots la Glòria!\n\nAmén.",
+     "nota": {
+      "es": "La cantaban las mujeres, sin música, en la novena de san Vicente Ferrer, que se hacía en una casa de la calle de San Vicente.",
+      "va": "La cantaven les dones, sense música, en la novena de sant Vicent Ferrer, que es feia en una casa del carrer de Sant Vicent.",
+      "en": "Sung unaccompanied by the women at the novena of Saint Vincent Ferrer, held in a house on Carrer de Sant Vicent."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 250-252",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=251"
+    },
+    {
+     "id": "sant-vicent-2",
+     "titulo": "Altra oració a sant Vicent",
+     "texto": "Gràcia, piadosa Maria,\nMare dels Desemparats;\nen dia del pare nostre,\npatrona dels valencians,\ndau-me gràcia, mare meua,\nper a què puga contar\ndel nostre pare Vicent\nla vida i milacres grans.\n\nEn la ciutat de València\nnaixcut fon el gloriós sant,\nde la casa d’un Ferrer\nde la pròxima heretat.\n\nGuillem es dia son pare,\nescrivà de la ciutat,\ni sa mare una senyora\nde prendes molt elevâ.\n\nEstant Constança prenyada\nde set mesos no acabats,\nsentí que dins lo seu ventre,\nun gos estava lladrant.\nÉs comunicada al Bisbe\naquesta gran novetat\ni digué que pariria\nun predicador molt gran.\n\nNaixqué sant Vicent al món;\nde la edat de quatre anys\nja començà a fer miracles,\nno parant de fer-ne mai.\n\nUn xiquet que anava a escola\nmorí i el vaen cridar;\nsa mare, plorant li dia:\n«¡Vicent, mon fill és mort ja!»\n«No és mort, senyora, que dorm.»\n\nI, al mateix temps, el cridà:\n«¡Alça’t, home, anem a escola!»\nI el xiquet ressuscità.\n\nEs publicà eixe miracle\npuix, per tota la ciutat;\nhòmens, dones, xics i xiques\ntots li dien el xic sant.\n\nSent de set anys, s’ajuntava\namb xics de la seua edat,\ni dalt d’una pedra els dia:\n«Vegeu si sé predicar!»\n\nCom vea que s’alegraven,\nels dia amb graciositat:\n«Si ara xic predique bé,\n¿què faré quan seré gran?»\n\nA les lletres el posaren\ni fonc tan bon estudiant,\nrestant València admirada\nde tanta capacitat.\n\nEl hàbit de sant Domingo\na Vicent li varen dar,\nportent de la religió,\npasme de la humanitat.\n\nCoixos, mancos i leprosos,\ntots l’anaven a buscar,\ni a tots donava salut\nde totes enfermetats.\n\nI per ser tants els miracles\nque feia este gloriós sant,\nque, baix pena d’obediència,\nmanà el Prior no en fes cap.\n\nUn dia, per un carrer,\nun obrer que estava obrant\ncaigué d’una part molt alta\ni tots anaven cridant:\n«¡Pare Vicent, arremèdie!»\n\nPuix el sant alçà lo cap:\n«¡Home, tin-te damunt l’aire,\nque jo no et puc remediar!»\n\nSe’n va on està lo Prior,\nli conta lo que és passat:\n«¡Home, faça lo que vulga,\ncom Déu tant poder li ha dat!»\n\nSe’n va on estava l’obrer\ni, molt content, li parlà:\n«¡Home, puge o adavalle\npoc a poc, mal no es farà!»\n\nUn dia a casa el ferrer,\nportà el burret a ferrar\ndient-li que li’l ferrara,\ni el ferrer li’l va ferrar.\n\nEl ferrer a sant Vicent,\nla paga li demanà,\ni el burret, a patadetes,\nles ferradures deixà.\n\nEl bon ferrer que vegé\nel miracle que passà,\ntornà a ferrar lo burret\ni perdó li demanà.\n\nEn terres de Barcelona\npatiren una gran fam,\ni sant Vicent els dugué\nnou embarcacions de blat.\n\nEn les terres de Bretanya\nel Senyor el va cridar,\nper cobrar en el seu Regne\nels premis de tants treballs.\n\n¡Pare sant Vicent Ferrer,\na tots que et vagen cridant,\ndau-los salut, pau i glòria\nper tota l’eternitat!\n\nAmén.",
+     "nota": {
+      "es": "Otra oración al santo, que cuenta su vida y sus milagros.",
+      "va": "Una altra oració al sant, que conta la seua vida i els seus miracles.",
+      "en": "Another prayer to the saint, telling of his life and miracles."
+     },
+     "origen": {
+      "es": "Recogido por Adolf Salvà i Ballester entre 1932 y 1939.",
+      "va": "Recollit per Adolf Salvà i Ballester entre 1932 i 1939.",
+      "en": "Collected by Adolf Salvà i Ballester between 1932 and 1939."
+     },
+     "fuente": "De la marina i muntanya (Folklore), ed. Rafael Alemany, 1988, p. 252-254",
+     "enlace": "https://rafaelalemanyferrer.es/wp-content/uploads/2023/01/19.pdf#page=253"
+    }
+   ]
+  }
+ ]
+}

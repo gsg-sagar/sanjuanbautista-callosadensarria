@@ -34,7 +34,8 @@
     "es": "",
     "va": "",
     "en": ""
-   }
+   },
+   "pausa": true
   },
   {
    "id": "com23",
@@ -70,7 +71,8 @@
     "es": "",
     "va": "",
     "en": ""
-   }
+   },
+   "pausa": true
   },
   {
    "id": "itio",
@@ -106,7 +108,8 @@
     "es": "",
     "va": "",
     "en": ""
-   }
+   },
+   "pausa": true
   },
   {
    "id": "conf",
@@ -142,7 +145,8 @@
     "es": "",
     "va": "",
     "en": ""
-   }
+   },
+   "pausa": true
   },
   {
    "id": "alpha",
@@ -312,6 +316,26 @@
     "es": "",
     "va": "",
     "en": ""
+   }
+  }
+ ],
+ "pausas": [
+  {
+   "desde": "12-22",
+   "hasta": "01-07",
+   "nombre": {
+    "es": "vacaciones de Navidad",
+    "va": "vacances de Nadal",
+    "en": "Christmas break"
+   }
+  },
+  {
+   "desde": "07-01",
+   "hasta": "09-14",
+   "nombre": {
+    "es": "vacaciones de verano",
+    "va": "vacances d'estiu",
+    "en": "summer break"
    }
   }
  ]

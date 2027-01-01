@@ -1,0 +1,623 @@
+{
+ "grupos": [
+  {
+   "id": "dif-responsos",
+   "titulo": {
+    "es": "Responsos",
+    "va": "Responsos",
+    "en": "Responsories"
+   },
+   "piezas": [
+    {
+     "id": "breve",
+     "titulo": {
+      "es": "Responso breve",
+      "va": "Respons breu",
+      "en": "Short responsory"
+     },
+     "titulo_la": "Requiem aeternam",
+     "nota": {
+      "es": "El que se reza siempre: ante el difunto, al pasar por el cementerio o al terminar cualquier oración.",
+      "va": "El que es resa sempre: davant del difunt, en passar pel cementeri o en acabar qualsevol oració.",
+      "en": "The one always prayed: before the deceased, when passing a cemetery or to close any prayer."
+     },
+     "texto": "℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "latin": "℣. Requiem aeternam dona ei, Domine.\n℟. Et lux perpetua luceat ei.\n℣. Requiescat in pace.\n℟. Amen.\n℣. Anima eius et animae omnium fidelium defunctorum per misericordiam Dei requiescant in pace.\n℟. Amen.",
+     "origen": {
+      "es": "Del antiguo Ritual Romano.",
+      "va": "De l'antic Ritual Romà.",
+      "en": "From the old Roman Ritual."
+     }
+    },
+    {
+     "id": "completo",
+     "titulo": {
+      "es": "Responso completo",
+      "va": "Respons complet",
+      "en": "Full responsory"
+     },
+     "titulo_la": "Ne recorderis",
+     "nota": {
+      "es": "Dirige uno (℣.) y contestan todos (℟.). Lo puede rezar cualquier fiel.",
+      "va": "Dirigix un (℣.) i contesten tots (℟.). El pot resar qualsevol fidel.",
+      "en": "One person leads (℣.) and all answer (℟.). Any of the faithful may pray it."
+     },
+     "texto": "℟. No te acuerdes, Señor, de mis pecados,\n* Cuando vengas a juzgar al mundo por el fuego.\n℣. Dirige, Señor, Dios mío, mi camino ante tus ojos.\n℟. Cuando vengas a juzgar al mundo por el fuego.\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℟. Cuando vengas a juzgar al mundo por el fuego.\n\nSeñor, ten piedad.\n℟. Cristo, ten piedad.\nSeñor, ten piedad.\n\n[Padre nuestro, en silencio.]\n℣. Y no nos dejes caer en la tentación.\n℟. Y líbranos del mal.\n℣. De las puertas del infierno\n℟. libra, Señor, su alma.\n℣. Descanse en paz.\n℟. Amén.\n℣. Señor, escucha mi oración.\n℟. Y llegue a ti mi clamor.\n\nOremos. Te rogamos, Señor, que perdones el alma de tu siervo, para que, muerto para el mundo, viva para ti; y borra con tu inmensa misericordia los pecados que por fragilidad humana cometió en esta vida. Por Jesucristo, nuestro Señor.\n℟. Amén.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "latin": "℟. Ne recorderis peccata mea, Domine,\n* Dum veneris iudicare saeculum per ignem.\n℣. Dirige, Domine, Deus meus, in conspectu tuo viam meam.\n℟. Dum veneris iudicare saeculum per ignem.\n℣. Requiem aeternam dona ei, Domine.\n℟. Et lux perpetua luceat ei.\n℟. Dum veneris iudicare saeculum per ignem.\n\nKyrie, eleison.\n℟. Christe, eleison.\nKyrie, eleison.\n\n[Pater noster, en silencio.]\n℣. Et ne nos inducas in tentationem.\n℟. Sed libera nos a malo.\n℣. A porta inferi\n℟. erue, Domine, animam eius.\n℣. Requiescat in pace.\n℟. Amen.\n℣. Domine, exaudi orationem meam.\n℟. Et clamor meus ad te veniat.\n\nOremus. Absolve, quaesumus, Domine, animam famuli tui, ut defunctus saeculo tibi vivat: et quae per fragilitatem carnis humana conversatione commisit, tu venia misericordissimae pietatis absterge. Per Christum Dominum nostrum.\n℟. Amen.\n\n℣. Requiem aeternam dona ei, Domine.\n℟. Et lux perpetua luceat ei.\n℣. Requiescat in pace.\n℟. Amen.\n℣. Anima eius et animae omnium fidelium defunctorum per misericordiam Dei requiescant in pace.\n℟. Amen.",
+     "origen": {
+      "es": "Del Oficio de Difuntos.",
+      "va": "De l'Ofici de Difunts.",
+      "en": "From the Office of the Dead."
+     }
+    },
+    {
+     "id": "liberame",
+     "titulo": {
+      "es": "Líbrame, Señor, de la muerte eterna",
+      "va": "Allibera’m, Senyor, de la mort eterna",
+      "en": "Deliver me, O Lord, from eternal death"
+     },
+     "titulo_la": "Libera me",
+     "nota": {
+      "es": "El responso solemne que se cantaba ante el féretro al acabar la misa de difuntos.",
+      "va": "El respons solemne que es cantava davant del fèretre en acabar la missa de difunts.",
+      "en": "The solemn responsory once sung beside the coffin after the Requiem Mass."
+     },
+     "texto": "℟. Líbrame, Señor, de la muerte eterna en aquel día tremendo,\n* Cuando se estremecerán los cielos y la tierra,\n* Cuando vengas a juzgar al mundo por el fuego.\n℣. Temblando estoy y temo, mientras llega el juicio y la ira venidera.\n℟. Cuando se estremecerán los cielos y la tierra.\n℣. Aquel día, día de ira, de calamidad y de miseria, día grande y muy amargo.\n℟. Cuando vengas a juzgar al mundo por el fuego.\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℟. Líbrame, Señor, de la muerte eterna en aquel día tremendo, cuando se estremecerán los cielos y la tierra, cuando vengas a juzgar al mundo por el fuego.",
+     "latin": "℟. Libera me, Domine, de morte aeterna, in die illa tremenda,\n* Quando caeli movendi sunt et terra,\n* Dum veneris iudicare saeculum per ignem.\n℣. Tremens factus sum ego et timeo, dum discussio venerit atque ventura ira.\n℟. Quando caeli movendi sunt et terra.\n℣. Dies illa, dies irae, calamitatis et miseriae, dies magna et amara valde.\n℟. Dum veneris iudicare saeculum per ignem.\n℣. Requiem aeternam dona ei, Domine.\n℟. Et lux perpetua luceat ei.\n℟. Libera me, Domine, de morte aeterna, in die illa tremenda, quando caeli movendi sunt et terra, dum veneris iudicare saeculum per ignem.",
+     "origen": {
+      "es": "Del Oficio de Difuntos.",
+      "va": "De l'Ofici de Difunts.",
+      "en": "From the Office of the Dead."
+     }
+    },
+    {
+     "id": "subvenite",
+     "titulo": {
+      "es": "Venid en su ayuda, santos de Dios",
+      "va": "Vingueu en la seua ajuda, sants de Déu",
+      "en": "Come to his aid, saints of God"
+     },
+     "titulo_la": "Subvenite",
+     "nota": {
+      "es": "Se reza en el momento de la muerte y al recibir el cuerpo en la iglesia.",
+      "va": "Es resa en el moment de la mort i en rebre el cos a l'església.",
+      "en": "Prayed at the moment of death and when the body is received in church."
+     },
+     "texto": "℟. Venid en su ayuda, santos de Dios; salid a su encuentro, ángeles del Señor.\n* Recibid su alma y presentadla ante el Altísimo.\n℣. Cristo, que te llamó, te reciba, y los ángeles te conduzcan al regazo de Abrahán.\n℟. Recibid su alma y presentadla ante el Altísimo.\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℟. Recibid su alma y presentadla ante el Altísimo.",
+     "latin": "℟. Subvenite, Sancti Dei; occurrite, Angeli Domini,\n* Suscipientes animam eius, offerentes eam in conspectu Altissimi.\n℣. Suscipiat te Christus, qui vocavit te, et in sinum Abrahae Angeli deducant te.\n℟. Suscipientes animam eius, offerentes eam in conspectu Altissimi.\n℣. Requiem aeternam dona ei, Domine.\n℟. Et lux perpetua luceat ei.\n℟. Offerentes eam in conspectu Altissimi.",
+     "origen": {
+      "es": "Del antiguo Ritual Romano.",
+      "va": "De l'antic Ritual Romà.",
+      "en": "From the old Roman Ritual."
+     }
+    },
+    {
+     "id": "paraiso",
+     "titulo": {
+      "es": "Al paraíso te lleven los ángeles",
+      "va": "Al paradís et porten els àngels",
+      "en": "May the angels lead you into paradise"
+     },
+     "titulo_la": "In paradisum",
+     "nota": {
+      "es": "La despedida de la Iglesia, mientras se lleva el cuerpo al cementerio.",
+      "va": "El comiat de l'Església, mentres es porta el cos al cementeri.",
+      "en": "The Church’s farewell, as the body is carried to the cemetery."
+     },
+     "texto": "Al paraíso te lleven los ángeles; a tu llegada te reciban los mártires y te introduzcan en la ciudad santa de Jerusalén.\nEl coro de los ángeles te reciba, y junto con Lázaro, pobre en esta vida, tengas el descanso eterno.\n\nYo soy la resurrección y la vida, dice el Señor; el que cree en mí, aunque haya muerto, vivirá; y todo el que vive y cree en mí, no morirá para siempre.",
+     "latin": "In paradisum deducant te Angeli; in tuo adventu suscipiant te Martyres, et perducant te in civitatem sanctam Ierusalem.\nChorus Angelorum te suscipiat, et cum Lazaro quondam paupere aeternam habeas requiem.\n\nEgo sum resurrectio et vita: qui credit in me, etiam si mortuus fuerit, vivet; et omnis qui vivit et credit in me, non morietur in aeternum.",
+     "origen": {
+      "es": "Del antiguo Ritual Romano.",
+      "va": "De l'antic Ritual Romà.",
+      "en": "From the old Roman Ritual."
+     }
+    },
+    {
+     "id": "redentor",
+     "titulo": {
+      "es": "Creo que mi Redentor vive",
+      "va": "Crec que el meu Redemptor viu",
+      "en": "I believe that my Redeemer lives"
+     },
+     "titulo_la": "Credo quod Redemptor",
+     "texto": "℟. Creo que mi Redentor vive, y que en el último día resucitaré de la tierra,\n* Y en esta carne mía veré a Dios, mi Salvador.\n℣. Yo mismo lo veré, y no otro; mis propios ojos lo contemplarán.\n℟. Y en esta carne mía veré a Dios, mi Salvador.",
+     "latin": "℟. Credo quod Redemptor meus vivit, et in novissimo die de terra surrecturus sum,\n* Et in carne mea videbo Deum, Salvatorem meum.\n℣. Quem visurus sum ego ipse, et non alius: et oculi mei conspecturi sunt.\n℟. Et in carne mea videbo Deum, Salvatorem meum.",
+     "origen": {
+      "es": "Del Oficio de Difuntos.",
+      "va": "De l'Ofici de Difunts.",
+      "en": "From the Office of the Dead."
+     }
+    },
+    {
+     "id": "lazaro",
+     "titulo": {
+      "es": "Tú que resucitaste a Lázaro",
+      "va": "Vós que ressuscitàreu Llàtzer",
+      "en": "You who raised Lazarus"
+     },
+     "titulo_la": "Qui Lazarum",
+     "texto": "℟. Tú que resucitaste a Lázaro del sepulcro,\n* Dales tú, Señor, el descanso y el lugar del perdón.\n℣. Tú que has de venir a juzgar a los vivos y a los muertos, y al mundo por el fuego.\n℟. Dales tú, Señor, el descanso y el lugar del perdón.",
+     "latin": "℟. Qui Lazarum resuscitasti a monumento foetidum,\n* Tu eis, Domine, dona requiem, et locum indulgentiae.\n℣. Qui venturus es iudicare vivos et mortuos, et saeculum per ignem.\n℟. Tu eis, Domine, dona requiem, et locum indulgentiae.",
+     "origen": {
+      "es": "Del Oficio de Difuntos.",
+      "va": "De l'Ofici de Difunts.",
+      "en": "From the Office of the Dead."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dif-rezos",
+   "titulo": {
+    "es": "Para rezar juntos",
+    "va": "Per a resar junts",
+    "en": "To pray together"
+   },
+   "piezas": [
+    {
+     "id": "expirar",
+     "titulo": {
+      "es": "Cuando acaba de morir",
+      "va": "Quan acaba de morir",
+      "en": "At the moment of death"
+     },
+     "texto": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.\n\n℟. Venid en su ayuda, santos de Dios; salid a su encuentro, ángeles del Señor.\n* Recibid su alma y presentadla ante el Altísimo.\n℣. Cristo, que te llamó, te reciba, y los ángeles te conduzcan al regazo de Abrahán.\n℟. Recibid su alma y presentadla ante el Altísimo.\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℟. Recibid su alma y presentadla ante el Altísimo.\n\nOremos. A ti, Señor, te encomendamos el alma de tu siervo, para que, muerto al mundo, viva para ti; y los pecados que por la fragilidad de la condición humana cometió, perdónalos tú con tu misericordiosa piedad. Por Jesucristo, nuestro Señor.\n℟. Amén.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "origen": {
+      "es": "Del antiguo Ritual Romano.",
+      "va": "De l'antic Ritual Romà.",
+      "en": "From the old Roman Ritual."
+     }
+    },
+    {
+     "id": "velatorio",
+     "titulo": {
+      "es": "En el velatorio",
+      "va": "En la vetla",
+      "en": "At the vigil"
+     },
+     "nota": {
+      "es": "Oración breve para rezar en familia, con salmo, evangelio y preces. El orden es orientativo.",
+      "va": "Oració breu per a resar en família, amb salm, evangeli i pregàries. L’orde és orientatiu.",
+      "en": "A short prayer for the family, with psalm, gospel and intercessions. The order is a suggestion."
+     },
+     "texto": "[Dirige uno de los presentes. Dura unos diez minutos.]\nEn el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.\n\nHermanos: nos hemos reunido para rezar por nuestro hermano y para acompañar a su familia. Pongamos en las manos de Dios su vida, con la esperanza de la resurrección.\n\n[Salmo 129]\nDesde lo hondo a ti grito, Señor;\nSeñor, escucha mi voz;\nestén tus oídos atentos\na la voz de mi súplica.\n\nSi llevas cuenta de los delitos, Señor,\n¿quién podrá resistir?\nPero de ti procede el perdón,\ny así infundes respeto.\n\nMi alma espera en el Señor,\nespera en su palabra;\nmi alma aguarda al Señor,\nmás que el centinela la aurora.\n\nAguarde Israel al Señor,\ncomo el centinela la aurora;\nporque del Señor viene la misericordia,\nla redención copiosa;\ny él redimirá a Israel\nde todos sus delitos.\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n\n[Del evangelio según san Juan 14, 1-6]\nNo perdáis la calma, creed en Dios y creed también en mí. En la casa de mi Padre hay muchas estancias; si no, os lo habría dicho, y me voy a prepararos sitio. Cuando vaya y os prepare sitio volveré y os llevaré conmigo, para que donde estoy yo estéis también vosotros. Y adonde yo voy, ya sabéis el camino.\nTomás le dice:\n—Señor, no sabemos adónde vas. ¿Cómo podemos saber el camino?\nJesús le responde:\n—Yo soy el camino y la verdad y la vida. Nadie va al Padre sino por mí.\n\n[Breve silencio. Después, las preces.]\n[A cada petición se responde: «Te rogamos, óyenos.»]\nPor nuestro hermano, que por el bautismo recibió la semilla de la vida eterna: para que Dios lo reciba en la compañía de los santos. Roguemos al Señor.\nPara que el Señor perdone sus pecados y premie todo el bien que hizo. Roguemos al Señor.\nPor su familia y sus amigos: para que encuentren consuelo en la fe y en el cariño de los suyos. Roguemos al Señor.\nPor todos nuestros difuntos, y por los que no tienen quien rece por ellos. Roguemos al Señor.\nPor los que estamos aquí: para que vivamos con la esperanza puesta en la resurrección. Roguemos al Señor.\n\nPadre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.\n\nOremos. Te rogamos, Señor, que perdones el alma de tu siervo, para que, muerto para el mundo, viva para ti; y borra con tu inmensa misericordia los pecados que por fragilidad humana cometió en esta vida. Por Jesucristo, nuestro Señor.\n℟. Amén.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "preces",
+     "titulo": {
+      "es": "Preces por el difunto",
+      "va": "Pregàries pel difunt",
+      "en": "Intercessions for the deceased"
+     },
+     "nota": {
+      "es": "Para el velatorio, el rosario o el novenario. Uno lee cada petición y todos responden.",
+      "va": "Per a la vetla, el rosari o el novenari. Un llig cada petició i tots responen.",
+      "en": "For the vigil, the rosary or the novena. One person reads each petition and all respond."
+     },
+     "texto": "Oremos a Dios, Padre de misericordia, por nuestro hermano y por todos los que lloran su partida.\n\n[A cada petición se responde: «Te rogamos, óyenos.»]\nPor nuestro hermano, que por el bautismo recibió la semilla de la vida eterna: para que Dios lo reciba en la compañía de los santos. Roguemos al Señor.\nPara que el Señor perdone sus pecados y premie todo el bien que hizo. Roguemos al Señor.\nPor su familia y sus amigos: para que encuentren consuelo en la fe y en el cariño de los suyos. Roguemos al Señor.\nPor todos nuestros difuntos, y por los que no tienen quien rece por ellos. Roguemos al Señor.\nPor los que estamos aquí: para que vivamos con la esperanza puesta en la resurrección. Roguemos al Señor.\n\nPadre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.\n\nEscucha, Padre, nuestras súplicas: recibe a tu siervo en tu casa y danos a nosotros el consuelo de la fe. Por Jesucristo, nuestro Señor.\n℟. Amén.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "sepultura",
+     "titulo": {
+      "es": "Ante la sepultura",
+      "va": "Davant de la sepultura",
+      "en": "At the graveside"
+     },
+     "nota": {
+      "es": "Para la familia, cuando no está presente el sacerdote. La bendición del sepulcro le corresponde a él.",
+      "va": "Per a la família, quan no hi ha sacerdot. La benedicció del sepulcre li correspon a ell.",
+      "en": "For the family, when no priest is present. The blessing of the grave is reserved to him."
+     },
+     "texto": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.\n\nYo soy la resurrección y la vida, dice el Señor; el que cree en mí, aunque haya muerto, vivirá; y todo el que vive y cree en mí, no morirá para siempre.\n\nOremos. Señor Jesucristo, que descansaste tres días en el sepulcro y santificaste así la tumba de los que creen en ti: concede a tu siervo descansar aquí en paz hasta el día en que tú, que eres la resurrección y la vida, lo despiertes y lo lleves a contemplar tu rostro. Tú que vives y reinas por los siglos de los siglos.\n℟. Amén.\n\nPadre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.\n\nAl paraíso te lleven los ángeles; a tu llegada te reciban los mártires y te introduzcan en la ciudad santa de Jerusalén.\nEl coro de los ángeles te reciba, y junto con Lázaro, pobre en esta vida, tengas el descanso eterno.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "cementerio",
+     "titulo": {
+      "es": "Al visitar el cementerio",
+      "va": "En visitar el cementeri",
+      "en": "When visiting the cemetery"
+     },
+     "texto": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.\n\nSeñor Jesús, que lloraste ante la tumba de tu amigo Lázaro: mira con amor a los que descansan en este lugar. Perdona sus pecados, recompensa sus trabajos y reúnelos contigo. Y a nosotros, que los recordamos con cariño, danos vivir de modo que un día volvamos a encontrarnos en tu casa. Amén.\n\nPadre nuestro. Avemaría. Gloria.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "letania",
+     "titulo": {
+      "es": "Letanía por los difuntos",
+      "va": "Lletania pels difunts",
+      "en": "Litany for the dead"
+     },
+     "texto": "Señor, ten piedad.\n℟. Señor, ten piedad.\nCristo, ten piedad.\n℟. Cristo, ten piedad.\nSeñor, ten piedad.\n℟. Señor, ten piedad.\n[A cada invocación se responde: «ruega por él.»]\nSanta María, Madre de Dios, ruega por él.\nMare de Déu de les Injúries, ruega por él.\nSan Miguel, arcángel, ruega por él.\nSan José, patrono de la buena muerte, ruega por él.\nSan Juan Bautista, ruega por él.\nSanta María Magdalena, ruega por él.\nSan Jaime, ruega por él.\nSan Vicente Ferrer, ruega por él.\nSan Francisco de Asís, ruega por él.\nSanta Teresa de Jesús, ruega por él.\nSan Pedro y san Pablo, rogad por él.\nSantos ángeles de Dios, rogad por él.\nTodos los santos y santas de Dios, rogad por él.\n[A las siguientes: «líbralo, Señor.»]\nDe todo mal, líbralo, Señor.\nDe la muerte eterna, líbralo, Señor.\nPor tu cruz y tu pasión, líbralo, Señor.\nPor tu muerte y sepultura, líbralo, Señor.\nPor tu gloriosa resurrección, líbralo, Señor.\nCordero de Dios, que quitas el pecado del mundo,\n℟. dale el descanso.\nCordero de Dios, que quitas el pecado del mundo,\n℟. dale el descanso.\nCordero de Dios, que quitas el pecado del mundo,\n℟. dale el descanso eterno.\n\nOremos. Te rogamos, Señor, que perdones el alma de tu siervo, para que, muerto para el mundo, viva para ti; y borra con tu inmensa misericordia los pecados que por fragilidad humana cometió en esta vida. Por Jesucristo, nuestro Señor.\n℟. Amén.",
+     "origen": {
+      "es": "Letanía de los santos abreviada, con advocaciones y santos de Callosa.",
+      "va": "Lletania dels sants abreujada, amb advocacions i sants de Callosa.",
+      "en": "Shortened litany of the saints, including devotions of Callosa."
+     }
+    },
+    {
+     "id": "rosario",
+     "titulo": {
+      "es": "Rosario de difuntos",
+      "va": "Rosari de difunts",
+      "en": "Rosary for the dead"
+     },
+     "nota": {
+      "es": "El que se reza en el velatorio y en los nueve días siguientes al entierro.",
+      "va": "El que es resa en la vetla i en els nou dies següents a l’enterrament.",
+      "en": "Prayed at the vigil and during the nine days after the burial."
+     },
+     "texto": "[Al empezar, se ofrece el rosario:]\nOfrecemos este rosario por el alma de nuestro hermano y por todas las almas del purgatorio.\n\n[Se suelen rezar los misterios dolorosos, aunque valen los del día. Padre nuestro y diez avemarías en cada uno. En lugar del Gloria:]\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n\n[Después de cada misterio:]\nOh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia.\n\n[Al final, las letanías: las de la Virgen, contestando «ruega por él.», o la letanía por los difuntos de esta página. Y se termina así:]\nOremos. Oh Dios, creador y redentor de todos los fieles, concede a las almas de tus siervos y siervas el perdón de todos sus pecados, para que por nuestras humildes súplicas alcancen la misericordia que siempre desearon. Tú que vives y reinas por los siglos de los siglos.\n℟. Amén.\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.\n℣. Descanse en paz.\n℟. Amén.\n℣. Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.\n℟. Amén.",
+     "origen": {
+      "es": "Oración de la devoción popular.",
+      "va": "Oració de la devoció popular.",
+      "en": "A prayer of popular devotion."
+     },
+     "enlace": "#rosario"
+    }
+   ]
+  },
+  {
+   "id": "dif-oraciones",
+   "titulo": {
+    "es": "Oraciones por los difuntos",
+    "va": "Oracions pels difunts",
+    "en": "Prayers for the dead"
+   },
+   "piezas": [
+    {
+     "id": "fieles",
+     "titulo": {
+      "es": "Por todos los fieles difuntos",
+      "va": "Per tots els fidels difunts",
+      "en": "For all the faithful departed"
+     },
+     "titulo_la": "Fidelium, Deus",
+     "texto": "Oremos. Oh Dios, creador y redentor de todos los fieles, concede a las almas de tus siervos y siervas el perdón de todos sus pecados, para que por nuestras humildes súplicas alcancen la misericordia que siempre desearon. Tú que vives y reinas por los siglos de los siglos.\n℟. Amén.",
+     "latin": "Oremus. Fidelium, Deus, omnium Conditor et Redemptor, animabus famulorum famularumque tuarum remissionem cunctorum tribue peccatorum: ut indulgentiam, quam semper optaverunt, piis supplicationibus consequantur: Qui vivis et regnas in saecula saeculorum.\n℟. Amen.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    },
+    {
+     "id": "padres",
+     "titulo": {
+      "es": "Por el padre y la madre",
+      "va": "Pel pare i la mare",
+      "en": "For one’s father and mother"
+     },
+     "titulo_la": "Deus, qui nos patrem",
+     "texto": "Oremos. Oh Dios, que nos mandaste honrar al padre y a la madre: ten misericordia de las almas de mis padres, perdona sus pecados y haz que un día los vuelva a ver en el gozo de la luz eterna. Por Jesucristo, nuestro Señor.\n℟. Amén.",
+     "latin": "Oremus. Deus, qui nos patrem et matrem honorare praecepisti: miserere clementer animabus patris et matris meae, eorumque peccata dimitte; meque eos in aeternae claritatis gaudio fac videre. Per Christum Dominum nostrum.\n℟. Amen.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    },
+    {
+     "id": "conyuge",
+     "titulo": {
+      "es": "Por el esposo o la esposa",
+      "va": "Per l’espòs o l’esposa",
+      "en": "For a husband or wife"
+     },
+     "texto": "Señor, tú bendijiste nuestro matrimonio y nos hiciste compañeros de camino. Recibe en tu paz a quien compartió su vida conmigo. Gracias por el amor que nos dimos y por los años que vivimos juntos. Perdona lo que no supimos hacer bien, acompaña mi soledad y guárdame en la esperanza de volver a encontrarnos en ti. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "hijo",
+     "titulo": {
+      "es": "Por un hijo o un niño",
+      "va": "Per un fill o un xiquet",
+      "en": "For a child"
+     },
+     "texto": "Señor Jesús, que abrazabas a los niños y los bendecías: este niño está ahora en tus brazos. No entendemos su partida y nos duele el alma. Consuela a sus padres y a su familia, tú que viste llorar a tu Madre al pie de la cruz. Haz que un día, enjugada toda lágrima, lo volvamos a abrazar en tu reino. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "familia",
+     "titulo": {
+      "es": "Por familiares, amigos y bienhechores",
+      "va": "Per familiars, amics i benefactors",
+      "en": "For relatives, friends and benefactors"
+     },
+     "titulo_la": "Deus, veniae largitor",
+     "texto": "Oremos. Oh Dios, que concedes el perdón y quieres la salvación de los hombres: te pedimos que nuestros hermanos, parientes y bienhechores que han partido de este mundo lleguen, por intercesión de santa María, siempre Virgen, y de todos los santos, a compartir la felicidad eterna. Por Jesucristo, nuestro Señor.\n℟. Amén.",
+     "latin": "Oremus. Deus, veniae largitor et humanae salutis amator: quaesumus clementiam tuam; ut nostrae congregationis fratres, propinquos et benefactores, qui ex hoc saeculo transierunt, beata Maria semper Virgine intercedente cum omnibus Sanctis tuis, ad perpetuae beatitudinis consortium pervenire concedas. Per Christum Dominum nostrum.\n℟. Amen.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    },
+    {
+     "id": "sacerdote",
+     "titulo": {
+      "es": "Por un sacerdote",
+      "va": "Per un sacerdot",
+      "en": "For a priest"
+     },
+     "titulo_la": "Deus, qui inter apostolicos",
+     "texto": "Oremos. Oh Dios, que honraste a tu siervo con la dignidad sacerdotal y lo contaste entre los sucesores del ministerio apostólico: te pedimos que goce también para siempre de su compañía en el cielo. Por Jesucristo, nuestro Señor.\n℟. Amén.",
+     "latin": "Oremus. Deus, qui inter apostolicos Sacerdotes famulum tuum sacerdotali fecisti dignitate vigere: praesta, quaesumus; ut eorum quoque perpetuo aggregetur consortio. Per Christum Dominum nostrum.\n℟. Amen.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    },
+    {
+     "id": "repentina",
+     "titulo": {
+      "es": "Por quien murió de repente",
+      "va": "Per qui va morir de sobte",
+      "en": "For one who died suddenly"
+     },
+     "texto": "Señor, nuestro hermano ha muerto sin que pudiéramos despedirnos. Tú, que conoces el corazón mejor que nadie y no dejas solo a quien muere, recíbelo con misericordia. Perdona sus faltas, mira el bien que hizo y sostén a los que se han quedado sin palabras. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "suicidio",
+     "titulo": {
+      "es": "Por quien se quitó la vida",
+      "va": "Per qui es va llevar la vida",
+      "en": "For one who died by suicide"
+     },
+     "nota": {
+      "es": "La Iglesia reza por quienes se han quitado la vida y confía en que Dios puede haberles dado ocasión de arrepentirse (Catecismo, 2283). Si lo estás pasando mal, llama al 024: es gratuito y atiende día y noche.",
+      "va": "L’Església resa pels qui s’han llevat la vida i confia que Déu pot haver-los donat ocasió de penedir-se (Catecisme, 2283). Si ho estàs passant mal, telefona al 024: és gratuït i atén dia i nit.",
+      "en": "The Church prays for those who have taken their own lives and trusts that God can give them the chance to repent (Catechism, 2283). If you are struggling, call 024 in Spain: free, day and night."
+     },
+     "texto": "Padre de misericordia, solo tú conoces cuánto sufría nuestro hermano. En tus manos lo ponemos, seguros de que tu amor llega más hondo que todo dolor. Dale la paz que aquí no encontró. Y a quienes lo queríamos, líbranos de la culpa y de la desesperanza, y danos personas que nos acompañen. Por Jesucristo, nuestro Señor. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "aniversario",
+     "titulo": {
+      "es": "En el aniversario",
+      "va": "En l’aniversari",
+      "en": "On the anniversary"
+     },
+     "titulo_la": "Deus indulgentiarum",
+     "texto": "Oremos. Oh Dios, Señor del perdón: concede al alma de tu siervo, cuyo aniversario recordamos, el lugar del consuelo, la felicidad del descanso y la claridad de tu luz. Por Jesucristo, nuestro Señor.\n℟. Amén.",
+     "latin": "Oremus. Deus indulgentiarum, Domine: da animae famuli tui, cuius anniversarium depositionis diem commemoramus, refrigerii sedem, quietis beatitudinem, et luminis claritatem. Per Christum Dominum nostrum.\n℟. Amen.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    },
+    {
+     "id": "purgatorio",
+     "titulo": {
+      "es": "Por las almas del purgatorio",
+      "va": "Per les ànimes del purgatori",
+      "en": "For the souls in purgatory"
+     },
+     "nota": {
+      "es": "La tradición la atribuye a santa Gertrudis.",
+      "va": "La tradició l’atribuïx a santa Gertrudis.",
+      "en": "Traditionally attributed to Saint Gertrude."
+     },
+     "texto": "Padre eterno, te ofrezco la preciosísima Sangre de tu divino Hijo Jesús, en unión con las misas que hoy se celebran en todo el mundo, por todas las benditas almas del purgatorio, por los pecadores de todas partes, por los pecadores de la Iglesia, por los de mi casa y los de mi familia. Amén.",
+     "origen": {
+      "es": "Oración de la devoción popular.",
+      "va": "Oració de la devoció popular.",
+      "en": "A prayer of popular devotion."
+     }
+    },
+    {
+     "id": "duelo",
+     "titulo": {
+      "es": "Para quien está de duelo",
+      "va": "Per a qui està de dol",
+      "en": "For those who mourn"
+     },
+     "texto": "Señor, me falta alguien a quien quería, y la casa se ha quedado grande. Tú también lloraste por un amigo. Quédate conmigo estas noches largas. No te pido olvidar, sino poder recordar con paz. Dame fuerzas para hoy y, cuando me falte la fe, sostenme con la fe de los demás. Virgen María, Madre de los Dolores, acompáñame. Amén.",
+     "origen": {
+      "es": "Redactada para esta web con fórmulas tradicionales; no es un texto litúrgico oficial.",
+      "va": "Redactada per a esta web amb fórmules tradicionals; no és un text litúrgic oficial.",
+      "en": "Written for this site using traditional phrases; not an official liturgical text."
+     }
+    },
+    {
+     "id": "valencia",
+     "titulo": {
+      "es": "Por un difunto, en valenciano",
+      "va": "Per un difunt, en valencià",
+      "en": "For the deceased, in Valencian"
+     },
+     "lang": "ca",
+     "texto": "Senyor,\nescolteu les pregàries\ndels qui imploren la vostra misericòrdia\npel vostre servent,\nque, mentres vivia en este món,\nformà part del vostre poble.\nPorteu-lo al lloc de la llum i de la pau,\non fruirà de la companyia dels sants.\nPer Crist, Senyor nostre.\n℟. Amén.",
+     "origen": {
+      "es": "Acadèmia Valenciana de la Llengua, «Oracions bàsiques».",
+      "va": "Acadèmia Valenciana de la Llengua, «Oracions bàsiques».",
+      "en": "Acadèmia Valenciana de la Llengua, “Oracions bàsiques”."
+     },
+     "enlace": "https://www.avl.gva.es/wp-content/uploads/Oracions-basiques.pdf"
+    }
+   ]
+  },
+  {
+   "id": "dif-salmos",
+   "titulo": {
+    "es": "Salmos",
+    "va": "Salms",
+    "en": "Psalms"
+   },
+   "piezas": [
+    {
+     "id": "salmo-129",
+     "titulo": {
+      "es": "Salmo 129: Desde lo hondo",
+      "va": "Salm 129: Desde lo hondo",
+      "en": "Psalm 129 (130)"
+     },
+     "titulo_la": "De profundis",
+     "nota": {
+      "es": "En los salmos por los difuntos, en lugar del Gloria se reza «Dale, Señor, el descanso eterno».",
+      "va": "En els salms pels difunts, en lloc del Glòria es resa «Dale, Señor, el descanso eterno».",
+      "en": "In psalms for the dead, the Gloria is replaced by “Eternal rest grant…”."
+     },
+     "texto": "Desde lo hondo a ti grito, Señor;\nSeñor, escucha mi voz;\nestén tus oídos atentos\na la voz de mi súplica.\n\nSi llevas cuenta de los delitos, Señor,\n¿quién podrá resistir?\nPero de ti procede el perdón,\ny así infundes respeto.\n\nMi alma espera en el Señor,\nespera en su palabra;\nmi alma aguarda al Señor,\nmás que el centinela la aurora.\n\nAguarde Israel al Señor,\ncomo el centinela la aurora;\nporque del Señor viene la misericordia,\nla redención copiosa;\ny él redimirá a Israel\nde todos sus delitos.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.",
+     "latin": "De profundis clamavi ad te, Domine: Domine, exaudi vocem meam.\nFiant aures tuae intendentes in vocem deprecationis meae.\nSi iniquitates observaveris, Domine: Domine, quis sustinebit?\nQuia apud te propitiatio est: et propter legem tuam sustinui te, Domine.\nSustinuit anima mea in verbo eius: speravit anima mea in Domino.\nA custodia matutina usque ad noctem, speret Israel in Domino.\nQuia apud Dominum misericordia, et copiosa apud eum redemptio.\nEt ipse redimet Israel ex omnibus iniquitatibus eius.\n\n℣. Requiem aeternam dona ei, Domine.\n℟. Et lux perpetua luceat ei.",
+     "origen": {
+      "es": "Libro de los Salmos, en la versión litúrgica.",
+      "va": "Llibre dels Salms, en la versió litúrgica castellana.",
+      "en": "Book of Psalms, Spanish liturgical version."
+     }
+    },
+    {
+     "id": "salmo-22",
+     "titulo": {
+      "es": "Salmo 22: El Señor es mi pastor",
+      "va": "Salm 22: El Señor es mi pastor",
+      "en": "Psalm 22 (23)"
+     },
+     "texto": "El Señor es mi pastor, nada me falta:\nen verdes praderas me hace recostar; me conduce hacia fuentes tranquilas y repara mis fuerzas.\n\nMe guía por el sendero justo, por el honor de su nombre.\nAunque camine por cañadas oscuras, nada temo, porque tú vas conmigo: tu vara y tu cayado me sosiegan.\n\nPreparas una mesa ante mí, enfrente de mis enemigos;\nme unges la cabeza con perfume, y mi copa rebosa.\n\nTu bondad y tu misericordia me acompañan todos los días de mi vida, y habitaré en la casa del Señor por años sin término.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.",
+     "origen": {
+      "es": "Libro de los Salmos, en la versión litúrgica.",
+      "va": "Llibre dels Salms, en la versió litúrgica castellana.",
+      "en": "Book of Psalms, Spanish liturgical version."
+     }
+    },
+    {
+     "id": "salmo-41",
+     "titulo": {
+      "es": "Salmo 41: Como busca la cierva",
+      "va": "Salm 41: Como busca la cierva",
+      "en": "Psalm 41 (42)"
+     },
+     "texto": "Como busca la cierva\ncorrientes de agua,\nasí mi alma te busca\na ti, Dios mío;\n\ntiene sed de Dios,\ndel Dios vivo:\n¿cuándo entraré a ver\nel rostro de Dios?\n\nLas lágrimas son mi pan\nnoche y día,\nmientras todo el día me repiten:\n«¿Dónde está tu Dios?»\n\nRecuerdo otros tiempos,\ny desahogo mi alma conmigo:\ncómo marchaba a la cabeza del grupo,\nhacia la casa de Dios,\nentre cantos de júbilo y alabanza,\nen el bullicio de la fiesta.\n\n¿Por qué te acongojas, alma mía,\npor qué te me turbas?\nEspera en Dios, que volverás a alabarlo:\n«Salud de mi rostro, Dios mío.»\n\nCuando mi alma se acongoja,\nte recuerdo\ndesde el Jordán y el Hermón\ny el Monte Menor.\n\nUna sima grita a otra sima\ncon voz de cascadas:\ntus torrentes y tus olas\nme han arrollado.\n\nDe día el Señor\nme hará misericordia,\nde noche cantaré la alabanza\ndel Dios de mi vida.\n\nDiré a Dios: «Roca mía,\n¿por qué me olvidas?\n¿Por qué voy andando, sombrío,\nhostigado por mi enemigo?»\n\nSe me rompen los huesos\npor las burlas del adversario;\ntodo el día me preguntan:\n«¿Dónde está tu Dios?»\n\n¿Por qué te acongojas, alma mía,\npor qué te me turbas?\nEspera en Dios, que volverás a alabarlo:\n«Salud de mi rostro, Dios mío.»\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.",
+     "origen": {
+      "es": "Libro de los Salmos, en la versión litúrgica.",
+      "va": "Llibre dels Salms, en la versió litúrgica castellana.",
+      "en": "Book of Psalms, Spanish liturgical version."
+     }
+    },
+    {
+     "id": "salmo-50",
+     "titulo": {
+      "es": "Salmo 50: Misericordia, Dios mío",
+      "va": "Salm 50: Misericordia, Dios mío",
+      "en": "Psalm 50 (51)"
+     },
+     "titulo_la": "Miserere",
+     "texto": "Misericordia, Dios mío, por tu bondad,\npor tu inmensa compasión borra mi culpa;\nlava del todo mi delito,\nlimpia mi pecado.\n\nPues yo reconozco mi culpa,\ntengo siempre presente mi pecado:\ncontra ti, contra ti solo pequé,\ncometí la maldad que aborreces.\n\nEn la sentencia tendrás razón,\nen el juicio resultarás inocente.\nMira, en la culpa nací,\npecador me concibió mi madre.\n\nTe gusta un corazón sincero,\ny en mi interior me inculcas sabiduría.\nRocíame con el hisopo: quedaré limpio;\nlávame: quedaré más blanco que la nieve.\n\nHazme oír el gozo y la alegría,\nque se alegren los huesos quebrantados.\nAparta de mi pecado tu vista,\nborra en mí toda culpa.\n\nOh Dios, crea en mí un corazón puro,\nrenuévame por dentro con espíritu firme,\nno me arrojes lejos de tu rostro,\nno me quites tu santo espíritu.\n\nDevuélveme la alegría de tu salvación,\nafiánzame con espíritu generoso:\nenseñaré a los malvados tus caminos,\nlos pecadores volverán a ti.\n\nLíbrame de la sangre, oh Dios,\nDios, Salvador mío,\ny cantará mi lengua tu justicia.\nSeñor, me abrirás los labios,\ny mi boca proclamará tu alabanza.\n\nLos sacrificios no te satisfacen:\nsi te ofreciera un holocausto, no lo querrías.\nMi sacrificio es un espíritu quebrantado;\nun corazón quebrantado y humillado,\ntú no lo desprecias.\n\nSeñor, por tu bondad, favorece a Sion,\nreconstruye las murallas de Jerusalén:\nentonces aceptarás los sacrificios rituales,\nofrendas y holocaustos,\nsobre tu altar se inmolarán novillos.\n\n℣. Dale, Señor, el descanso eterno.\n℟. Y brille para él la luz perpetua.",
+     "latin": "Miserere mei, Deus, secundum magnam misericordiam tuam.\nEt secundum multitudinem miserationum tuarum, dele iniquitatem meam.\nAmplius lava me ab iniquitate mea, et a peccato meo munda me.\nQuoniam iniquitatem meam ego cognosco, et peccatum meum contra me est semper.\nTibi soli peccavi, et malum coram te feci: ut iustificeris in sermonibus tuis, et vincas cum iudicaris.\nEcce enim in iniquitatibus conceptus sum, et in peccatis concepit me mater mea.\nEcce enim veritatem dilexisti: incerta et occulta sapientiae tuae manifestasti mihi.\nAsperges me hyssopo, et mundabor: lavabis me, et super nivem dealbabor.\nAuditui meo dabis gaudium et laetitiam, et exsultabunt ossa humiliata.\nAverte faciem tuam a peccatis meis, et omnes iniquitates meas dele.\nCor mundum crea in me, Deus, et spiritum rectum innova in visceribus meis.\nNe proicias me a facie tua, et spiritum sanctum tuum ne auferas a me.\nRedde mihi laetitiam salutaris tui, et spiritu principali confirma me.\nDocebo iniquos vias tuas, et impii ad te convertentur.\nLibera me de sanguinibus, Deus, Deus salutis meae, et exsultabit lingua mea iustitiam tuam.\nDomine, labia mea aperies, et os meum annuntiabit laudem tuam.\nQuoniam si voluisses sacrificium, dedissem utique: holocaustis non delectaberis.\nSacrificium Deo spiritus contribulatus: cor contritum et humiliatum, Deus, non despicies.\nBenigne fac, Domine, in bona voluntate tua Sion, ut aedificentur muri Ierusalem.\nTunc acceptabis sacrificium iustitiae, oblationes et holocausta: tunc imponent super altare tuum vitulos.\n\n℣. Requiem aeternam dona ei, Domine.\n℟. Et lux perpetua luceat ei.",
+     "origen": {
+      "es": "Libro de los Salmos, en la versión litúrgica.",
+      "va": "Llibre dels Salms, en la versió litúrgica castellana.",
+      "en": "Book of Psalms, Spanish liturgical version."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dif-cantos",
+   "titulo": {
+    "es": "Cantos de la misa de réquiem",
+    "va": "Cants de la missa de rèquiem",
+    "en": "Chants of the Requiem Mass"
+   },
+   "piezas": [
+    {
+     "id": "introito",
+     "titulo": {
+      "es": "Dales, Señor, el descanso eterno",
+      "va": "Doneu-los, Senyor, el descans etern",
+      "en": "Eternal rest grant unto them"
+     },
+     "titulo_la": "Requiem aeternam",
+     "nota": {
+      "es": "El canto de entrada que da nombre a las misas de réquiem.",
+      "va": "El cant d'entrada que dona nom a les misses de rèquiem.",
+      "en": "The entrance chant that gives the Requiem Mass its name."
+     },
+     "texto": "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua.\nA ti, oh Dios, se debe la alabanza en Sion, y a ti se cumplirán los votos en Jerusalén. Escucha mi oración: a ti acudirá todo mortal.\nDales, Señor, el descanso eterno, y brille para ellos la luz perpetua.",
+     "latin": "Requiem aeternam dona eis, Domine, et lux perpetua luceat eis.\nTe decet hymnus, Deus, in Sion, et tibi reddetur votum in Ierusalem: exaudi orationem meam, ad te omnis caro veniet.\nRequiem aeternam dona eis, Domine, et lux perpetua luceat eis.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    },
+    {
+     "id": "diesirae",
+     "titulo": {
+      "es": "Día de ira",
+      "va": "Dia d’ira",
+      "en": "Day of wrath"
+     },
+     "titulo_la": "Dies irae",
+     "nota": {
+      "es": "Secuencia medieval de la misa de difuntos, del siglo XIII. Hoy no forma parte de la misa ordinaria de exequias.",
+      "va": "Seqüència medieval de la missa de difunts, del segle XIII. Hui no forma part de la missa ordinària d’exèquies.",
+      "en": "Medieval sequence of the Requiem Mass, 13th century. It is not part of the ordinary funeral Mass today."
+     },
+     "texto": "Día de ira será aquel día\nen que el mundo se hará cenizas,\ncomo anunciaron David y la Sibila.\n\n¡Qué temblor habrá entonces,\ncuando venga el juez\na examinarlo todo con rigor!\n\nLa trompeta, con asombroso sonido\npor los sepulcros de toda la tierra,\nreunirá a todos ante el trono.\n\nLa muerte y la naturaleza se asombrarán\ncuando resucite la criatura\npara responder ante su juez.\n\nSe abrirá el libro escrito\nen que todo se contiene\ny por el que el mundo será juzgado.\n\nCuando el juez tome asiento,\nsaldrá a la luz lo oculto\ny nada quedará sin justicia.\n\n¿Qué diré yo entonces, pobre de mí?\n¿A qué defensor acudiré,\nsi apenas el justo estará seguro?\n\nRey de tremenda majestad,\nque salvas por pura gracia,\nsálvame, fuente de piedad.\n\nAcuérdate, buen Jesús,\nde que por mí hiciste tu camino;\nno me pierdas aquel día.\n\nBuscándome te sentaste, cansado;\nme redimiste sufriendo la cruz:\nque no sea en vano tanto esfuerzo.\n\nJusto juez, que das a cada uno lo suyo,\nconcédeme el perdón\nantes del día de las cuentas.\n\nGimo como un culpable,\nla culpa me enrojece el rostro:\nperdona, oh Dios, a quien te suplica.\n\nTú que absolviste a María\ny escuchaste al ladrón,\ntambién a mí me diste esperanza.\n\nMis plegarias no son dignas,\npero tú, que eres bueno, haz por bondad\nque no arda en el fuego eterno.\n\nDame un lugar entre tus ovejas,\napártame de los cabritos\ny ponme a tu derecha.\n\nCuando los malditos sean confundidos\ny entregados a las llamas,\nllámame con los benditos.\n\nTe ruego, suplicante y postrado,\ncon el corazón deshecho como ceniza:\ncuida de mi última hora.\n\nDía de lágrimas será aquel\nen que resurja del polvo,\npara ser juzgado, el hombre culpable.\n\nPerdónalo, pues, oh Dios.\nPiadoso Señor Jesús,\ndales el descanso. Amén.",
+     "latin": "Dies irae, dies illa\nsolvet saeclum in favilla,\nteste David cum Sibylla.\n\nQuantus tremor est futurus,\nquando iudex est venturus,\ncuncta stricte discussurus!\n\nTuba mirum spargens sonum\nper sepulcra regionum,\ncoget omnes ante thronum.\n\nMors stupebit et natura,\ncum resurget creatura\niudicanti responsura.\n\nLiber scriptus proferetur,\nin quo totum continetur,\nunde mundus iudicetur.\n\nIudex ergo cum sedebit,\nquidquid latet apparebit:\nnil inultum remanebit.\n\nQuid sum miser tunc dicturus?\nquem patronum rogaturus,\ncum vix iustus sit securus?\n\nRex tremendae maiestatis,\nqui salvandos salvas gratis,\nsalva me, fons pietatis.\n\nRecordare, Iesu pie,\nquod sum causa tuae viae:\nne me perdas illa die.\n\nQuaerens me, sedisti lassus;\nredemisti crucem passus:\ntantus labor non sit cassus.\n\nIuste iudex ultionis,\ndonum fac remissionis\nante diem rationis.\n\nIngemisco tamquam reus,\nculpa rubet vultus meus:\nsupplicanti parce, Deus.\n\nQui Mariam absolvisti,\net latronem exaudisti,\nmihi quoque spem dedisti.\n\nPreces meae non sunt dignae,\nsed tu bonus fac benigne,\nne perenni cremer igne.\n\nInter oves locum praesta,\net ab haedis me sequestra,\nstatuens in parte dextra.\n\nConfutatis maledictis,\nflammis acribus addictis,\nvoca me cum benedictis.\n\nOro supplex et acclinis,\ncor contritum quasi cinis:\ngere curam mei finis.\n\nLacrimosa dies illa,\nqua resurget ex favilla\niudicandus homo reus.\n\nHuic ergo parce, Deus.\nPie Iesu Domine,\ndona eis requiem. Amen.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    },
+    {
+     "id": "luzeterna",
+     "titulo": {
+      "es": "La luz eterna brille para ellos",
+      "va": "La llum eterna brille per a ells",
+      "en": "May light eternal shine upon them"
+     },
+     "titulo_la": "Lux aeterna",
+     "texto": "La luz eterna brille para ellos, Señor, con tus santos por siempre, porque tú eres misericordioso.\nDales, Señor, el descanso eterno, y brille para ellos la luz perpetua, con tus santos por siempre, porque tú eres misericordioso.",
+     "latin": "Lux aeterna luceat eis, Domine, cum Sanctis tuis in aeternum, quia pius es.\nRequiem aeternam dona eis, Domine, et lux perpetua luceat eis, cum Sanctis tuis in aeternum, quia pius es.",
+     "origen": {
+      "es": "Del Misal Romano tradicional.",
+      "va": "Del Missal Romà tradicional.",
+      "en": "From the traditional Roman Missal."
+     }
+    }
+   ]
+  }
+ ]
+}

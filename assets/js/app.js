@@ -962,6 +962,31 @@ async function callosaPagina(){
   const h = location.hash.slice(1), d = h.startsWith('callosa-') && document.getElementById(h);
   if (d){ d.open = true; const tab = $('.ora-nav a[data-panel="callosa"]'); if (document.body.dataset.panel !== 'callosa') tab.click(); d.scrollIntoView({ block:'start' }); }
 }
+/* oraciones por los difuntos (datos/difuntos.json) */
+async function difuntosPagina(){
+  const caja = $('#dif-lista'); if (!caja) return;
+  const D = await cargar('difuntos'); if (!D || !D.grupos) return;
+  const linea = x => /^\[.*\]$/.test(x) ? `<span class="indicacion">${esc(x.slice(1, -1))}</span>` : esc(x).replace(/^(℣\.|℟\.|\*)/, '<span class="rubrica">$1</span>');
+  const bloques = s => s.split(/\n\s*\n/).map(b => `<p>${b.split('\n').map(x => linea(x.trim())).join('<br>')}</p>`).join('');
+  const voz = s => s.replace(/^\* /gm, '');
+  const pieza = o => {
+    const tit = L(o.titulo), lg = o.lang || 'es';
+    return `<details class="lec-item" id="difuntos-${esc(o.id)}"><summary><span>${esc(tit)}${o.titulo_la ? ` <em class="lat-tit" lang="la">${esc(o.titulo_la)}</em>` : ''}</span></summary><div class="lec-texto">
+    ${o.nota ? `<p class="cal-nota">${esc(L(o.nota))}</p>` : ''}${lg === 'es' ? VOZ.boton(voz(o.texto), 'es', tit) : ''}
+    <div lang="${esc(lg)}">${bloques(o.texto)}</div>
+    ${o.latin ? `<button type="button" class="lat-ver" aria-expanded="false" aria-controls="difl-${esc(o.id)}">${esc(t('lat.ver'))}</button><div class="dif-latin" id="difl-${esc(o.id)}" lang="la" hidden>${VOZ.boton(voz(o.latin), 'la', tit)}${bloques(o.latin)}</div>` : ''}
+    ${o.enlace === '#rosario' ? `<p><a class="enlace-flecha flecha" href="#rosario">${esc(t('dif.rosario'))}</a></p>` : ''}
+    <p class="lec-fuente">${/^https:/.test(o.enlace || '') ? `<a href="${esc(o.enlace)}" target="_blank" rel="noopener">${esc(L(o.origen))}</a>` : esc(L(o.origen))}</p></div></details>`;
+  };
+  const alternar = b => { const c = document.getElementById(b.getAttribute('aria-controls')), abre = c.hidden; c.hidden = !abre; b.setAttribute('aria-expanded', String(abre)); b.textContent = t(abre ? 'lat.ocultar' : 'lat.ver'); };
+  caja.onclick = e => { const b = e.target.closest('.lat-ver'); if (b) alternar(b); };
+  const abiertos = $$('details[open]', caja).map(d => d.id);
+  caja.innerHTML = D.grupos.map(g => `<h3 class="rotulo" id="${esc(g.id)}">${esc(L(g.titulo))}</h3>` + g.piezas.map(pieza).join('')).join('');
+  abiertos.forEach(id => { const d = document.getElementById(id); if (d) d.open = true; });
+  $('#dif-solo-es').textContent = t('ros.soloEs');
+  const h = location.hash.slice(1), d = h.startsWith('difuntos-') && document.getElementById(h);
+  if (d){ d.open = true; const tab = $('.ora-nav a[data-panel="difuntos"]'); if (document.body.dataset.panel !== 'difuntos') tab.click(); setTimeout(() => d.scrollIntoView({ block:'start' }), 400); }
+}
 async function temporadaPestanas(){
   const hoy = dia0(ahoraMadrid());
   const vc = $('.ora-nav a[data-panel="viacrucis"]'); if (vc) vc.hidden = !enCuaresma(hoy);
@@ -1040,7 +1065,12 @@ async function confesionPagina(){
   $('#conf-aviso').textContent = L(C.aviso);
   $('#conf-pasos').innerHTML = (C.pasos || []).map(p => `<li><b>${esc(p.titulo)}</b><span>${esc(p.texto)}</span></li>`).join('');
   $('#conf-dialogo').innerHTML = (C.dialogo || []).map(x => `<li>${esc(x)}</li>`).join('');
-  caja.innerHTML = (C.examen || []).map(g => `<details class="lec-item"><summary>${esc(g.titulo)}</summary><div class="lec-texto"><ul class="conf-preguntas">${(g.preguntas || []).map(q => `<li>${esc(q)}</li>`).join('')}</ul></div></details>`).join('');
+  $('#conf-orienta').textContent = C.examen_aviso ? L(C.examen_aviso) : '';
+  const lista = qs => `<ul class="conf-preguntas">${(qs || []).map(q => `<li>${esc(q)}</li>`).join('')}</ul>`, A = C.antes, abiertos = $$('details[open]', caja).map(d => d.id);
+  caja.innerHTML = (A ? `<details class="lec-item" id="examen-antes"><summary>${esc(A.titulo)}</summary><div class="lec-texto">${VOZ.boton(A.oracion, 'es', A.titulo)}<p>${esc(A.oracion)}</p>${lista(A.puntos)}</div></details>` : '')
+    + (C.examen || []).map((g, i) => `${g.seccion ? `<h4 class="conf-seccion">${esc(g.seccion)}</h4>` : ''}<details class="lec-item" id="examen-${i + 1}"><summary>${esc(g.titulo)}</summary><div class="lec-texto">${g.lema ? `<p class="cal-nota">${esc(g.lema)}</p>` : ''}${lista(g.preguntas)}</div></details>`).join('')
+    + (C.despues ? `<p class="conf-despues">${esc(C.despues)}</p>` : '');
+  abiertos.forEach(id => { const d = document.getElementById(id); if (d) d.open = true; });
   if (C.contricion) $('#conf-contricion').innerHTML = `${VOZ.boton(C.contricion, 'es', t('conf.contricion'), 'conf-contricion')}<p>${esc(C.contricion)}</p>`;
   $('#conf-solo-es').textContent = t('ros.soloEs');
 }
@@ -1582,7 +1612,7 @@ async function historiaPagina(){
 }
 
 if (location.pathname.endsWith('oracion.html') && location.hash === '#latin') history.replaceState(null, '', '#oraciones');
-const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, rosarioGuiado, temporadaPestanas, oracionPestanas, oracionesPagina, callosaPagina, misaPagina, viacrucisPagina, novenaPagina, confesionPagina, momentoPortada, eventosBuscadores, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
+const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, rosarioGuiado, temporadaPestanas, oracionPestanas, oracionesPagina, callosaPagina, difuntosPagina, misaPagina, viacrucisPagina, novenaPagina, confesionPagina, momentoPortada, eventosBuscadores, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
 async function pintarDatos(){
   pintarTiempo();
   await Promise.all(MODULOS.map(m => m().catch(err => { console.error(err); })));

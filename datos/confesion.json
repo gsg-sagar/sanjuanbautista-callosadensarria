@@ -34,42 +34,231 @@
  ],
  "examen": [
   {
-   "titulo": "Con Dios",
+   "seccion": "Los diez mandamientos",
+   "titulo": "1. Amarás a Dios sobre todas las cosas",
    "preguntas": [
-    "¿Pongo a Dios en el primer lugar de mi vida, o vivo como si no existiera?",
-    "¿Rezo cada día, aunque sea poco? ¿Le doy gracias por lo que tengo?",
-    "¿He dudado de la fe o me he avergonzado de ella delante de los demás?",
-    "¿He buscado seguridad en supersticiones, horóscopos o prácticas contrarias a la fe?",
-    "¿He usado el nombre de Dios, de la Virgen o de los santos sin respeto? ¿He jurado en falso?",
-    "¿He faltado a misa en domingo o en una fiesta de precepto sin un motivo serio?",
-    "¿He comulgado sin estar preparado o con algún pecado grave sin confesar?",
-    "¿Dedico el domingo al Señor, al descanso y a la familia?"
+    "¿Es Dios lo primero en mi vida, o pongo antes el dinero, el trabajo, el éxito, la imagen o a otras personas?",
+    "¿Rezo cada día? ¿Rezo con atención o solo por costumbre y cuando necesito algo?",
+    "¿Doy gracias a Dios por lo que tengo y por lo que soy?",
+    "¿Me esfuerzo por conocer mejor la fe: leer el Evangelio, formarme, preguntar lo que no entiendo?",
+    "¿He negado o escondido mi fe por vergüenza o por quedar bien?",
+    "¿He rechazado a sabiendas alguna verdad de la fe?",
+    "¿He desesperado de la misericordia de Dios, o he abusado de ella diciendo «ya me confesaré»?",
+    "¿He acudido a horóscopos, tarot, videntes, espiritismo, amuletos u otras supersticiones?",
+    "¿He culpado a Dios, me he rebelado contra él o lo he dejado de lado en los momentos difíciles?"
    ]
   },
   {
-   "titulo": "Con los demás",
+   "titulo": "2. No tomarás el nombre de Dios en vano",
    "preguntas": [
-    "¿Respeto y ayudo a mis padres? ¿Cuido de los mayores y de los enfermos de mi familia?",
-    "Si tengo hijos, ¿les dedico tiempo, les educo con cariño y les transmito la fe?",
-    "¿Guardo rencor, me niego a perdonar o he deseado mal a alguien?",
-    "¿He hecho daño a otros con palabras, gestos o actitudes? ¿He sido violento o he humillado a alguien?",
-    "¿He sido fiel a mi esposo o esposa? ¿Respeto mi cuerpo y el de los demás en pensamientos, miradas y actos?",
-    "¿He tomado algo que no es mío o no lo he devuelto? ¿Cumplo honradamente con mi trabajo y mis obligaciones?",
-    "¿He mentido, criticado o hablado mal de otros? ¿He contado lo que se me confió en secreto?",
-    "¿He tenido envidia de los demás? ¿Comparto lo que tengo con quien lo necesita?",
-    "¿Me he desentendido de los pobres, de los que están solos o de quien me pedía ayuda?"
+    "¿He blasfemado o he usado sin respeto el nombre de Dios, de la Virgen o de los santos?",
+    "¿He jurado en falso, sin necesidad o para hacer algo malo?",
+    "¿He dejado sin cumplir un voto o una promesa hecha a Dios?",
+    "¿Me he burlado de la fe, de las cosas sagradas o de quienes creen?",
+    "¿He tratado sin respeto la iglesia, las imágenes o las celebraciones?"
    ]
   },
   {
-   "titulo": "Conmigo mismo",
+   "titulo": "3. Santificarás las fiestas",
    "preguntas": [
-    "¿Me dejo llevar por el orgullo, la vanidad o el creerme mejor que los demás?",
-    "¿Cuido mi salud? ¿He abusado de la comida, el alcohol, el tabaco u otras sustancias?",
-    "¿Pierdo el tiempo o descuido mis deberes por pereza?",
-    "¿Uso bien el móvil, internet y las redes, o me roban tiempo, paz y relaciones?",
-    "¿Me dejo dominar por la ira, la impaciencia o el mal humor con los de casa?"
+    "¿He faltado a misa un domingo o día de precepto por mi culpa, sin un motivo serio?",
+    "¿Llego tarde, me voy antes o estoy distraído a propósito?",
+    "¿Dedico el domingo a Dios, al descanso, a la familia y a hacer el bien?",
+    "¿He trabajado sin necesidad en domingo o he obligado a otros a hacerlo?"
+   ]
+  },
+  {
+   "titulo": "4. Honrarás a tu padre y a tu madre",
+   "preguntas": [
+    "¿Quiero, respeto y escucho a mis padres? ¿Les obedezco, si aún dependo de ellos?",
+    "¿Cuido de mis padres y abuelos cuando son mayores o están enfermos? ¿Los visito, los llamo, tengo paciencia con ellos?",
+    "¿Ayudo en casa o dejo que todo lo hagan los demás?",
+    "¿Estoy enfrentado con hermanos o familiares por herencias, dinero u orgullo?",
+    "¿Respeto a profesores, autoridades y a quienes tienen una responsabilidad sobre mí?",
+    "¿Cumplo mis deberes de ciudadano y me intereso por el bien de mi pueblo?"
+   ]
+  },
+  {
+   "titulo": "5. No matarás",
+   "preguntas": [
+    "¿He hecho daño físico a alguien? ¿He pegado, amenazado o acosado?",
+    "¿He insultado, humillado, despreciado o ridiculizado a alguien, también en internet?",
+    "¿Guardo odio o rencor? ¿Me niego a perdonar, a saludar o a hablar con alguien? ¿He deseado o buscado venganza?",
+    "¿Me dejo llevar por la ira, los gritos o la impaciencia?",
+    "¿He participado en un aborto, lo he aconsejado o lo he facilitado? ¿He favorecido la eutanasia?",
+    "¿Cuido mi vida y mi salud? ¿He abusado del alcohol, he tomado drogas o me he puesto en peligro sin motivo?",
+    "¿He conducido de forma imprudente o habiendo bebido?",
+    "¿He llevado a otros a pecar con mis palabras, mi ejemplo o mi insistencia?",
+    "¿He despreciado a alguien por su origen, su situación, su enfermedad o su manera de ser?",
+    "¿Cuido la creación y trato bien a los animales?"
+   ]
+  },
+  {
+   "titulo": "6 y 9. No cometerás actos impuros ni consentirás pensamientos ni deseos impuros",
+   "preguntas": [
+    "¿Trato mi cuerpo y el de los demás con respeto, como templo del Espíritu Santo?",
+    "¿He consentido pensamientos o deseos impuros?",
+    "¿He visto pornografía o contenidos que degradan a las personas? ¿Los he compartido?",
+    "¿He cometido actos impuros, solo o con otras personas? ¿He tenido relaciones fuera del matrimonio?",
+    "¿He sido infiel, o he alimentado una relación que pone en peligro un matrimonio, el mío o el de otros?",
+    "¿He usado a alguien para mi propio placer, lo he presionado o no he respetado su libertad?",
+    "¿Cuido mis miradas, conversaciones, bromas y lo que veo en las pantallas?"
+   ]
+  },
+  {
+   "titulo": "7 y 10. No robarás ni codiciarás los bienes ajenos",
+   "preguntas": [
+    "¿He robado, estafado o me he quedado algo que no era mío? ¿Lo he devuelto o he reparado el daño?",
+    "¿Tengo deudas que podría pagar y no pago?",
+    "¿He estropeado a propósito cosas de otros o de todos?",
+    "¿Soy honrado con los impuestos, las ayudas, los contratos y los negocios?",
+    "Si tengo personas a mi cargo, ¿les pago lo justo y a tiempo, y las trato con dignidad?",
+    "¿Trabajo o estudio con seriedad, o hago perder a otros por mi pereza?",
+    "¿He gastado dinero que hacía falta en casa en apuestas, juego o caprichos?",
+    "¿Tengo envidia de lo que otros tienen o consiguen? ¿Vivo pendiente de tener más?",
+    "¿Comparto con los pobres y con la Iglesia según mis posibilidades?"
+   ]
+  },
+  {
+   "titulo": "8. No dirás falso testimonio ni mentirás",
+   "preguntas": [
+    "¿He mentido? ¿He hecho daño a alguien con mis mentiras?",
+    "¿He calumniado, atribuyendo a alguien algo falso?",
+    "¿He contado sin necesidad los defectos o faltas verdaderas de otros?",
+    "¿He difundido rumores, mensajes o noticias sin comprobar si eran ciertos?",
+    "¿He revelado secretos o confidencias?",
+    "¿He juzgado a los demás a la ligera, pensando mal de ellos?",
+    "¿Soy hipócrita: aparento lo que no soy o exijo a otros lo que yo no hago?",
+    "Si he dañado la fama de alguien, ¿he intentado repararlo?"
+   ]
+  },
+  {
+   "seccion": "La Iglesia y el corazón",
+   "titulo": "Los mandamientos de la Iglesia",
+   "preguntas": [
+    "¿Me confieso al menos una vez al año y siempre que tengo un pecado grave?",
+    "¿He callado a sabiendas algún pecado grave en la confesión? ¿Cumplí la última penitencia?",
+    "¿He comulgado en pecado grave, sin guardar el ayuno de una hora o sin respeto?",
+    "¿He comulgado al menos por Pascua?",
+    "¿He guardado la abstinencia los viernes de Cuaresma y el ayuno el Miércoles de Ceniza y el Viernes Santo, si me obligan por edad y salud?",
+    "¿Ayudo a la Iglesia en sus necesidades, con mi tiempo, mis cualidades o mis bienes?"
+   ]
+  },
+  {
+   "titulo": "La raíz de mis pecados",
+   "lema": "Los siete pecados capitales ayudan a descubrir de dónde vienen los demás.",
+   "preguntas": [
+    "Soberbia: ¿me creo mejor que los demás, no acepto correcciones o me cuesta pedir perdón?",
+    "Avaricia: ¿vivo apegado al dinero y a las cosas?",
+    "Lujuria: ¿busco el placer sin amor ni respeto?",
+    "Ira: ¿respondo con violencia, sarcasmo o mal humor?",
+    "Gula: ¿como, bebo o consumo sin medida?",
+    "Envidia: ¿me entristece el bien ajeno o me alegra su mal?",
+    "Pereza: ¿dejo para después la oración, el trabajo o el servicio a los demás?"
+   ]
+  },
+  {
+   "titulo": "El bien que he dejado de hacer",
+   "lema": "«Cada vez que no lo hicisteis con uno de estos, los más pequeños, tampoco lo hicisteis conmigo» (cf. Mt 25, 45).",
+   "preguntas": [
+    "¿He pasado de largo ante alguien que necesitaba ayuda, compañía o una palabra?",
+    "¿He visitado a los enfermos y a los que están solos? ¿Me acuerdo de los presos, los extranjeros y los pobres?",
+    "¿He callado ante una injusticia cuando podía hacer algo?",
+    "¿He acompañado a quien sufre o está de duelo? ¿Rezo por los vivos y por los difuntos?",
+    "¿He desaprovechado las cualidades que Dios me ha dado?",
+    "¿He pedido perdón a quien hice daño?"
+   ]
+  },
+  {
+   "seccion": "Según mi situación",
+   "titulo": "Si estoy casado",
+   "preguntas": [
+    "¿Dedico tiempo, atención y cariño a mi esposo o esposa? ¿Le escucho?",
+    "¿Le he tratado con desprecio, control, gritos o violencia?",
+    "¿Le he sido fiel, también en los pensamientos, los mensajes y las redes?",
+    "¿Le oculto cosas importantes, como gastos, deudas o relaciones?",
+    "¿Estamos abiertos a la vida, con generosidad y según la enseñanza de la Iglesia?",
+    "¿Sé pedir perdón y perdonar? ¿Rezamos juntos alguna vez?"
+   ]
+  },
+  {
+   "titulo": "Si soy padre o madre",
+   "preguntas": [
+    "¿Dedico tiempo a mis hijos, o les doy cosas en lugar de estar con ellos?",
+    "¿Les transmito la fe con la palabra y con el ejemplo? ¿Rezo con ellos y por ellos?",
+    "¿Los corrijo con paciencia, sin humillarlos ni descargar en ellos mi mal humor?",
+    "¿Cuido lo que ven y hacen en las pantallas, y con quién se relacionan?",
+    "¿Hago diferencias entre ellos? ¿Respeto su libertad y su vocación?",
+    "Si estoy separado, ¿evito usarlos contra el otro?"
+   ]
+  },
+  {
+   "titulo": "Si soy joven",
+   "preguntas": [
+    "¿Hablo con Dios de mis planes, de mis amigos y de mis miedos?",
+    "¿Soy sincero con mis padres?",
+    "¿Aprovecho el estudio o hago trampas?",
+    "¿Dejo solo a alguien en clase o en el grupo? ¿Me he reído de otros o he compartido fotos o mensajes para hacer daño?",
+    "¿Hago cosas que sé que están mal para que el grupo me acepte?",
+    "¿Me controla el móvil, los videojuegos, las apuestas o las redes?",
+    "En mi noviazgo, ¿respeto al otro y lo ayudo a ser mejor?",
+    "¿Me pregunto qué quiere Dios de mi vida?"
+   ]
+  },
+  {
+   "titulo": "Si soy mayor o estoy enfermo",
+   "preguntas": [
+    "¿Ofrezco a Dios mis dolores y limitaciones, o vivo en la queja?",
+    "¿Agradezco la ayuda de quienes me cuidan y los trato con paciencia?",
+    "¿Guardo viejos rencores que debería perdonar?",
+    "¿Rezo por mi familia, por el pueblo y por la Iglesia?",
+    "¿Confío en Dios cuando pienso en la muerte? ¿Pido los sacramentos?"
+   ]
+  },
+  {
+   "titulo": "Para niños",
+   "lema": "Conviene que un adulto lo lea con ellos, sin preguntarles qué van a confesar.",
+   "preguntas": [
+    "¿Rezo por la mañana y por la noche? ¿Voy a misa los domingos y estoy atento?",
+    "¿Obedezco a mis padres, a mis abuelos y a mis maestros?",
+    "¿Me peleo, insulto o pego? ¿Me he reído de alguien?",
+    "¿Digo la verdad, o miento para que no me riñan?",
+    "¿He cogido algo que no era mío? ¿He hecho trampas?",
+    "¿Comparto mis cosas? ¿Juego también con quien se queda solo?",
+    "¿Ayudo en casa y hago mis deberes?",
+    "¿Pido perdón y perdono a los demás?"
+   ]
+  },
+  {
+   "seccion": "Para cada día",
+   "titulo": "Examen breve para cada noche",
+   "lema": "Cinco minutos antes de dormir. Se termina con el acto de contrición.",
+   "preguntas": [
+    "Gracias, Señor: ¿qué me has dado hoy?",
+    "Luz, Señor: ¿dónde te he encontrado hoy y dónde te he dado la espalda?",
+    "Perdón, Señor: ¿qué he hecho mal y qué bien he dejado de hacer?",
+    "Ayuda, Señor: ¿qué quiero hacer mejor mañana, contigo?"
    ]
   }
  ],
- "contricion": "Señor mío Jesucristo, Dios y Hombre verdadero, Creador, Padre y Redentor mío; por ser vos quien sois, bondad infinita, y porque os amo sobre todas las cosas, me pesa de todo corazón haberos ofendido; también me pesa porque podéis castigarme con las penas del infierno. Ayudado de vuestra divina gracia, propongo firmemente nunca más pecar, confesarme y cumplir la penitencia que me fuere impuesta. Amén."
+ "contricion": "Señor mío Jesucristo, Dios y Hombre verdadero, Creador, Padre y Redentor mío; por ser vos quien sois, bondad infinita, y porque os amo sobre todas las cosas, me pesa de todo corazón haberos ofendido; también me pesa porque podéis castigarme con las penas del infierno. Ayudado de vuestra divina gracia, propongo firmemente nunca más pecar, confesarme y cumplir la penitencia que me fuere impuesta. Amén.",
+ "examen_aviso": {
+  "es": "Este examen es orientativo: ni recoge todos los pecados ni todo lo que pregunta es pecado grave. Es solo una ayuda para hacer memoria. Si tienes dudas, coméntalas con el sacerdote.",
+  "va": "Este examen és orientatiu: ni arreplega tots els pecats ni tot el que pregunta és pecat greu. És només una ajuda per a fer memòria. Si tens dubtes, comenta-les amb el sacerdot.",
+  "en": "This examination is only a guide: it does not list every sin, nor is everything it asks about a grave sin. It is simply an aid to memory. If you have doubts, talk them over with the priest."
+ },
+ "antes": {
+  "titulo": "Antes de empezar",
+  "oracion": "Ven, Espíritu Santo, ilumina mi corazón. Ayúdame a conocer mis pecados, a dolerme de ellos con sinceridad y a confiar en tu misericordia. Que no me engañe ni me desanime. Amén.",
+  "puntos": [
+   "Empieza dando gracias: mira primero lo bueno que Dios te ha dado desde tu última confesión.",
+   "Piensa en lo que has hecho, dicho, pensado y deseado, y también en el bien que has dejado de hacer.",
+   "Un pecado es mortal cuando se dan tres cosas a la vez: la materia es grave, se sabe que lo es y se consiente libremente (Catecismo, 1857). Estos hay que confesarlos todos, diciendo cuáles y, más o menos, cuántas veces.",
+   "Los demás se llaman veniales. No es obligatorio confesarlos, pero la Iglesia lo recomienda porque ayuda a mejorar.",
+   "Sentir una tentación no es pecado; lo es consentirla. Tampoco es culpa tuya el daño que otros te hayan hecho.",
+   "Si olvidas algo sin querer, queda perdonado con lo demás; si luego lo recuerdas y era grave, dilo en la próxima confesión.",
+   "Puedes llevar una nota escrita. Después, rómpela."
+  ]
+ },
+ "despues": "Terminado el examen, no te quedes mirando tus faltas: mira a Cristo, que te espera para perdonarte. «Habrá más alegría en el cielo por un solo pecador que se convierta» (cf. Lc 15, 7)."
 }

@@ -2080,9 +2080,9 @@
   "en": "Examination of conscience"
  },
  "conf.examenLead": {
-  "es": "Unas preguntas para revisar la propia vida con sinceridad. No hace falta recorrerlas todas: detente en las que más te hablen.",
-  "va": "Unes preguntes per a revisar la pròpia vida amb sinceritat. No cal recórrer-les totes: detín-te en les que més et parlen.",
-  "en": "Some questions to look honestly at your life. You do not need to go through them all: stop at the ones that speak to you."
+  "es": "Preguntas para revisar la propia vida con sinceridad y sin agobios. No hace falta recorrerlas todas: detente en las que más te hablen.",
+  "va": "Preguntes per a revisar la pròpia vida amb sinceritat i sense angoixes. No cal recórrer-les totes: detín-te en les que més et parlen.",
+  "en": "Questions to look at your life honestly and without anxiety. You do not need to go through them all: stop at the ones that speak to you."
  },
  "conf.contricion": {
   "es": "Acto de contrición",
@@ -2408,5 +2408,25 @@
   "es": "Fuente",
   "va": "Font",
   "en": "Source"
+ },
+ "ora.tab.difuntos": {
+  "es": "Difuntos",
+  "va": "Difunts",
+  "en": "For the dead"
+ },
+ "dif.titulo": {
+  "es": "Oraciones por los difuntos",
+  "va": "Oracions pels difunts",
+  "en": "Prayers for the dead"
+ },
+ "dif.lead": {
+  "es": "Responsos, salmos y oraciones para el velatorio, el entierro, el cementerio y los aniversarios.",
+  "va": "Responsos, salms i oracions per a la vetla, l’enterrament, el cementeri i els aniversaris.",
+  "en": "Responsories, psalms and prayers for the vigil, the burial, the cemetery and anniversaries."
+ },
+ "dif.rosario": {
+  "es": "Ir al rosario",
+  "va": "Anar al rosari",
+  "en": "Go to the rosary"
  }
 }

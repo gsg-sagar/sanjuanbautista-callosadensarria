@@ -37,6 +37,7 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       <a href="#oficio" data-panel="oficio">[[ora.tab.oficio]]</a>
       <a href="#rosario" data-panel="rosario">[[ora.tab.rosario]]</a>
       <a href="#oraciones" data-panel="oraciones">[[ora.tab.oraciones]]</a>
+      <a href="#difuntos" data-panel="difuntos">[[ora.tab.difuntos]]</a>
       <a href="#callosa" data-panel="callosa">[[ora.tab.callosa]]</a>
       <a href="#misa" data-panel="misa">[[ora.tab.misa]]</a>
       <a href="#viacrucis" data-panel="viacrucis" hidden>[[ora.tab.viacrucis]]</a>
@@ -120,6 +121,12 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       <p class="lec-fuente" id="orc-solo-es"></p>
       <p class="lec-fuente"><span>[[lat.fuente]]</span></p>
     </section>
+    <section class="oraciones ora-panel" id="difuntos">
+      <h2>[[dif.titulo]]</h2>
+      <p class="navi-lead">[[dif.lead]]</p>
+      <div id="dif-lista"><p class="vacio">[[common.cargando]]</p></div>
+      <p class="lec-fuente" id="dif-solo-es"></p>
+    </section>
     <section class="oraciones ora-panel" id="callosa">
       <h2>[[cal2.titulo]]</h2>
       <p class="navi-lead">[[cal2.lead]]</p>
@@ -153,6 +160,7 @@ descripcion: Lecturas de la misa del día y Oficio divino (Liturgia de las Horas
       <details class="lec-item"><summary>[[conf.dialogo]]</summary><div class="lec-texto"><ol class="conf-dialogo" id="conf-dialogo"></ol></div></details>
       <h3 class="rotulo">[[conf.examen]]</h3>
       <p class="navi-lead">[[conf.examenLead]]</p>
+      <p class="conf-orienta" id="conf-orienta"></p>
       <div id="conf-examen"></div>
       <h3 class="rotulo">[[conf.contricion]]</h3>
       <div class="lec-texto" id="conf-contricion"></div>

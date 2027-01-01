@@ -1317,3 +1317,15 @@ html:root:root .vis-portada .btn:hover{background:#E3C27C;border-color:#E3C27C;c
 .cof-fuentes h4{margin:.8rem 0 .3rem;font-size:1rem}
 .cof-fuentes ul{margin:0;padding-left:1.1rem}
 .cof-fuentes li{margin:.25rem 0;overflow-wrap:anywhere}
+
+/* ===== ORACIÓN: difuntos ===== */
+#difuntos .lec-texto p{margin:.4rem 0 1rem}
+.dif-latin{margin:.8rem 0;padding-left:1rem;border-left:2px solid var(--linea);font-style:italic}
+.dif-latin .voz-btn{float:right;margin:0 0 .4rem .8rem}
+#difuntos .lat-tit{font-weight:400;color:var(--tinta-2);margin-left:.4rem}
+#difuntos .lec-item{scroll-margin-top:6rem}
+
+/* ===== CONFESIÓN: examen de conciencia ===== */
+.conf-orienta{max-width:68ch;margin:.2rem 0 1.4rem;padding:.2rem 0 .2rem 1rem;border-left:2px solid var(--oro-osc,#8a6a1f);line-height:1.6}
+.conf-seccion{margin:2rem 0 .6rem;font-size:1.35rem;font-weight:500}
+.conf-despues{max-width:68ch;margin:1.6rem 0 2rem;line-height:1.7;font-style:italic}

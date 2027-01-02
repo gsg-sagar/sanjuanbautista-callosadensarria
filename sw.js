@@ -1,7 +1,7 @@
 /* Service worker de la web parroquial: permite instalarla como app y consultarla sin conexión.
    Estrategia: páginas, datos, estilos y scripts -> primero la red (siempre lo último) y, si no hay conexión, la copia guardada.
    Imágenes y fuentes -> primero la copia guardada. Cambia VERSION para forzar una limpieza de la caché. */
-const VERSION = 'v18-2027-01-01';
+const VERSION = 'v19-2027-01-02';
 const CACHE = 'parroquia-' + VERSION;
 const BASICOS = [
   './', 'index.html', 'horarios.html', 'avisos.html', 'calendario.html', 'oracion.html', 'pastoral.html',

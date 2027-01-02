@@ -1775,9 +1775,9 @@
   "en": "The Most Holy Body and Blood of Christ"
  },
  "a11y.utilidades": {
-  "es": "Día litúrgico, redes e idioma",
-  "va": "Dia litúrgic, xarxes i idioma",
-  "en": "Liturgical day, social media and language"
+  "es": "Día litúrgico, idioma y modo oscuro",
+  "va": "Dia litúrgic, idioma i mode fosc",
+  "en": "Liturgical day, language and dark mode"
  },
  "hor.tituloCal": {
   "es": "Horarios y calendario",

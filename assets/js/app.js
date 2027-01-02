@@ -137,11 +137,17 @@ function fechasLiturgicas(desde){
   });
   return out.filter(o => o.f >= desde).sort((a, b) => a.f - b.f).slice(0, 8);
 }
+/* el punto de la cabecera lleva el color litúrgico del día (datos/liturgia.json); el resto de la web, el del tiempo */
+async function colorPunto(){
+  const p = $('.cabecera .punto'); if (!p) return;
+  const LT = await cargar('liturgia').catch(() => null);
+  p.dataset.dia = colorDia({ LT:LT || {} }, dia0(ahoraMadrid()));
+}
 function pintarTiempo(){
   const hoy = ahoraMadrid(), tl = tiempoLiturgico(hoy);
   document.documentElement.dataset.lit = COLOR[tl]; store.set('lit', COLOR[tl]);
   const el = $('#dia-lit');
-  if (el) el.innerHTML = `${esc(detalleLiturgico(hoy))}<span class="fecha-lit"> · ${esc(cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' })))}</span>`;
+  if (el) el.innerHTML = `${esc(detalleLiturgico(hoy))}<span class="fecha-lit"><span class="sep-lit"> · </span>${esc(cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' })))}</span>`;
 }
 
 /* ---------- horarios: ocurrencias concretas con cambios aplicados ---------- */
@@ -1273,6 +1279,9 @@ function fiestasAnio(D, y){
 }
 const COLORES = { PURPLE:'morado', WHITE:'blanco', RED:'rojo', GREEN:'verde', ROSE:'rosa', BLACK:'negro' };
 function colorDia(D, d){
+  // días que dependen de la Pascua: Ramos, Jueves y Viernes Santo, Pentecostés (valen aunque falte el calendario de ese año)
+  const mov = { '-7':'rojo', '-3':'blanco', '-2':'rojo', '49':'rojo' }[Math.round((d.getTime() - pascua(d.getUTCFullYear())) / DIA)];
+  if (mov) return mov;
   const lt = D.LT[iso(d)]; if (lt && COLORES[lt[2]]) return COLORES[lt[2]];
   return COLOR[tiempoLiturgico(d)] || 'verde';
 }
@@ -1612,7 +1621,7 @@ async function historiaPagina(){
 }
 
 if (location.pathname.endsWith('oracion.html') && location.hash === '#latin') history.replaceState(null, '', '#oraciones');
-const MODULOS = [proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, rosarioGuiado, temporadaPestanas, oracionPestanas, oracionesPagina, callosaPagina, difuntosPagina, misaPagina, viacrucisPagina, novenaPagina, confesionPagina, momentoPortada, eventosBuscadores, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
+const MODULOS = [colorPunto, proximas, estaSemana, lecturasHoy, horasHoy, santoPalabra, rosarioPagina, rosarioGuiado, temporadaPestanas, oracionPestanas, oracionesPagina, callosaPagina, difuntosPagina, misaPagina, viacrucisPagina, novenaPagina, confesionPagina, momentoPortada, eventosBuscadores, intencionPapa, versiculoPortada, recorridoTemplo, appInstalable, avisosPortada, avisosPagina, horariosPagina, navidadPagina, oficioPagina, calendarioPagina, pastoralPagina, cofradiasPagina, galeriaPagina, contactoPagina, donativosPagina, historiaPagina];
 async function pintarDatos(){
   pintarTiempo();
   await Promise.all(MODULOS.map(m => m().catch(err => { console.error(err); })));

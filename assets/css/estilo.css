@@ -1406,3 +1406,44 @@ html:root:root:not([data-bn]) .cabecera .dia-lit .punto[data-dia="negro"][data-d
 html[data-bn][data-bn][data-bn] .cabecera .dia-lit .punto[data-dia="negro"][data-dia]{background:#000;border:1px solid #000}
 html:root:root:not([data-bn]) .cabecera .dia-lit .punto[data-dia="blanco"][data-dia],html[data-bn][data-bn][data-bn] .cabecera .dia-lit .punto[data-dia="blanco"][data-dia]{background:#fff;border:2px solid #C9A24B}
 html:root:root:not([data-bn]) .portada{background:linear-gradient(180deg,var(--marfil),var(--marfil-2))}
+
+/* ===== compartir por WhatsApp ===== */
+.compartir-p{margin:1rem 0 0}
+html:root:root .compartir{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .9rem .4rem .7rem;border:1px solid rgba(138,103,36,.38);border-radius:2rem;font-family:var(--titulo);font-weight:600;font-size:1rem;line-height:1.3;color:inherit;text-decoration:none}
+html:root:root .compartir:hover{border-color:#1F8F4E;color:#1F7A45}
+html[data-bn][data-bn][data-bn] .compartir:hover{border-color:#7fd3a0;color:#9fe3b8}
+.herramienta-pagina .compartir-p{display:inline-block;margin:0 .6rem 0 0}
+@media print{.compartir-p,.btn-buscar{display:none!important}}
+
+/* ===== buscador ===== */
+html:root:root .cabecera .btn-buscar{margin-right:0}
+.aviso,.grupo,.cofradia,.visita,.lec-item{scroll-margin-top:5rem}
+dialog.buscador{width:min(42rem,calc(100vw - 1.5rem));max-width:none;max-height:min(44rem,calc(100dvh - 2rem));margin:clamp(.75rem,8vh,5rem) auto auto;padding:0;border:1px solid rgba(138,103,36,.35);border-radius:1rem;background:#fff;color:#20222F;overflow:hidden}
+dialog.buscador::backdrop{background:rgba(14,17,36,.55)}
+.bus-in{max-height:inherit;overflow:auto;padding:1.1rem 1.3rem 1.3rem;overscroll-behavior:contain}
+.bus-cab{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+html:root:root .bus-cab h2{margin:0;font-size:1.5rem;color:inherit}
+.bus-cerrar{width:2.6rem;height:2.6rem;margin-right:-.6rem;border:0;background:none;color:inherit;cursor:pointer}
+.bus-cerrar svg{width:1.4rem;height:1.4rem}
+#bus-q{width:100%;margin:.6rem 0 .8rem;padding:.75rem 1rem;border:1px solid rgba(26,36,86,.4);border-radius:.6rem;background:transparent;color:inherit;font:inherit;font-size:1.1rem}
+#bus-q:focus{outline:2px solid #C9A24B;outline-offset:1px}
+.bus-sug{display:flex;flex-wrap:wrap;gap:.5rem}.bus-sug[hidden]{display:none}
+.bus-sug button{padding:.35rem .85rem;border:1px solid rgba(138,103,36,.38);border-radius:2rem;background:none;color:inherit;font:inherit;font-size:.95rem;cursor:pointer}
+.bus-sug button:hover{border-color:#8A6724}
+.bus-estado{margin:0;font-size:.9rem;font-style:italic;opacity:.75}
+.bus-lista{list-style:none;margin:.3rem 0 0;padding:0}
+.bus-lista li{margin:0;border-top:1px solid rgba(138,103,36,.2)}.bus-lista li:first-child{border-top:0}
+html:root:root .bus-lista a{display:block;padding:.7rem .5rem;border-radius:.4rem;color:inherit;text-decoration:none}
+html:root:root .bus-lista a:hover,html:root:root .bus-lista a:focus-visible{background:rgba(201,162,75,.13)}
+.bus-sec{display:block;font-size:.85rem;font-style:italic;color:#7A5A1C}
+.bus-lista b{display:block;font-family:var(--titulo);font-weight:600;font-size:1.2rem;line-height:1.25}
+.bus-txt{display:block;margin-top:.15rem;font-size:.95rem;line-height:1.45;opacity:.85}
+.bus-lista mark{background:rgba(201,162,75,.32);color:inherit;border-radius:.15rem}
+html[data-bn] dialog.buscador{background:#171B38;color:#F0ECDF;border-color:rgba(205,167,90,.45)}
+html[data-bn] #bus-q{border-color:rgba(228,225,214,.45)}
+html[data-bn] .bus-sec{color:#D9B86C}
+@media (max-width:62rem){
+  .navbar .wrap{position:relative}
+  html:root:root .navbar .btn-buscar{position:absolute;right:calc(var(--lupa-dcha,0px) + 4rem);top:.67rem;width:2.3rem;height:2.3rem;margin:0;border:0;z-index:2}
+  html:root:root .navbar .btn-buscar svg{width:1.45rem;height:1.45rem}
+}

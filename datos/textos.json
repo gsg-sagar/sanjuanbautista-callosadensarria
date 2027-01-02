@@ -2428,5 +2428,60 @@
   "es": "Ir al rosario",
   "va": "Anar al rosari",
   "en": "Go to the rosary"
+ },
+ "bus.titulo": {
+  "es": "Buscar en la web",
+  "va": "Buscar en la web",
+  "en": "Search the site"
+ },
+ "bus.ph": {
+  "es": "Misas, bautizo, responso…",
+  "va": "Misses, bateig, respons…",
+  "en": "Mass times, baptism, prayers…"
+ },
+ "bus.sug": {
+  "es": "Horario de misas|Evangelio de hoy|Bautismo|Responso|Villancicos|Catequesis",
+  "va": "Horari de misses|Evangeli de hui|Bateig|Respons|Nadales|Catequesi",
+  "en": "Mass times|Gospel|Baptism|Confession|Rosary|Carols"
+ },
+ "bus.vacio": {
+  "es": "No hay resultados para «{q}». Prueba con otra palabra.",
+  "va": "No hi ha resultats per a «{q}». Prova amb una altra paraula.",
+  "en": "No results for “{q}”. Try another word."
+ },
+ "bus.uno": {
+  "es": "1 resultado",
+  "va": "1 resultat",
+  "en": "1 result"
+ },
+ "bus.varios": {
+  "es": "{n} resultados",
+  "va": "{n} resultats",
+  "en": "{n} results"
+ },
+ "bus.muchos": {
+  "es": "{n} resultados; se muestran los {m} primeros",
+  "va": "{n} resultats; es mostren els {m} primers",
+  "en": "{n} results; showing the first {m}"
+ },
+ "bus.pagina": {
+  "es": "Sección",
+  "va": "Secció",
+  "en": "Section"
+ },
+ "comp.wa": {
+  "es": "Compartir",
+  "va": "Compartir",
+  "en": "Share"
+ },
+ "comp.aria": {
+  "es": "Compartir por WhatsApp",
+  "va": "Compartir per WhatsApp",
+  "en": "Share on WhatsApp"
+ },
+ "comp.horarios": {
+  "es": "Horarios de misa · Parroquia San Juan Bautista de Callosa d'en Sarrià",
+  "va": "Horaris de missa · Parròquia Sant Joan Baptista de Callosa d'en Sarrià",
+  "en": "Mass times · Parish of Saint John the Baptist, Callosa d'en Sarrià"
  }
 }

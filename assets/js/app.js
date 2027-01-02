@@ -143,12 +143,88 @@ async function colorPunto(){
   const LT = await cargar('liturgia').catch(() => null);
   p.dataset.dia = colorDia({ LT:LT || {} }, dia0(ahoraMadrid()));
 }
+/* nombres de solemnidades y fiestas para la cabecera: [castellano, valenciano, inglés] según el nombre de datos/liturgia.json */
+const NOMBRES_FIESTA = {
+  'Inmaculada Concepción de María':['Inmaculada Concepción de María', 'Immaculada Concepció de Maria', 'Immaculate Conception of Mary'],
+  'José, Esposo de María':['San José, esposo de María', 'Sant Josep, espòs de Maria', 'Saint Joseph, husband of Mary'],
+  'Anunciación':['Anunciación del Señor', 'Anunciació del Senyor', 'Annunciation of the Lord'],
+  'Sagrado Corazón de Jesús':['Sagrado Corazón de Jesús', 'Sagrat Cor de Jesús', 'Sacred Heart of Jesus'],
+  'Nacimiento de Juan Bautista':['Natividad de San Juan Bautista', 'Nativitat de Sant Joan Baptista', 'Birth of Saint John the Baptist'],
+  'San Pedro y San Pablo, apóstoles':['San Pedro y San Pablo', 'Sant Pere i Sant Pau', 'Saints Peter and Paul'],
+  'Santiago, apóstol, Patrono de España':['Santiago apóstol', 'Sant Jaume apòstol', 'Saint James the Apostle'],
+  'La Asunción de la Santísima Virgen María':['Asunción de la Virgen María', 'Assumpció de la Mare de Déu', 'Assumption of the Virgin Mary'],
+  'Todos los Santos':['Todos los Santos', 'Tots Sants', 'All Saints'],
+  'Conmemoración de todos los fieles difuntos':['Todos los fieles difuntos', 'Tots els fidels difunts', 'All Souls'],
+  'San Esteban, Primer mártir':['San Esteban', 'Sant Esteve', 'Saint Stephen'],
+  'Santos Inocentes, mártires':['Santos Inocentes', 'Sants Innocents', 'Holy Innocents'],
+  'Conversión de San Pablo, apóstol':['Conversión de San Pablo', 'Conversió de Sant Pau', 'Conversion of Saint Paul'],
+  'Presentación de Jesús en el Templo':['Presentación del Señor', 'Presentació del Senyor', 'Presentation of the Lord'],
+  'Cátedra de San Pedro, apóstol':['Cátedra de San Pedro', 'Càtedra de Sant Pere', 'Chair of Saint Peter'],
+  'San Isidoro, obispo y doctor de la Iglesia':['San Isidoro', 'Sant Isidor', 'Saint Isidore'],
+  'Santa Catalina de Siena, virgen, doctora de la Iglesia y Patrona Secundaria de Europa':['Santa Catalina de Siena', 'Santa Caterina de Siena', 'Saint Catherine of Siena'],
+  'Santos Felipe y Santiago, apóstoles':['Santos Felipe y Santiago', 'Sants Felip i Jaume', 'Saints Philip and James'],
+  'San Matías, apóstol':['San Matías', 'Sant Maties', 'Saint Matthias'],
+  'Jesucristo, Sumo y Eterno Sacerdote':['Jesucristo, Sumo y Eterno Sacerdote', 'Jesucrist, Summe i Etern Sacerdot', 'Jesus Christ, Eternal High Priest'],
+  'Visitación de la Santísima Virgen María':['Visitación de la Virgen María', 'Visitació de la Mare de Déu', 'Visitation of the Virgin Mary'],
+  'Santo Tomás, apóstol':['Santo Tomás apóstol', 'Sant Tomàs apòstol', 'Saint Thomas the Apostle'],
+  'Santa María Magdalena':['Santa María Magdalena', 'Santa Maria Magdalena', 'Saint Mary Magdalene'],
+  'Santa Brígida, religiosa, patrona de Europa':['Santa Brígida', 'Santa Brígida', 'Saint Bridget'],
+  'Transfiguración':['Transfiguración del Señor', 'Transfiguració del Senyor', 'Transfiguration of the Lord'],
+  'Santa Teresa Benedicta de la Cruz (Edith Stein), virgen, mártir y Patrona Secundaria de Europa':['Santa Teresa Benedicta de la Cruz', 'Santa Teresa Beneta de la Creu', 'Saint Teresa Benedicta of the Cross'],
+  'San Lorenzo, diácono y mártir':['San Lorenzo', 'Sant Llorenç', 'Saint Lawrence'],
+  'San Bartolomé, apóstol':['San Bartolomé', 'Sant Bartomeu', 'Saint Bartholomew'],
+  'Natividad de la Bienaventurada Virgen María':['Natividad de la Virgen María', 'Nativitat de la Mare de Déu', 'Birth of the Virgin Mary'],
+  'Exaltación de la Santa Cruz':['Exaltación de la Santa Cruz', 'Exaltació de la Santa Creu', 'Exaltation of the Holy Cross'],
+  'San Mateo, apóstol y evangelista':['San Mateo', 'Sant Mateu', 'Saint Matthew'],
+  'Santos Arcángeles Miguel, Gabriel y Rafael':['Santos Arcángeles', 'Sants Arcàngels', 'Holy Archangels'],
+  'Nuestra Señora del Pilar':['Nuestra Señora del Pilar', 'Mare de Déu del Pilar', 'Our Lady of the Pillar'],
+  'Santa Teresa de Jesús, virgen y doctora de la Iglesia':['Santa Teresa de Jesús', 'Santa Teresa de Jesús', 'Saint Teresa of Jesus'],
+  'San Lucas, evangelista':['San Lucas', 'Sant Lluc', 'Saint Luke'],
+  'Santos Simón y Judas, apóstoles':['Santos Simón y Judas', 'Sants Simó i Judes', 'Saints Simon and Jude'],
+  'Dedicación de la basílica de Letrán':['Dedicación de la basílica de Letrán', 'Dedicació de la basílica del Laterà', 'Dedication of the Lateran Basilica'],
+  'San Andrés, apóstol':['San Andrés', 'Sant Andreu', 'Saint Andrew'],
+  'San Juan, apóstol y evangelista':['San Juan evangelista', 'Sant Joan evangelista', 'Saint John the Evangelist'],
+  'San Basilio Magno y San Gregorio Nacianceno, obispos y doctores de la Iglesia':['San Basilio y San Gregorio', 'Sant Basili i Sant Gregori', 'Saints Basil and Gregory'],
+  'Santos Marta, María y Lázaro':['Santos Marta, María y Lázaro', 'Sants Marta, Maria i Llàtzer', 'Saints Martha, Mary and Lazarus'],
+  'Bienaventurada Virgen María de los dolores':['Nuestra Señora de los Dolores', 'Mare de Déu dels Dolors', 'Our Lady of Sorrows'],
+  'Bienaventurada Virgen María del Rosario':['Nuestra Señora del Rosario', 'Mare de Déu del Roser', 'Our Lady of the Rosary'],
+  'María, Madre de la Iglesia': ['María, Madre de la Iglesia', 'Maria, Mare de l\'Església', 'Mary, Mother of the Church'],
+  'San Cornelio, papa, y Cipriano, obispo, mártires':['San Cornelio y San Cipriano', 'Sant Corneli i Sant Cebrià', 'Saints Cornelius and Cyprian'],
+  'Santos Andrés Kim Taegon, presbítero, Pablo Chong Hasang y compañeros, mártires':['San Andrés Kim y compañeros', 'Sant Andreu Kim i companys', 'Saint Andrew Kim and companions'],
+  'Santos Andrés Dung-Lac, presbítero, y compañeros, mártires':['San Andrés Dung-Lac y compañeros', 'Sant Andreu Dung-Lac i companys', 'Saint Andrew Dung-Lac and companions'],
+  'Santos Pedro Poveda Castroverde e Inocencio de la Inmaculada Canoura Arnau, presbíteros, y compañeros, mártires':['San Pedro Poveda y compañeros', 'Sant Pere Poveda i companys', 'Saint Pedro Poveda and companions']
+};
+/* Lo que se celebra hoy. Los domingos y días propios del tiempo ya los nombra detalleLiturgico() en los tres idiomas */
+function celebracionDelDia(LT, d){
+  const y = d.getUTCFullYear(), x = dia0(d).getTime(), P = pascua(y), base = detalleLiturgico(d), lt = LT && LT[iso(d)];
+  if (x === P + 42 * DIA) return t('lit.ascension');
+  if (x === P + 63 * DIA) return t('lit.corpus');
+  if (!lt || !['SOLEMNITY', 'FEAST', 'MEMORIAL'].includes(lt[1])) return base;
+  const nom = NOMBRES_FIESTA[lt[0]];
+  if (nom) return nom[lang === 'va' ? 1 : lang === 'en' ? 2 : 0];
+  // Navidad, Epifanía, Pascua y su octava, Pentecostés, Trinidad, Cristo Rey…: ya están en «base»
+  if (lt[1] !== 'MEMORIAL' || lang !== 'es') return base;
+  return lt[0].split(',')[0];
+}
 function pintarTiempo(){
   const hoy = ahoraMadrid(), tl = tiempoLiturgico(hoy);
   document.documentElement.dataset.lit = COLOR[tl]; store.set('lit', COLOR[tl]);
-  const el = $('#dia-lit');
-  if (el) el.innerHTML = `${esc(detalleLiturgico(hoy))}<span class="fecha-lit"><span class="sep-lit"> · </span>${esc(cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' })))}</span>`;
+  const el = $('#dia-lit'); if (!el) return;
+  const poner = txt => { el.innerHTML = `${esc(txt)}<span class="fecha-lit"><span class="sep-lit"> · </span>${esc(cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' })))}</span>`; };
+  const base = detalleLiturgico(hoy); poner(base); el.removeAttribute('title');
+  cargar('liturgia').then(LT => { const c = celebracionDelDia(LT, hoy); if (c !== base){ poner(c); el.title = base; } }).catch(() => {});
 }
+
+/* ---------- compartir por WhatsApp: un enlace normal, sin scripts ni rastreo de terceros ---------- */
+const WEB = 'https://www.parroquiacallosadensarria.es/';
+const ICO_WA = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>';
+function compartir(titulo, ruta, texto){
+  const cuerpo = texto && texto.length <= 900 ? texto.trim() + '\n\n' : '';
+  const msg = `*${titulo}*\n\n${cuerpo}${WEB}${ruta}`;
+  return `<p class="compartir-p"><a class="compartir" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" aria-label="${esc(t('comp.aria'))}: ${esc(titulo)}">${ICO_WA}<span>${esc(t('comp.wa'))}</span></a></p>`;
+}
+const slugTexto = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const idAviso = a => 'aviso-' + [a.fecha, slugTexto(a.titulo && a.titulo.es)].filter(Boolean).join('-');
 
 /* ---------- horarios: ocurrencias concretas con cambios aplicados ---------- */
 function lugarNombre(H, id){
@@ -208,11 +284,12 @@ function htmlAviso(a, nivel){
   const h = nivel === 2 ? 'h2' : 'h3';
   const d = a.fecha ? parseISO(a.fecha) : null;
   const fecha = d ? `<div class="aviso-fecha"><span class="d">${fmt(d, { day:'numeric' })}</span><span class="m">${esc(fmt(d, { month:'short', year:'numeric' }))}</span></div>` : '<div></div>';
-  return `<article class="aviso${a.destacado ? ' aviso--destacado' : ''}">${fecha}<div>
+  return `<article class="aviso${a.destacado ? ' aviso--destacado' : ''}" id="${esc(idAviso(a))}">${fecha}<div>
     ${a.destacado ? `<span class="rotulo etiqueta-aviso">${esc(t('avi.destacado'))}</span>` : ''}
     <${h} class="aviso-tit">${esc(L(a.titulo))}</${h}>${parrafos(L(a.texto))}
     ${a.imagen ? `<img src="${esc(R(a.imagen))}" alt="" loading="lazy">` : ''}
     ${a.enlace ? `<p><a class="flecha" href="${esc(a.enlace)}">${esc(t('avi.verHorario'))}</a></p>` : ''}
+    ${compartir(L(a.titulo), 'avisos.html#' + idAviso(a), L(a.texto))}
   </div></article>`;
 }
 async function avisosPagina(){
@@ -375,7 +452,9 @@ async function lecturasHoy(){
       if (r && r.misas.length){
         const varias = r.misas.length > 1;
         cuerpo.innerHTML = r.misas.map(m => (varias && m.n ? `<h3 class="lec-misa">${esc(m.n)}</h3>` : '') + m.l.map(lecturaHtml).join('')).join('') +
-          `<p class="lec-fuente">${lang === 'va' ? esc(t('lec.vaCastellano')) + ' ' : ''}${esc(t('lec.fuenteCEE'))}</p>`;
+          `<p class="lec-fuente">${lang === 'va' ? esc(t('lec.vaCastellano')) + ' ' : ''}${esc(t('lec.fuenteCEE'))}</p>` +
+          compartir(`${t('ora.lecturas')} · ${cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' }))}`, 'oracion.html#lecturas',
+            r.misas[0].l.filter(p => ['L1', 'S', 'L2', 'E'].includes(p.k) && p.c).map(p => `${t({ L1:'lec.primera', S:'lec.salmo', L2:'lec.segunda', E:'lec.evangelio' }[p.k])}: ${p.k === 'S' ? p.c : refCorta(p.c)}`).join('\n'));
         cuerpo.hidden = false;
         const etiqueta = r.origen === 'dom' ? t('lec.ciclo').replace('{c}', r.ciclo) : r.origen === 'ferial' ? t('lec.anyo').replace('{a}', r.anyo) : '';
         if (etiqueta) dia.textContent += ' · ' + etiqueta;
@@ -403,6 +482,7 @@ async function lecturasHoy(){
     const pie = document.createElement('p'); pie.className = 'lec-fuente';
     pie.textContent = (lang === 'va' ? t('lec.vaCastellano') + ' ' : '') + t('ora.avisoTrad') + ' ' + t('lec.fuente').replace('{c}', cred.replace(/\.?$/, '.'));
     cuerpo.appendChild(pie);
+    cuerpo.insertAdjacentHTML('beforeend', compartir(`${t('ora.lecturas')} · ${cap(fmt(hoy, { weekday:'long', day:'numeric', month:'long' }))}`, 'oracion.html#lecturas'));
     cuerpo.hidden = false;
   }catch(e){ cuerpo.hidden = true; }
 }
@@ -635,6 +715,7 @@ async function oracionPestanas(){
     paneles.forEach(p => { p.hidden = p.id !== id; });
     enlaces.forEach(a => a.setAttribute('aria-current', a.dataset.panel === id ? 'page' : 'false'));
     document.body.dataset.panel = id;
+    if (objetivo && objetivo.matches('details')) objetivo.open = true;
     if (objetivo) setTimeout(() => objetivo.scrollIntoView({ block:'start' }), 400);
     else if (desplazar) nav.scrollIntoView({ behavior:'smooth', block:'start' });
   };
@@ -664,7 +745,7 @@ async function oracionesPagina(){
     const tit = la ? ` <em class="lat-tit" lang="la">${esc(la.latin)}</em>` : '';
     const extra = la ? `<button type="button" class="lat-ver" aria-expanded="false" aria-controls="latc-${esc(la.id)}">${esc(t('lat.ver'))}</button>
       <div class="lat-cols" id="latc-${esc(la.id)}" hidden>${col(la, 'es')}${col(la, 'la')}</div>` : '';
-    return `<details class="lec-item${la ? ' lat' : ''}"${la ? ` id="lat-${esc(la.id)}"` : ''}><summary><span>${esc(o.titulo)}${tit}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}${VOZ.boton(o.texto, 'es', o.titulo, 'orc-' + VOZ.slug(o.titulo))}<p>${par(o.texto)}</p>${extra}</div></details>`;
+    return `<details class="lec-item${la ? ' lat' : ''}" id="${la ? 'lat-' + esc(la.id) : 'rezo-' + slugTexto(o.titulo)}"><summary><span>${esc(o.titulo)}${tit}${marca}</span></summary><div class="lec-texto">${o.nota ? `<p class="lec-fuente">${esc(o.nota)}</p>` : ''}${VOZ.boton(o.texto, 'es', o.titulo, 'orc-' + VOZ.slug(o.titulo))}<p>${par(o.texto)}</p>${extra}${compartir(o.titulo, 'oracion.html#' + (la ? 'lat-' + la.id : 'rezo-' + slugTexto(o.titulo)), o.texto.replace(/^\[(.*)\]$/gm, '_$1_'))}</div></details>`;
   }).join('')).join('');
   $('#orc-solo-es').textContent = t('ros.soloEs');
   caja.addEventListener('click', async e => {
@@ -683,7 +764,7 @@ async function oracionesPagina(){
     VOZ.hablar(o[b.dataset.voz], b.dataset.voz, b, null, `lat-${o.id}-${b.dataset.voz}`);
   });
   const h = location.hash.slice(1), d = h && h.startsWith('lat-') && document.getElementById(h);
-  if (d){ const tab = $('.ora-nav a[data-panel="oraciones"]'); if (tab && document.body.dataset.panel !== 'oraciones') tab.click(); d.open = true; d.scrollIntoView({ block:'start' }); }
+  if (d){ const tab = $('.ora-nav a[data-panel="oraciones"]'); if (tab && document.body.dataset.panel !== 'oraciones'){ tab.click(); history.replaceState(null, '', '#' + h); } d.open = true; d.scrollIntoView({ block:'start' }); }
 }
 /* ---------- intención del Papa del mes (datos/intenciones.json) ---------- */
 async function intencionPapa(){
@@ -961,12 +1042,12 @@ async function callosaPagina(){
   const pieza = v => `<details class="lec-item" id="callosa-${esc(v.id)}"><summary><span lang="${esc(v.lang || 'ca')}">${esc(v.titulo)}</span></summary><div class="lec-texto">
     ${v.nota ? `<p class="cal-nota">${esc(L(v.nota))}</p>` : ''}
     <div class="cal-letra" lang="${esc(v.lang || 'ca')}">${v.texto.split(/\n\s*\n/).map(b => `<p>${esc(b).replace(/\n/g, '<br>')}</p>`).join('')}</div>
-    <p class="lec-fuente">${esc(L(v.origen))} ${esc(t('cal2.fuente'))}: <a href="${esc(v.enlace)}" target="_blank" rel="noopener">${esc(v.fuente)}</a>.</p></div></details>`;
+    <p class="lec-fuente">${esc(L(v.origen))} ${esc(t('cal2.fuente'))}: <a href="${esc(v.enlace)}" target="_blank" rel="noopener">${esc(v.fuente)}</a>.</p>${compartir(v.titulo, 'oracion.html#callosa-' + v.id)}</div></details>`;
   caja.innerHTML = (C.grupos || []).map(g => `<h3 class="rotulo" id="${esc(g.id)}">${esc(L(g.titulo))}</h3>`
     + (g.intro ? `<p class="cal-intro">${esc(L(g.intro))}</p>` : '') + g.piezas.map(pieza).join('')).join('');
   abiertos.forEach(id => { const d = document.getElementById(id); if (d) d.open = true; });
   const h = location.hash.slice(1), d = h.startsWith('callosa-') && document.getElementById(h);
-  if (d){ d.open = true; const tab = $('.ora-nav a[data-panel="callosa"]'); if (document.body.dataset.panel !== 'callosa') tab.click(); d.scrollIntoView({ block:'start' }); }
+  if (d){ d.open = true; const tab = $('.ora-nav a[data-panel="callosa"]'); if (document.body.dataset.panel !== 'callosa'){ tab.click(); history.replaceState(null, '', '#' + h); } d.scrollIntoView({ block:'start' }); }
 }
 /* oraciones por los difuntos (datos/difuntos.json) */
 async function difuntosPagina(){
@@ -982,7 +1063,7 @@ async function difuntosPagina(){
     <div lang="${esc(lg)}">${bloques(o.texto)}</div>
     ${o.latin ? `<button type="button" class="lat-ver" aria-expanded="false" aria-controls="difl-${esc(o.id)}">${esc(t('lat.ver'))}</button><div class="dif-latin" id="difl-${esc(o.id)}" lang="la" hidden>${VOZ.boton(voz(o.latin), 'la', tit)}${bloques(o.latin)}</div>` : ''}
     ${o.enlace === '#rosario' ? `<p><a class="enlace-flecha flecha" href="#rosario">${esc(t('dif.rosario'))}</a></p>` : ''}
-    <p class="lec-fuente">${/^https:/.test(o.enlace || '') ? `<a href="${esc(o.enlace)}" target="_blank" rel="noopener">${esc(L(o.origen))}</a>` : esc(L(o.origen))}</p></div></details>`;
+    <p class="lec-fuente">${/^https:/.test(o.enlace || '') ? `<a href="${esc(o.enlace)}" target="_blank" rel="noopener">${esc(L(o.origen))}</a>` : esc(L(o.origen))}</p>${compartir(tit, 'oracion.html#difuntos-' + o.id, o.texto.replace(/^\[(.*)\]$/gm, '_$1_').replace(/^\* /gm, '- '))}</div></details>`;
   };
   const alternar = b => { const c = document.getElementById(b.getAttribute('aria-controls')), abre = c.hidden; c.hidden = !abre; b.setAttribute('aria-expanded', String(abre)); b.textContent = t(abre ? 'lat.ocultar' : 'lat.ver'); };
   caja.onclick = e => { const b = e.target.closest('.lat-ver'); if (b) alternar(b); };
@@ -991,7 +1072,7 @@ async function difuntosPagina(){
   abiertos.forEach(id => { const d = document.getElementById(id); if (d) d.open = true; });
   $('#dif-solo-es').textContent = t('ros.soloEs');
   const h = location.hash.slice(1), d = h.startsWith('difuntos-') && document.getElementById(h);
-  if (d){ d.open = true; const tab = $('.ora-nav a[data-panel="difuntos"]'); if (document.body.dataset.panel !== 'difuntos') tab.click(); setTimeout(() => d.scrollIntoView({ block:'start' }), 400); }
+  if (d){ d.open = true; const tab = $('.ora-nav a[data-panel="difuntos"]'); if (document.body.dataset.panel !== 'difuntos'){ tab.click(); history.replaceState(null, '', '#' + h); } setTimeout(() => d.scrollIntoView({ block:'start' }), 400); }
 }
 async function temporadaPestanas(){
   const hoy = dia0(ahoraMadrid());
@@ -1171,6 +1252,7 @@ async function horariosPagina(){
   const cont = $('#horarios-lugares'); if (!cont) return;
   const [H, PQ] = await Promise.all([cargar('horarios'), cargar('parroquia')]);
   const hoy = dia0(ahoraMadrid()), claveHoy = ORDEN[(hoy.getUTCDay() + 6) % 7];
+  const ch = $('#horarios-compartir'); if (ch) ch.innerHTML = compartir(t('comp.horarios'), 'horarios.html');
 
   // cambios próximos
   const cb = $('#horarios-cambios');
@@ -1449,7 +1531,7 @@ async function pastoralPagina(){
   cont.innerHTML = cats.map(c => {
     const gs = (P.grupos || []).filter(g => g.categoria === c); if (!gs.length) return '';
     return `<section class="categoria" id="${c}"><h2>${esc(t('pas.cat.' + c))}</h2>` + gs.map(g => `
-      <article class="grupo">
+      <article class="grupo" id="grupo-${esc(g.id)}">
         <div class="sello">${g.logo ? `<img src="${esc(R(g.logo))}" alt="" loading="lazy" width="88" height="88">` : ''}</div>
         <div>
           <h3>${esc(L(g.nombre))}</h3><p class="sub">${esc(L(g.subtitulo))}</p><p>${esc(L(g.descripcion))}</p>
@@ -1465,7 +1547,7 @@ async function cofradiasPagina(){
   const cont = $('#cofradias-lista'); if (!cont) return;
   const C = await cargar('cofradias'), abiertos = $$('details[open]', cont).map(d => d.id);
   cont.innerHTML = (C.cofradias || []).map(c => `
-    <article class="cofradia">
+    <article class="cofradia" id="cofradia-${slugTexto(c.nombre && c.nombre.es)}">
       <div class="sello"><img src="${esc(R(c.logo))}" alt="${esc(L(c.nombre))}" loading="lazy"></div>
       <div><span class="rotulo rotulo--cupula">${esc(t('cof.titulo'))}</span>
         <h2>${esc(L(c.nombre))}</h2><p>${esc(L(c.descripcion))}</p>
@@ -1606,7 +1688,7 @@ async function historiaPagina(){
   const lista = $('#visitas-lista'); if (!lista) return;
   const H = await cargar('historia');
   lista.innerHTML = (H.visitas || []).map(v => {
-    return `<li class="visita">
+    return `<li class="visita" id="visita-${v.anio}">
       <div class="visita-anio"><b>${v.anio}</b><span class="rotulo">${esc(L(v.fecha))}</span></div>
       <div class="visita-cuerpo">
         <p class="visita-quien">${esc(L(v.visitador))}</p>
@@ -1632,7 +1714,165 @@ async function setLang(l){
   aplicarTextos();
   await pintarDatos();
 }
+/* ---------- buscador general: lee los mismos archivos de /datos, en el propio navegador ---------- */
+/* quita acentos y signos sin cambiar la longitud, para poder resaltar sobre el texto original */
+const plano = x => Array.from(String(x || ''), c => { const b = c.normalize('NFD')[0].toLowerCase(); return (/[a-z0-9]/.test(b) ? b : ' ').padEnd(c.length, ' '); }).join('');
+const todosIdiomas = o => !o ? '' : typeof o === 'string' ? o : [o.es, o.va, o.en].filter(Boolean).join(' · ');
+const VACIAS = new Set('a al de del d la el els les los las l en y i o e que por per para con amb un una the of and in to for'.split(' '));
+const PAGINAS_BUSCA = [
+  // [textos del título, enlace, palabras que usa la gente]
+  ['nav.horarios', 'horarios.html', 'misa misas missa misses mass masses horario horarios horari hora horas eucaristia domingo diumenge sabado dissabte sunday times'],
+  ['cal.semana', 'horarios.html#semana', 'semana setmana week calendario calendari agenda proximos eventos'],
+  ['cal.ano', 'horarios.html#ano', 'año litúrgico any liturgic pascua semana santa adviento cuaresma navidad fechas dates easter'],
+  ['nav.avisos', 'avisos.html', 'aviso avisos noticias novedades noticies news'],
+  ['ora.lecturas', 'oracion.html#lecturas', 'evangelio evangeli gospel lectura lectures readings palabra salmo biblia'],
+  ['hor.oficio.titulo', 'oracion.html#oficio', 'laudes visperas completas vespres breviario liturgia horas oficio divino'],
+  ['ros.titulo', 'oracion.html#rosario', 'rosario rosari rosary misterios avemaria letanias'],
+  ['orc.titulo', 'oracion.html#oraciones', 'oraciones rezar rezos oracions pregaries prayers'],
+  ['dif.titulo', 'oracion.html#difuntos', 'difuntos difunts funeral funerales entierro soterrar soterrament tanatorio cementerio responso muerto muerte duelo luto dead death'],
+  ['cal2.titulo', 'oracion.html#callosa', 'villancicos nadales villancets gozos goigs callosa carols'],
+  ['misa.titulo', 'oracion.html#misa', 'misa respuestas ordinario missa respostes credo gloria santo mass responses'],
+  ['vc.titulo', 'oracion.html#viacrucis', 'via crucis viacrucis cuaresma estaciones stations cross'],
+  ['nov.titulo', 'oracion.html#novena', 'novena injurias injuries patrona'],
+  ['conf.titulo', 'oracion.html#confesion', 'confesion confesar confesarse confessio penitencia reconciliacion examen conciencia pecados confession sins'],
+  ['nav.pastoral', 'pastoral.html', 'catequesis catequesi comunion confirmacion grupos caritas enfermos jovenes niños catechesis communion confirmation groups'],
+  ['nav.cofradias', 'cofradias.html', 'cofradia cofradias confraria hermandad semana santa procesion brotherhood'],
+  ['nav.historia', 'historia.html', 'historia història history iglesia templo antigua'],
+  ['rec.titulo', 'historia.html#recorrido', 'recorrido recorregut templo fachada visita tour'],
+  ['vis.titulo', 'visita.html', 'visita virtual 3d visit'],
+  ['nav.galeria', 'galeria.html', 'fotos galeria imagenes photos gallery'],
+  ['nav.contacto', 'contacto.html', 'contacto telefono correo email despacho direccion parroco cura sacerdote whatsapp bautizo bautismo bautizar bateig boda casarse matrimonio casament certificado partida contact phone baptism wedding marriage certificate priest'],
+  ['nav.donativos', 'donativos.html', 'donativo donativos donar donacion iban cuenta bizum limosna restauracion colaborar donation donate']
+];
+const indices = {};
+function indiceBusca(){
+  if (indices[lang]) return indices[lang];
+  return indices[lang] = (async () => {
+    const nulo = () => null, pide = n => cargar(n).catch(nulo), out = [];
+    const mete = (sec, tit, url, texto, claves) => { if (tit) out.push({ sec, tit:String(tit), url, texto:String(texto || '').replace(/\s+/g, ' ').trim(), nt:' ' + plano(tit), nk:' ' + plano(claves), nx:null }); };
+    PAGINAS_BUSCA.forEach(([k, u, c]) => mete(t('bus.pagina'), t(k), u, '', c));
+    const [A, P, C, H, PT, O, LA, D, CA, CF, N, V, LT, E, F, HO] = await Promise.all(['avisos', 'pastoral', 'cofradias', 'historia', 'patrimonio', 'oraciones', 'latin', 'difuntos', 'callosa', 'confesion', 'novenas', 'viacrucis', 'liturgia', 'calendario', 'jornadas', 'horarios'].map(pide));
+    const hoy = iso(dia0(ahoraMadrid())), fecha = f => cap(fmt(parseISO(f), { weekday:'long', day:'numeric', month:'long', year:'numeric' }));
+    if (A) avisosVigentes(A).forEach(a => mete(t('nav.avisos'), L(a.titulo), 'avisos.html#' + idAviso(a), L(a.texto), todosIdiomas(a.titulo)));
+    if (HO) (HO.lugares || []).forEach(l => mete(t('nav.horarios'), L(l.nombre), 'horarios.html', l.direccion, todosIdiomas(l.nombre) + ' misa misas'));
+    if (P) (P.grupos || []).forEach(g => mete(t('nav.pastoral'), L(g.nombre), 'pastoral.html#grupo-' + g.id, [L(g.horario), L(g.subtitulo), L(g.descripcion)].filter(Boolean).join('. '), todosIdiomas(g.nombre)));
+    const LAT = {}; ((LA && LA.oraciones) || []).forEach(x => { LAT[x.id] = x; });
+    if (O) (O.grupos || []).forEach(g => g.oraciones.forEach(o => { const la = o.latin && LAT[o.latin]; mete(t('ora.tab.oraciones'), o.titulo, 'oracion.html#' + (la ? 'lat-' + la.id : 'rezo-' + slugTexto(o.titulo)), o.texto, la ? la.latin : ''); }));
+    if (D) D.grupos.forEach(g => g.piezas.forEach(o => mete(t('ora.tab.difuntos'), L(o.titulo), 'oracion.html#difuntos-' + o.id, o.texto, [todosIdiomas(o.titulo), o.titulo_la, 'difuntos'].join(' '))));
+    if (CA) CA.grupos.forEach(g => g.piezas.forEach(o => mete(t('ora.tab.callosa'), o.titulo, 'oracion.html#callosa-' + o.id, o.texto, todosIdiomas(g.titulo))));
+    if (CF) (CF.examen || []).forEach((g, i) => mete(t('ora.tab.confesion'), g.titulo, 'oracion.html#examen-' + (i + 1), g.preguntas.join(' '), 'examen de conciencia'));
+    if (N) (N.novenas || []).forEach(n => mete(t('ora.tab.novena'), L(n.titulo), 'oracion.html#novena', n.oracion, todosIdiomas(n.titulo)));
+    if (V) V.estaciones.forEach((e, i) => mete(t('ora.tab.viacrucis'), `${i + 1}. ${e.titulo}`, 'oracion.html#viacrucis', e.meditacion, 'via crucis estacion'));
+    if (C) (C.cofradias || []).forEach(c => {
+      mete(t('nav.cofradias'), L(c.nombre), 'cofradias.html#cofradia-' + slugTexto(c.nombre.es), L(c.descripcion), todosIdiomas(c.nombre));
+      if (c.historia) c.historia.apartados.forEach(a => mete(t('nav.cofradias'), L(a.titulo), 'cofradias.html#historia-' + c.historia.id, L(a.texto), L(c.historia.titulo)));
+    });
+    if (PT) (PT.estaciones || []).forEach(e => mete(t('nav.historia'), L(e.titulo), 'historia.html#recorrido', L(e.texto), todosIdiomas(e.titulo)));
+    if (H){
+      (H.visitas || []).forEach(v => mete(t('nav.historia'), `${v.anio} · ${L(v.visitador)}`, 'historia.html#visita-' + v.anio, L(v.texto), 'visita pastoral'));
+      (H.altares || []).forEach(a => mete(t('nav.historia'), L(a.nombre), 'historia.html#templo', L(a.texto), 'altar retablo ' + todosIdiomas(a.nombre)));
+      (H.ermitas || []).forEach(a => mete(t('nav.historia'), L(a.nombre), 'historia.html#ermitas', L(a.texto), 'ermita ' + todosIdiomas(a.nombre)));
+      (H.mandatos || []).forEach(m => mete(t('nav.historia'), String(m.anio), 'historia.html#mandatos', L(m.texto), 'mandato'));
+    }
+    if (E) (E.eventos || []).filter(x => (x.fecha_fin || x.fecha) >= hoy).forEach(x => mete(fecha(x.fecha), L(x.titulo), 'horarios.html#semana', L(x.descripcion), todosIdiomas(x.titulo)));
+    if (F) (F.jornadas || []).filter(x => x.fecha >= hoy).forEach(x => mete(fecha(x.fecha), L(x.titulo), 'horarios.html#mes', '', todosIdiomas(x.titulo)));
+    if (LT){ const vistos = new Set(); Object.keys(LT).sort().forEach(f => {
+      const [n, r] = LT[f]; if (f < hoy || !['SOLEMNITY', 'FEAST', 'MEMORIAL'].includes(r) || vistos.has(n) || /octava de pascua/i.test(n)) return;
+      vistos.add(n); const nom = NOMBRES_FIESTA[n]; mete(fecha(f), nom ? nom[lang === 'va' ? 1 : lang === 'en' ? 2 : 0] : n, 'horarios.html#mes', '', n + ' ' + (nom || []).join(' ') + ' fiesta'); if (r === 'SOLEMNITY') out[out.length - 1].extra = 5;
+    }); }
+    return out;
+  })();
+}
+function palabrasBusca(q){
+  const todas = plano(q).split(/\s+/).filter(Boolean), utiles = todas.filter(w => !VACIAS.has(w));
+  return (utiles.length ? utiles : todas).map(w => w.length > 4 ? w.replace(/s$/, '') : w);
+}
+function buscarEn(ind, q){
+  const ws = palabrasBusca(q); if (!ws.length) return [];
+  const res = [];
+  ind.forEach((e, i) => {
+    let p = 0;
+    for (const w of ws){
+      const k = ' ' + w;
+      if (e.nt.includes(k)) p += 10 + (e.nt.startsWith(k) || i < PAGINAS_BUSCA.length ? 2 : 0);
+      else if (e.nk.includes(k)) p += i < PAGINAS_BUSCA.length ? 12 : 5;
+      else { if (e.nx === null) e.nx = ' ' + plano(e.texto); if (e.nx.includes(k)) p += 1; else return; }
+    }
+    if (i < PAGINAS_BUSCA.length) p += 4;
+    p += e.extra || 0;
+    res.push({ e, p, i });
+  });
+  return res.sort((a, b) => b.p - a.p || a.i - b.i).map(r => r.e);
+}
+function resaltar(txt, ws){
+  const n = ' ' + plano(txt), marcas = [];
+  ws.forEach(w => { let k = -1; while ((k = n.indexOf(' ' + w, k + 1)) >= 0) marcas.push([k, k + w.length]); });
+  marcas.sort((a, b) => a[0] - b[0]);
+  let h = '', pos = 0;
+  marcas.forEach(([a, b]) => { if (a < pos) return; h += esc(txt.slice(pos, a)) + '<mark>' + esc(txt.slice(a, b)) + '</mark>'; pos = b; });
+  return h + esc(txt.slice(pos));
+}
+function fragmento(txt, ws){
+  if (!txt) return '';
+  const n = ' ' + plano(txt), k = Math.max(0, Math.min(...ws.map(w => { const q = n.indexOf(' ' + w); return q < 0 ? Infinity : q; }).concat(txt.length)));
+  let ini = k >= txt.length || k < 60 ? 0 : txt.lastIndexOf(' ', k - 40) + 1;
+  let c = txt.slice(ini, ini + 150); if (ini + 150 < txt.length) c = c.replace(/\s+\S*$/, '') + '…';
+  return (ini ? '…' : '') + resaltar(c, ws);
+}
+let buscador = null;
+function abrirBuscador(){
+  if (!buscador){
+    buscador = document.createElement('dialog'); buscador.className = 'buscador'; buscador.setAttribute('aria-labelledby', 'bus-t');
+    buscador.innerHTML = `<div class="bus-in"><div class="bus-cab"><h2 id="bus-t"></h2><button type="button" class="bus-cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button></div>
+      <input type="search" id="bus-q" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      <div class="bus-sug"></div><p class="bus-estado" role="status"></p><ul class="bus-lista"></ul></div>`;
+    document.body.appendChild(buscador);
+    const q = $('#bus-q', buscador), lista = $('.bus-lista', buscador), estado = $('.bus-estado', buscador), sug = $('.bus-sug', buscador);
+    let turno = 0;
+    const pintar = async () => {
+      const yo = ++turno, v = q.value.trim(); sug.hidden = v.length > 1;
+      if (v.length < 2){ lista.innerHTML = ''; estado.textContent = ''; return; }
+      const ind = await indiceBusca(); if (yo !== turno) return;
+      const r = buscarEn(ind, v), ws = palabrasBusca(v), max = 30;
+      estado.textContent = !r.length ? t('bus.vacio').replace('{q}', v) : r.length === 1 ? t('bus.uno') : t(r.length > max ? 'bus.muchos' : 'bus.varios').replace('{n}', r.length).replace('{m}', max);
+      lista.innerHTML = r.slice(0, max).map(e => `<li><a href="${esc(e.url)}"><span class="bus-sec">${esc(e.sec)}</span><b>${resaltar(e.tit, ws)}</b>${e.texto ? `<span class="bus-txt">${fragmento(e.texto, ws)}</span>` : ''}</a></li>`).join('');
+      $('.bus-in', buscador).scrollTop = 0;
+    };
+    buscador._pintar = pintar;
+    q.addEventListener('input', pintar);
+    q.addEventListener('keydown', e => {
+      if (e.key === 'Enter'){ e.preventDefault(); const a = $('a', lista); if (a) a.click(); }
+      if (e.key === 'Escape'){ e.preventDefault(); buscador.close(); }
+    });
+    sug.addEventListener('click', e => { const b = e.target.closest('button'); if (b){ q.value = b.textContent; q.focus(); pintar(); } });
+    lista.addEventListener('click', e => { const a = e.target.closest('a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; buscador.close(); if (a.href === location.href){ e.preventDefault(); irAncla(); } });
+    $('.bus-cerrar', buscador).addEventListener('click', () => buscador.close());
+    buscador.addEventListener('click', e => { if (e.target === buscador) buscador.close(); });
+  }
+  const q = $('#bus-q', buscador);
+  $('#bus-t', buscador).textContent = t('bus.titulo'); q.placeholder = t('bus.ph'); q.setAttribute('aria-label', t('bus.titulo'));
+  $('.bus-cerrar', buscador).setAttribute('aria-label', t('common.cerrar'));
+  $('.bus-sug', buscador).innerHTML = t('bus.sug').split('|').map(x => `<button type="button">${esc(x)}</button>`).join('');
+  buscador.showModal(); q.focus(); q.select(); buscador._pintar(); indiceBusca();
+}
+/* lleva al elemento de la dirección (#…): abre su desplegable y se coloca encima */
+function irAncla(){
+  let h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch(e){}
+  const el = h && document.getElementById(h); if (!el || el.classList.contains('ora-panel')) return;
+  const pan = el.closest('.ora-panel'), tab = pan && pan.hidden && $(`.ora-nav a[data-panel="${pan.id}"]`);
+  if (tab){ tab.click(); history.replaceState(null, '', '#' + h); }
+  if (el.matches('details')) el.open = true;
+  setTimeout(() => el.scrollIntoView({ block:'start' }), 420);
+}
 function iniciarHerramientas(){
+  const lupa = $('#btn-buscar'); if (lupa){
+    lupa.addEventListener('click', abrirBuscador);
+    // en pantallas estrechas la lupa va en la barra del menú, que queda fija arriba
+    const casa = lupa.parentElement, barra = $('.navbar .wrap'), mq = matchMedia('(max-width:62rem)');
+    const situar = () => { if (mq.matches && barra) barra.appendChild(lupa); else casa.prepend(lupa); };
+    situar(); mq.addEventListener('change', situar);
+  }
+  window.addEventListener('hashchange', () => setTimeout(irAncla));
   $$('.idiomas button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
   const ESC = [1, 1.12, 1.25];
   let nivel = Math.min(2, Math.max(0, 0));
@@ -1655,6 +1895,7 @@ async function iniciar(){
   aplicarTextos();
   bindPie().catch(() => {});
   await pintarDatos();
+  irAncla();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
